@@ -47,8 +47,8 @@ are the ground truth for evaluating the checker; real SBOMs have no such labels.
 ## `manifest.tsv` and `fetch_samples.sh` — the evaluation projects
 
 `manifest.tsv` lists seven projects with repository and pinned commit: the six LF Edge projects
-above and `openleadr-rs` (LF Energy, Rust), which was added for the ORT and ScanCode.io runs so
-that a Cargo project is among them. They are not committed.
+above and `openleadr-rs` (LF Energy, Rust), which provides a Cargo project for the ORT and
+ScanCode.io runs. They are not committed.
 `fetch_samples.sh` fetches each commit into `downloads/repos/` and writes
 `downloads/archives/<project>.tar.gz` with `git archive`; `downloads/` is gitignored (about
 500 MB). Syft, Trivy, cdxgen and ScanCode.io are run on the archives; ORT is run on the checkouts

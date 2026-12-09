@@ -62,8 +62,8 @@ one. It comes before `NOT EXPRESSIBLE` there, and no finding is written about a 
 parts, for example `22 (root: 1, additional: 21)`. The total counts the described component;
 `additional` is every other component that is checked, the ones nested in the described component
 included. They are not called dependencies, because a component record does not have to take part in
-a declared dependency relationship. `report.json` keeps `sbom_summary.components` (the total, as
-before) and adds `root_components` and `additional_components`, which sum to it.
+a declared dependency relationship. `report.json` records the total in `sbom_summary.components` and the two counts in
+`root_components` and `additional_components`, which sum to it.
 
 ## Evidence
 
@@ -97,7 +97,7 @@ expressible, `SBC013` format constraint, `SBC020`–`SBC022` consistency and obs
 | `src/sbomcheck/tools/bootstrap.py` | One setup for all five generators, used by the harness |
 | `docs/rules.md`, `docs/generators.md` | The two tables as documents; generated, and kept identical by a test |
 | `tests/` | 545 unit and end-to-end tests |
-| `eval/` | The evaluations: `run_rule_cases.py`, `fetch_baselines.py`, `run_source_generators.py`, `run_real_cases.py`, `run_comparisons.py`, and the 0.3.0 generator matrix |
+| `eval/` | The evaluations: `run_rule_cases.py`, `fetch_baselines.py`, `run_source_generators.py`, `run_real_cases.py`, `run_comparisons.py`, and the generator matrix |
 | `ci/` | Dockerfile and GitHub Actions example; not verified |
 
 ## Running
@@ -161,11 +161,11 @@ snapshots are not compared. Results are in
 
 ## Dependency mechanisms and generator documentation
 
-On by default since 0.5.4; `--no-coverage` turns it off, and `--coverage` is still accepted. Whenever
+The comparison runs by default; `--no-coverage` turns it off. Whenever
 `check` has the source tree, it finds by fixed rules (file names and patterns) which dependency
 mechanisms the tree uses (CMake `find_package`, FetchContent, git submodules, vendored directories,
 `west.yml`, Yocto recipes, …) and looks up what the documentation of the generator version declares
-about each (`data/tool_support.yaml`: Syft, Trivy and cdxgen; since 0.5.10 also ORT 99.0.0 and
+about each (`data/tool_support.yaml`: Syft, Trivy, cdxgen, ORT 99.0.0 and
 ScanCode.io 38.2.0, the versions of the generator evaluation).
 
 For ORT the table is read from the Analyzer page of its documentation, the definition files each
@@ -179,21 +179,21 @@ every project of the manifest with every generator version of the generation rec
 running a generator
 ([results](../../4_analysis_output/sbomcheck/evaluation/mechanism_docs/README.md)).
 
-Two of the mechanisms are named "without lock". Since 0.5.11 a `Cargo.toml` is reported as such only
+Two of the mechanisms are named "without lock". A `Cargo.toml` is reported as such only
 when no `Cargo.lock` applies to it: the one in the root of its workspace for a workspace member, the
 one beside it for a package of no workspace. A lockfile somewhere else in the repository does not
 count, and one inside a member directory does not lock the workspace. The manifests are read as text
 and Cargo is not run, so this follows `members`, `exclude`, `package.workspace` and path dependencies
 and nothing else Cargo may do. A manifest inside a workspace directory that is neither a member, nor
 excluded, nor a path dependency of a member is judged as a package of its own. The other one,
-`package.json without lock`, is still reported for every `package.json`, whether a lockfile applies to
+`package.json without lock`, is reported for every `package.json`, whether a lockfile applies to
 it or not (a known limit).
 
 | Input | What happens |
 |---|---|
 | source directory or source archive | runs after the SBOM is generated and checked |
 | SBOM with `--source DIR` | runs; the generator and its version are read from the SBOM |
-| SBOM alone | the minimum-element check runs as before; the report says `Not evaluated: no source tree was given` |
+| SBOM alone | the minimum-element check runs; the report says `Not evaluated: no source tree was given` |
 | a generator the support table does not cover, or an SBOM that names none | the mechanisms are listed with their evidence; the report says that they were not compared, and why |
 
 `report.md` has a section and `report.json` a `coverage` block with: each mechanism, where it was
@@ -229,7 +229,7 @@ How to read it:
 Where a standard leaves room, the rule table marks the choice as sbomcheck's reading:
 
 - **Identifiers** (NTIA Other Unique Identifiers, CISA Component Identifiers) are met by one usable
-  identifier per component. A package URL must parse. A CPE must be well-formed (since 0.5.5): a CPE
+  identifier per component. A package URL must parse. A CPE must be well-formed: a CPE
   2.3 formatted string (`cpe:2.3:` and eleven components) or a CPE 2.2 URI (`cpe:/` and at most
   seven), checked for syntax only, without the CPE dictionary; an SPDX reference is read by its type
   (`cpe23Type`, `cpe22Type`). A component whose only identifier is malformed is reported as
@@ -256,7 +256,7 @@ Where a standard leaves room, the rule table marks the choice as sbomcheck's rea
   executable artifact; a source-package hash also passes.
 - **Signature**: structure only. Nothing is verified cryptographically.
 - An SBOM that lists nothing but the described component is judged on that component and gets the
-  note `Q-ROOT-ONLY` (since 0.5.12; before, its component fields read `no components`). An SBOM with
+  note `Q-ROOT-ONLY`. An SBOM with
   no component at all gets `no components` for component fields.
 - The format and consistency checks run over every component: the listed ones, the described one and
   the components nested in it. One observation, `Q-FILE-LEVEL`, leaves the described component out.
@@ -274,5 +274,4 @@ Where a standard leaves room, the rule table marks the choice as sbomcheck's rea
   the annotator of its annotation. Read literally the schema's sentence is violated there too; this
   level is sbomcheck's reading, and it is one line in `data/rules.yaml` to make it an error. Objects
   that differ in anything, and two inventory entries with one reference, are `C-DUP-REF`.
-- Validation loads the official schemas at start-up; a run takes about one second longer than in
-  0.3.0 for that reason.
+- Validation loads the official schemas at start-up.

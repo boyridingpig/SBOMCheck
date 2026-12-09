@@ -24,8 +24,8 @@ Every run writes its results into one directory.
    (the format version has no element for it) or `no components`.
 4. **Format and internal consistency**: violations of the declared format version's schema, an
    invalid timestamp, references that are duplicated or do not resolve, and content that looks wrong.
-5. **Dependency mechanisms of the project and the generator's documentation** (since 0.5.4, unless
-   `--no-coverage`): the dependency mechanisms found in the source tree, where each was found (path,
+5. **Dependency mechanisms of the project and the generator's documentation** (enabled by default unless
+   `--no-coverage` is set): the dependency mechanisms found in the source tree, where each was found (path,
    and line where there is one), the generator, the documentation version that was read, and what it
    declares about each mechanism. Without the source tree the section says `Not evaluated`; for a
    generator the support table does not cover it says why nothing was compared. This section is not
@@ -81,7 +81,7 @@ and for a failed run the step and the error.
 ## `example_run/` — the committed example
 
 The output of the example flow (`./pipeline_harness/sbomcheck/run.sh` without arguments), run on
-2026-11-22 (UTC) with sbomcheck 0.5.4 on Ubuntu 24.04.5, Python 3.13.18:
+2026-11-22 (UTC) on Ubuntu 24.04.5, Python 3.13.18:
 
 | Directory | Input | Result |
 |---|---|---|
@@ -89,27 +89,25 @@ The output of the example flow (`./pipeline_harness/sbomcheck/run.sh` without ar
 | `02-sbom-spdx/` | `samples/sboms/nanomq.syft.spdx.json` | SPDX 2.3, 36 components; NTIA 4 of 7, CISA 8 of 17; 9 warnings, 4 notes |
 | `03-source-archive/` | `samples/source/demo-iot-gateway` packed as `.tar.gz` (SHA-256 `ddca2af263cc3c5ea9a05b424d71752a8a28022cdf9d695c60b2155e4734af25`), Syft 1.57.1, CycloneDX | 5 components; NTIA 2 of 7, CISA 7 of 17; 18 warnings, 1 note. 3 dependency mechanisms found; the documentation of Syft 1.57.1 declares 1 of them |
 
-The second run has two warnings more and two notes fewer than with 0.5.0, from the two readings
-0.5.3 changed: the SBOM Generation Context is missing (Syft writes no creator comment) where it was
-reported as not expressible, and the two packages whose supplier is `NOASSERTION` and that name no
-originator are missing the producer where they were reported as unspecified.
+In the second run, sbomcheck reports the SBOM Generation Context as missing because Syft writes
+no creator comment. It also reports a missing producer for the two packages whose supplier is
+`NOASSERTION` and that name no originator.
 
-The first run has one warning more than with 0.4.1: `C-RESTATED-REF`, because cdxgen writes itself
+The first run reports `C-RESTATED-REF` because cdxgen writes itself
 under `metadata.tools.components` and again, identical, as the annotator of its annotation, with one
 `bom-ref`.
 
-Against the example of release 0.3.0 the component counts are higher and, in the second run, fewer
-minimum elements are fully present: the described component is now counted, and in Syft's SPDX
-output it has no version and a `NOASSERTION` supplier.
+The component counts include the described component. In Syft's SPDX output, that component
+has no version and a `NOASSERTION` supplier.
 
 The third run shows what a pre-build SBOM of a C project typically lacks: Syft lists the three
 pinned Python packages and the `requirements.txt` file, and nothing for the two C libraries that
 `CMakeLists.txt` names. sbomcheck reports the missing fields; it does not report the two libraries,
-because it does not enumerate dependencies. Since 0.5.4 the comparison with the generator's
-documentation runs by default, which adds three warnings to this run: the tree uses CMake
+because it does not enumerate dependencies. The comparison with the generator's documentation
+runs by default and reports three warnings in this run: the tree uses CMake
 `find_package` (`CMakeLists.txt:5`) and FetchContent (`CMakeLists.txt:9`), neither of which the
 documentation of Syft 1.57.1 declares, and no component of the SBOM has a C/C++ package type. The two
-runs on existing SBOMs have no source tree and say `Not evaluated`; their findings are unchanged.
+runs on existing SBOMs have no source tree and say `Not evaluated`.
 
 Paths inside these files are those of the machine the example ran on. To reproduce:
 
@@ -121,6 +119,6 @@ New runs go to `runs/` (gitignored), never into `example_run/`.
 
 ## `evaluation/` — results
 
-Rule judgement on labelled samples with a before/after and an external comparison, hand-reviewed
-real cases, the ORT and ScanCode.io runs, and the generator matrix of release 0.3.0. See
+Rule judgement on labelled samples with baseline and external comparisons, hand-reviewed real cases,
+the ORT and ScanCode.io runs, and the generator matrix. See
 [`evaluation/README.md`](evaluation/README.md).
