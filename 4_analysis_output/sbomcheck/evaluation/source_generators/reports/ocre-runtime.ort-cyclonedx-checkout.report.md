@@ -4,11 +4,11 @@
 
 | | |
 |---|---|
-| Input | `/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/downloads/repos/ocre-runtime` |
+| Input | `1_analysis_object/sbomcheck/downloads/repos/ocre-runtime` |
 | Input tree SHA-256 | `49ca81e3f7b69348db980b0c0bddedaa0d18858e842cbfdfd5d0dc546a526d53` (320 files) |
 | Generator chosen | ort 99.0.0 (binary from cache) |
 | Format chosen | cyclonedx |
-| Command | `ort -P ort.analyzer.packageManagers.PIP.options.analyzeSetupPyInsecurely=false analyze -i /home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/downloads/repos/ocre-runtime -o <work>/ort-analyzer -f JSON && ort report -i <work>/ort-analyzer/analyzer-result.json -o <work>/ort-report -f CycloneDX -O CycloneDX=output.file.formats=json` |
+| Command | `ort -P ort.analyzer.packageManagers.PIP.options.analyzeSetupPyInsecurely=false analyze -i 1_analysis_object/sbomcheck/downloads/repos/ocre-runtime -o <work>/ort-analyzer -f JSON && ort report -i <work>/ort-analyzer/analyzer-result.json -o <work>/ort-report -f CycloneDX -O CycloneDX=output.file.formats=json` |
 | Generator issues | 8, for example: GitHub Action failed to resolve dependencies for path '.github/workflows/devcontainer-linux.yml': IOException: Cannot run program "abom": Exec failed, error: 2 (No such file or directory) Caused by: I (all in generator.log) |
 | SBOM file | `/tmp/review/gen/out/ocre-runtime/ort-cyclonedx-checkout/sbom.ort-99.0.0.cdx.json` |
 | SBOM format | CycloneDX 1.6 |

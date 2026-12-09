@@ -4,11 +4,11 @@
 
 | | |
 |---|---|
-| Input | `/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/downloads/repos/openleadr-rs` |
+| Input | `1_analysis_object/sbomcheck/downloads/repos/openleadr-rs` |
 | Input tree SHA-256 | `4332dd5589e4c7a0cba92e371645e2a5c1de603288a42acf1a60ce6ca53373d1` (200 files) |
 | Generator chosen | ort 99.0.0 (binary from cache) |
 | Format chosen | spdx |
-| Command | `ort -P ort.analyzer.packageManagers.PIP.options.analyzeSetupPyInsecurely=false analyze -i /home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/downloads/repos/openleadr-rs -o <work>/ort-analyzer -f JSON && ort report -i <work>/ort-analyzer/analyzer-result.json -o <work>/ort-report -f SpdxDocument -O SpdxDocument=output.file.formats=json -O SpdxDocument=spdxVersion=SPDX-2.3` |
+| Command | `ort -P ort.analyzer.packageManagers.PIP.options.analyzeSetupPyInsecurely=false analyze -i 1_analysis_object/sbomcheck/downloads/repos/openleadr-rs -o <work>/ort-analyzer -f JSON && ort report -i <work>/ort-analyzer/analyzer-result.json -o <work>/ort-report -f SpdxDocument -O SpdxDocument=output.file.formats=json -O SpdxDocument=spdxVersion=SPDX-2.3` |
 | Generator issues | 3, for example: GitHub Action failed to resolve dependencies for path '.github/workflows/checks.yml': IOException: Cannot run program "abom": Exec failed, error: 2 (No such file or directory) Caused by: IOException:  (all in generator.log) |
 | SBOM file | `/tmp/review/gen/out/openleadr-rs/ort-spdx-checkout/sbom.ort-99.0.0.spdx.json` |
 | SBOM format | SPDX 2.3 |

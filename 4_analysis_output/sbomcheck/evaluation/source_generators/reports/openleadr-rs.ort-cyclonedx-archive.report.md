@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| Input | `/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/downloads/archives/openleadr-rs.tar.gz` |
+| Input | `1_analysis_object/sbomcheck/downloads/archives/openleadr-rs.tar.gz` |
 | Input SHA-256 | `818935c7db00499aeea87bf67dc8660a6b5e767c7ae8e926941a0657d5053be5` |
 | Generator chosen | ort 99.0.0 (binary from cache) |
 | Format chosen | cyclonedx |

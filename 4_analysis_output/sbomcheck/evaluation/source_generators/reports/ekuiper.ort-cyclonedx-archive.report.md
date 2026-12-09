@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| Input | `/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/downloads/archives/ekuiper.tar.gz` |
+| Input | `1_analysis_object/sbomcheck/downloads/archives/ekuiper.tar.gz` |
 | Input SHA-256 | `ac345287213ffd0ba07fe8779b3d5b0a31334c24461bd0e9e97bcc27411730e8` |
 | Generator chosen | ort 99.0.0 (binary from cache) |
 | Format chosen | cyclonedx |

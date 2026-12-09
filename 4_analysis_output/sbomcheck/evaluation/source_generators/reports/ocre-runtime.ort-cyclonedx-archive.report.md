@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| Input | `/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/downloads/archives/ocre-runtime.tar.gz` |
+| Input | `1_analysis_object/sbomcheck/downloads/archives/ocre-runtime.tar.gz` |
 | Input SHA-256 | `a8d80ba8a2164da709534186cf919d065d471db8d4d34d63d0c3eaaa42f7f4b8` |
 | Generator chosen | ort 99.0.0 (binary from cache) |
 | Format chosen | cyclonedx |

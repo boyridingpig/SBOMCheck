@@ -4,11 +4,11 @@
 
 | | |
 |---|---|
-| Input | `/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/downloads/repos/fledge` |
+| Input | `1_analysis_object/sbomcheck/downloads/repos/fledge` |
 | Input tree SHA-256 | `d73b44b7bebf34e515997892eeeeac58e883135687b421425f9d28a249e0de96` (3023 files) |
 | Generator chosen | ort 99.0.0 (binary from cache) |
 | Format chosen | spdx |
-| Command | `ort -P ort.analyzer.packageManagers.PIP.options.analyzeSetupPyInsecurely=false analyze -i /home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/downloads/repos/fledge -o <work>/ort-analyzer -f JSON && ort report -i <work>/ort-analyzer/analyzer-result.json -o <work>/ort-report -f SpdxDocument -O SpdxDocument=output.file.formats=json -O SpdxDocument=spdxVersion=SPDX-2.3` |
+| Command | `ort -P ort.analyzer.packageManagers.PIP.options.analyzeSetupPyInsecurely=false analyze -i 1_analysis_object/sbomcheck/downloads/repos/fledge -o <work>/ort-analyzer -f JSON && ort report -i <work>/ort-analyzer/analyzer-result.json -o <work>/ort-report -f SpdxDocument -O SpdxDocument=output.file.formats=json -O SpdxDocument=spdxVersion=SPDX-2.3` |
 | Generator issues | 5, for example: GitHub Action failed to resolve dependencies for path '.github/workflows/checker.yml': IOException: Cannot run program "abom": Exec failed, error: 2 (No such file or directory) Caused by: IOException: (all in generator.log) |
 | SBOM file | `/tmp/review/gen/out/fledge/ort-spdx-checkout/sbom.ort-99.0.0.spdx.json` |
 | SBOM format | SPDX 2.3 |

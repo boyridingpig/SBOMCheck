@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| Input | `/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json` |
+| Input | `1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json` |
 | Input SHA-256 | `1faaf908d9b7ca025f1306fd7297c5f796c38bfebc13512c6b72c7a29ed50c18` |
-| SBOM file | `/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json` |
+| SBOM file | `1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json` |
 | SBOM format | SPDX 2.3 |
 | Tool recorded in the SBOM | syft 1.57.1 |
 | Components | 36 |

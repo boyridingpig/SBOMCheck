@@ -4,12 +4,12 @@
 
 | | |
 |---|---|
-| Input | `/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/input/demo-iot-gateway.tar.gz` |
+| Input | `4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/input/demo-iot-gateway.tar.gz` |
 | Input SHA-256 | `ddca2af263cc3c5ea9a05b424d71752a8a28022cdf9d695c60b2155e4734af25` |
 | Generator chosen | syft 1.57.1 (binary from cache) |
 | Format chosen | cyclonedx |
-| Command | `syft scan dir:<source> -q -o cyclonedx-json=/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json` |
-| SBOM file | `/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json` |
+| Command | `syft scan dir:<source> -q -o cyclonedx-json=4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json` |
+| SBOM file | `4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json` |
 | SBOM format | CycloneDX 1.7 |
 | Tool recorded in the SBOM | syft 1.57.1 |
 | Components | 5 |

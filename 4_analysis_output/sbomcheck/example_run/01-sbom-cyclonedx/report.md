@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| Input | `/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.cdxgen13.cdx.json` |
+| Input | `1_analysis_object/sbomcheck/samples/sboms/nanomq.cdxgen13.cdx.json` |
 | Input SHA-256 | `e40dd245243e3f26d3d93617cc68e8477b405e15d38827672f782f6c4e12be47` |
-| SBOM file | `/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.cdxgen13.cdx.json` |
+| SBOM file | `1_analysis_object/sbomcheck/samples/sboms/nanomq.cdxgen13.cdx.json` |
 | SBOM format | CycloneDX 1.7 |
 | Tool recorded in the SBOM | git, pnpm, cdxgen 13.8.0 |
 | Components | 41 |

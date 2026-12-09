@@ -4,11 +4,11 @@
 
 | | |
 |---|---|
-| Input | `/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/downloads/repos/ekuiper` |
+| Input | `1_analysis_object/sbomcheck/downloads/repos/ekuiper` |
 | Input tree SHA-256 | `21e69620a07d302fd8c43607cd58fe8666f00fec67b1ebd9de16d7fed40c45bf` (1984 files) |
 | Generator chosen | ort 99.0.0 (binary from cache) |
 | Format chosen | spdx |
-| Command | `ort -P ort.analyzer.packageManagers.PIP.options.analyzeSetupPyInsecurely=false analyze -i /home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/downloads/repos/ekuiper -o <work>/ort-analyzer -f JSON && ort report -i <work>/ort-analyzer/analyzer-result.json -o <work>/ort-report -f SpdxDocument -O SpdxDocument=output.file.formats=json -O SpdxDocument=spdxVersion=SPDX-2.3` |
+| Command | `ort -P ort.analyzer.packageManagers.PIP.options.analyzeSetupPyInsecurely=false analyze -i 1_analysis_object/sbomcheck/downloads/repos/ekuiper -o <work>/ort-analyzer -f JSON && ort report -i <work>/ort-analyzer/analyzer-result.json -o <work>/ort-report -f SpdxDocument -O SpdxDocument=output.file.formats=json -O SpdxDocument=spdxVersion=SPDX-2.3` |
 | Generator issues | 19, for example: GitHub Action failed to resolve dependencies for path '.github/workflows/build_base_image.yaml': IOException: Cannot run program "abom": Exec failed, error: 2 (No such file or directory) Caused by: IO (all in generator.log) |
 | SBOM file | `/tmp/review/gen/out/ekuiper/ort-spdx-checkout/sbom.ort-99.0.0.spdx.json` |
 | SBOM format | SPDX 2.3 |

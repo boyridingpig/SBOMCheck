@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| Input | `/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/downloads/archives/fledge.tar.gz` |
+| Input | `1_analysis_object/sbomcheck/downloads/archives/fledge.tar.gz` |
 | Input SHA-256 | `d862772cde6b0786200ee1148c9328395321a1f3fef4c61f1e1992fb7e24fcdd` |
 | Generator chosen | ort 99.0.0 (binary from cache) |
 | Format chosen | spdx |
