@@ -1,0 +1,63 @@
+sbom,file,format,format_version,components,bytes,rules_reported,checker_seconds,error,sbomcheck_format_and_consistency_errors,cyclonedx_cli,sbom_utility,spdx_tools_via_ntia_checker
+ekuiper/ort-cyclonedx-archive,sbom.ort-99.0.0.cdx.json,CycloneDX,1.6,25,54148,16,1.17,,,valid,valid,
+ekuiper/ort-cyclonedx-checkout,sbom.ort-99.0.0.cdx.json,CycloneDX,1.6,25,54070,16,1.20,,,valid,valid,
+ekuiper/ort-spdx-archive,sbom.ort-99.0.0.spdx.json,SPDX,2.3,30,21686,17,1.05,,,,valid,valid
+ekuiper/ort-spdx-checkout,sbom.ort-99.0.0.spdx.json,SPDX,2.3,30,21686,17,0.95,,,,valid,valid
+ekuiper/scancodeio-cyclonedx-archive,sbom.scancodeio-38.2.0.cdx.json,CycloneDX,1.6,8,9616,14,1.31,,,valid,valid,
+ekuiper/scancodeio-spdx-archive,sbom.scancodeio-38.2.0.spdx.json,SPDX,2.3,2600,2200278,18,1.74,,FMT-TIMESTAMP(1),,no verdict,invalid
+fledge/ort-cyclonedx-archive,sbom.ort-99.0.0.cdx.json,CycloneDX,1.6,88,769055,17,1.60,,C-DANGLING-DEP(2),valid,valid,
+fledge/ort-cyclonedx-checkout,sbom.ort-99.0.0.cdx.json,CycloneDX,1.6,88,768986,17,1.54,,C-DANGLING-DEP(2),valid,valid,
+fledge/ort-cyclonedx-directory,sbom.ort-99.0.0.cdx.json,CycloneDX,1.6,88,768572,17,1.79,,C-DANGLING-DEP(2),valid,valid,
+fledge/ort-spdx-archive,sbom.ort-99.0.0.spdx.json,SPDX,2.3,215,277322,18,1.11,,C-DANGLING-DEP(4),,valid,invalid
+fledge/ort-spdx-checkout,sbom.ort-99.0.0.spdx.json,SPDX,2.3,215,277322,18,1.13,,C-DANGLING-DEP(4),,valid,invalid
+fledge/ort-spdx-directory,sbom.ort-99.0.0.spdx.json,SPDX,2.3,215,276638,18,1.16,,C-DANGLING-DEP(4),,valid,invalid
+fledge/scancodeio-cyclonedx-archive,sbom.scancodeio-38.2.0.cdx.json,CycloneDX,1.6,3,4441,13,1.18,,,valid,valid,
+fledge/scancodeio-spdx-archive,sbom.scancodeio-38.2.0.spdx.json,SPDX,2.3,66,54185,17,1.03,,FMT-TIMESTAMP(1),,no verdict,invalid
+ocre-runtime/ort-cyclonedx-archive,sbom.ort-99.0.0.cdx.json,CycloneDX,1.6,12,7224,15,1.12,,,valid,valid,
+ocre-runtime/ort-cyclonedx-checkout,sbom.ort-99.0.0.cdx.json,CycloneDX,1.6,12,7182,15,1.11,,,valid,valid,
+ocre-runtime/ort-spdx-archive,sbom.ort-99.0.0.spdx.json,SPDX,2.3,11,5437,16,1.07,,,,valid,valid
+ocre-runtime/ort-spdx-checkout,sbom.ort-99.0.0.spdx.json,SPDX,2.3,11,5437,16,1.07,,,,valid,valid
+ocre-runtime/scancodeio-cyclonedx-archive,sbom.scancodeio-38.2.0.cdx.json,CycloneDX,1.6,1,1181,17,1.02,,,valid,valid,
+ocre-runtime/scancodeio-spdx-archive,sbom.scancodeio-38.2.0.spdx.json,SPDX,2.3,1,1361,21,1.03,,FMT-TIMESTAMP(1),,no verdict,invalid
+openleadr-rs/ort-cyclonedx-archive,sbom.ort-99.0.0.cdx.json,CycloneDX,1.6,389,3925526,17,3.47,,C-DANGLING-DEP(8),valid,valid,
+openleadr-rs/ort-cyclonedx-checkout,sbom.ort-99.0.0.cdx.json,CycloneDX,1.6,389,3925454,17,3.70,,C-DANGLING-DEP(8),valid,valid,
+openleadr-rs/ort-spdx-archive,sbom.ort-99.0.0.spdx.json,SPDX,2.3,1150,1528986,18,1.51,,C-DANGLING-DEP(110),,valid,invalid
+openleadr-rs/ort-spdx-checkout,sbom.ort-99.0.0.spdx.json,SPDX,2.3,1150,1528986,18,1.44,,C-DANGLING-DEP(110),,valid,invalid
+openleadr-rs/scancodeio-cyclonedx-archive,sbom.scancodeio-38.2.0.cdx.json,CycloneDX,1.6,4,4268,13,1.19,,,valid,valid,
+openleadr-rs/scancodeio-spdx-archive,sbom.scancodeio-38.2.0.spdx.json,SPDX,2.3,540,429784,17,1.24,,FMT-TIMESTAMP(1),,no verdict,invalid
+client-sdk-fidoiot/cdxgen-12.8.6-cyclonedx,sbom.cdxgen-12.8.6.cdx.json,CycloneDX,1.7,3,8138,10,1.02,,,valid,no verdict,
+client-sdk-fidoiot/cdxgen-13.8.0-cyclonedx,sbom.cdxgen-13.8.0.cdx.json,CycloneDX,1.7,3,8142,11,1.06,,,valid,no verdict,
+client-sdk-fidoiot/syft-1.57.1-cyclonedx,sbom.syft-1.57.1.cdx.json,CycloneDX,1.7,5,4053,16,1.12,,,valid,no verdict,
+client-sdk-fidoiot/syft-1.57.1-spdx,sbom.syft-1.57.1.spdx.json,SPDX,2.3,4,7891,13,1.07,,,,valid,valid
+client-sdk-fidoiot/trivy-0.76.2-cyclonedx,sbom.trivy-0.76.2.cdx.json,CycloneDX,1.7,1,1012,17,1.10,,,valid,no verdict,
+client-sdk-fidoiot/trivy-0.76.2-spdx,sbom.trivy-0.76.2.spdx.json,SPDX,2.3,1,1177,17,1.09,,,,valid,valid
+device-sdk-c/cdxgen-12.8.6-cyclonedx,sbom.cdxgen-12.8.6.cdx.json,CycloneDX,1.7,3,5825,12,1.10,,,valid,no verdict,
+device-sdk-c/cdxgen-13.8.0-cyclonedx,sbom.cdxgen-13.8.0.cdx.json,CycloneDX,1.7,18,13250,13,1.22,,,valid,no verdict,
+device-sdk-c/syft-1.57.1-cyclonedx,sbom.syft-1.57.1.cdx.json,CycloneDX,1.7,5,6650,16,1.16,,,valid,no verdict,
+device-sdk-c/syft-1.57.1-spdx,sbom.syft-1.57.1.spdx.json,SPDX,2.3,3,10711,13,0.91,,,,valid,valid
+device-sdk-c/trivy-0.76.2-cyclonedx,sbom.trivy-0.76.2.cdx.json,CycloneDX,1.7,1,1006,17,1.10,,,valid,no verdict,
+device-sdk-c/trivy-0.76.2-spdx,sbom.trivy-0.76.2.spdx.json,SPDX,2.3,1,1159,17,0.98,,,,valid,valid
+ekuiper/cdxgen-12.8.6-cyclonedx,sbom.cdxgen-12.8.6.cdx.json,CycloneDX,1.7,454,235194,13,1.44,,,valid,no verdict,
+ekuiper/cdxgen-13.8.0-cyclonedx,sbom.cdxgen-13.8.0.cdx.json,CycloneDX,1.7,458,234118,14,1.47,,,valid,no verdict,
+ekuiper/syft-1.57.1-cyclonedx,sbom.syft-1.57.1.cdx.json,CycloneDX,1.7,511,383893,16,1.43,,,valid,no verdict,
+ekuiper/syft-1.57.1-spdx,sbom.syft-1.57.1.spdx.json,SPDX,2.3,492,669160,13,1.33,,,,valid,valid
+ekuiper/trivy-0.76.2-cyclonedx,sbom.trivy-0.76.2.cdx.json,CycloneDX,1.7,447,302420,13,1.35,,,valid,no verdict,
+ekuiper/trivy-0.76.2-spdx,sbom.trivy-0.76.2.spdx.json,SPDX,2.3,447,562569,13,1.29,,,,valid,valid
+fledge/cdxgen-12.8.6-cyclonedx,sbom.cdxgen-12.8.6.cdx.json,CycloneDX,1.7,81,73603,14,1.21,,C-DUP-REF(2),valid,no verdict,
+fledge/cdxgen-13.8.0-cyclonedx,sbom.cdxgen-13.8.0.cdx.json,CycloneDX,1.7,84,88639,15,1.26,,C-DUP-REF(2),valid,no verdict,
+fledge/syft-1.57.1-cyclonedx,sbom.syft-1.57.1.cdx.json,CycloneDX,1.7,63,93087,16,1.15,,,valid,no verdict,
+fledge/syft-1.57.1-spdx,sbom.syft-1.57.1.spdx.json,SPDX,2.3,55,162286,13,1.36,,,,valid,valid
+fledge/trivy-0.76.2-cyclonedx,sbom.trivy-0.76.2.cdx.json,CycloneDX,1.7,22,10016,13,1.10,,,valid,no verdict,
+fledge/trivy-0.76.2-spdx,sbom.trivy-0.76.2.spdx.json,SPDX,2.3,22,21846,13,1.06,,,,valid,valid
+nanomq/cdxgen-12.8.6-cyclonedx,sbom.cdxgen-12.8.6.cdx.json,CycloneDX,1.7,37,67364,13,1.11,,,valid,no verdict,
+nanomq/cdxgen-13.8.0-cyclonedx,sbom.cdxgen-13.8.0.cdx.json,CycloneDX,1.7,41,67870,14,1.12,,,valid,no verdict,
+nanomq/syft-1.57.1-cyclonedx,sbom.syft-1.57.1.cdx.json,CycloneDX,1.7,48,43555,16,0.98,,,valid,no verdict,
+nanomq/syft-1.57.1-spdx,sbom.syft-1.57.1.spdx.json,SPDX,2.3,36,82140,13,1.26,,,,valid,valid
+nanomq/trivy-0.76.2-cyclonedx,sbom.trivy-0.76.2.cdx.json,CycloneDX,1.7,1,1000,17,0.93,,,valid,no verdict,
+nanomq/trivy-0.76.2-spdx,sbom.trivy-0.76.2.spdx.json,SPDX,2.3,1,1141,17,1.05,,,,valid,valid
+ocre-runtime/cdxgen-12.8.6-cyclonedx,sbom.cdxgen-12.8.6.cdx.json,CycloneDX,1.7,22,28723,13,1.15,,,valid,no verdict,
+ocre-runtime/cdxgen-13.8.0-cyclonedx,sbom.cdxgen-13.8.0.cdx.json,CycloneDX,1.7,28,34022,14,1.24,,,valid,no verdict,
+ocre-runtime/syft-1.57.1-cyclonedx,sbom.syft-1.57.1.cdx.json,CycloneDX,1.7,35,32012,16,1.06,,,valid,no verdict,
+ocre-runtime/syft-1.57.1-spdx,sbom.syft-1.57.1.spdx.json,SPDX,2.3,27,60165,13,0.85,,,,valid,valid
+ocre-runtime/trivy-0.76.2-cyclonedx,sbom.trivy-0.76.2.cdx.json,CycloneDX,1.7,1,1006,17,1.12,,,valid,no verdict,
+ocre-runtime/trivy-0.76.2-spdx,sbom.trivy-0.76.2.spdx.json,SPDX,2.3,1,1159,17,1.03,,,,valid,valid

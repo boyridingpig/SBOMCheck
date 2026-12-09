@@ -1,0 +1,11 @@
+.DS_Store
+*.pyc
+__pycache__/
+venv/
+.venv/
+
+# runtime output from jbomaudit
+3_security_analysis/jbomaudit/results/
+3_security_analysis/jbomaudit/metaDB/
+*.egg-info/
+build/

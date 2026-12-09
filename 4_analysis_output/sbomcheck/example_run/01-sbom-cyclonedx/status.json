@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "sbomcheck_version": "0.5.4",
+  "status": "completed",
+  "exit_code": 0,
+  "outcome": "no finding at or above --fail-on",
+  "failed_step": null,
+  "error": null,
+  "fail_on": "error",
+  "date": "2026-11-22T05:29:08Z",
+  "input": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.cdxgen13.cdx.json",
+  "input_kind": "sbom",
+  "input_identity": {
+    "sha256": "e40dd245243e3f26d3d93617cc68e8477b405e15d38827672f782f6c4e12be47",
+    "bytes": 71511
+  },
+  "pipeline": "check-only",
+  "generator": null,
+  "config": {
+    "profiles": [
+      "ntia-2021",
+      "cisa-2026"
+    ],
+    "fail_on": "error",
+    "tool": null,
+    "tool_version": null,
+    "format": null,
+    "no_download": false,
+    "allow_unsupported_runtime": false,
+    "coverage": true
+  },
+  "host": {
+    "system": "Linux",
+    "release": "6.18.44-fc-v726",
+    "machine": "x86_64",
+    "python": "3.13.18"
+  },
+  "findings": {
+    "error": 0,
+    "warning": 13,
+    "note": 1
+  },
+  "files": [
+    "report.json",
+    "report.md",
+    "report.sarif",
+    "status.json"
+  ]
+}

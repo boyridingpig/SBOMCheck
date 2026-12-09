@@ -1,0 +1,124 @@
+kind,pair,project,status,reason,similarity,package_overlap,version_agreement,purl_agreement,components_a,components_b,matched,full,partial_version_differs,partial_version_absent,only_a,only_b,purl_pairs,a,b
+version,cdxgen cyclonedx (archive): 12.8.6 vs 13.8.0,client-sdk-fidoiot,counted,,1.0,1.0,1.0,1.0,3,3,3,3,0,0,0,0,3,cdxgen-12.8.6-cyclonedx,cdxgen-13.8.0-cyclonedx
+tool,cyclonedx: cdxgen 12.8.6 vs syft 1.57.1,client-sdk-fidoiot,counted,,1.0,1.0,1.0,1.0,3,3,3,3,0,0,0,0,3,cdxgen-12.8.6-cyclonedx,syft-1.57.1-cyclonedx
+tool,cyclonedx: cdxgen 12.8.6 vs trivy 0.76.2,client-sdk-fidoiot,not counted,no component to compare on side B,,,,,,,,,,,,,,cdxgen-12.8.6-cyclonedx,trivy-0.76.2-cyclonedx
+tool,cyclonedx: cdxgen 13.8.0 vs syft 1.57.1,client-sdk-fidoiot,counted,,1.0,1.0,1.0,1.0,3,3,3,3,0,0,0,0,3,cdxgen-13.8.0-cyclonedx,syft-1.57.1-cyclonedx
+tool,cyclonedx: cdxgen 13.8.0 vs trivy 0.76.2,client-sdk-fidoiot,not counted,no component to compare on side B,,,,,,,,,,,,,,cdxgen-13.8.0-cyclonedx,trivy-0.76.2-cyclonedx
+format,syft 1.57.1 (archive): cyclonedx vs spdx,client-sdk-fidoiot,counted,,1.0,1.0,1.0,1.0,3,3,3,3,0,0,0,0,3,syft-1.57.1-cyclonedx,syft-1.57.1-spdx
+tool,cyclonedx: syft 1.57.1 vs trivy 0.76.2,client-sdk-fidoiot,not counted,no component to compare on side B,,,,,,,,,,,,,,syft-1.57.1-cyclonedx,trivy-0.76.2-cyclonedx
+tool,spdx: syft 1.57.1 vs trivy 0.76.2,client-sdk-fidoiot,not counted,no component to compare on side B,,,,,,,,,,,,,,syft-1.57.1-spdx,trivy-0.76.2-spdx
+format,trivy 0.76.2 (archive): cyclonedx vs spdx,client-sdk-fidoiot,not counted,no component to compare on either side,,,,,,,,,,,,,,trivy-0.76.2-cyclonedx,trivy-0.76.2-spdx
+version,cdxgen cyclonedx (archive): 12.8.6 vs 13.8.0,device-sdk-c,counted,,0.1667,0.1667,1.0,1.0,3,18,3,3,0,0,0,15,3,cdxgen-12.8.6-cyclonedx,cdxgen-13.8.0-cyclonedx
+tool,cyclonedx: cdxgen 12.8.6 vs syft 1.57.1,device-sdk-c,counted,,0.0,0.0,,,3,1,0,0,0,0,3,1,0,cdxgen-12.8.6-cyclonedx,syft-1.57.1-cyclonedx
+tool,cyclonedx: cdxgen 12.8.6 vs trivy 0.76.2,device-sdk-c,not counted,no component to compare on side B,,,,,,,,,,,,,,cdxgen-12.8.6-cyclonedx,trivy-0.76.2-cyclonedx
+tool,cyclonedx: cdxgen 13.8.0 vs syft 1.57.1,device-sdk-c,counted,,0.0,0.0,,,18,1,0,0,0,0,18,1,0,cdxgen-13.8.0-cyclonedx,syft-1.57.1-cyclonedx
+tool,cyclonedx: cdxgen 13.8.0 vs trivy 0.76.2,device-sdk-c,not counted,no component to compare on side B,,,,,,,,,,,,,,cdxgen-13.8.0-cyclonedx,trivy-0.76.2-cyclonedx
+format,syft 1.57.1 (archive): cyclonedx vs spdx,device-sdk-c,counted,,1.0,1.0,1.0,1.0,1,1,1,1,0,0,0,0,1,syft-1.57.1-cyclonedx,syft-1.57.1-spdx
+tool,cyclonedx: syft 1.57.1 vs trivy 0.76.2,device-sdk-c,not counted,no component to compare on side B,,,,,,,,,,,,,,syft-1.57.1-cyclonedx,trivy-0.76.2-cyclonedx
+tool,spdx: syft 1.57.1 vs trivy 0.76.2,device-sdk-c,not counted,no component to compare on side B,,,,,,,,,,,,,,syft-1.57.1-spdx,trivy-0.76.2-spdx
+format,trivy 0.76.2 (archive): cyclonedx vs spdx,device-sdk-c,not counted,no component to compare on either side,,,,,,,,,,,,,,trivy-0.76.2-cyclonedx,trivy-0.76.2-spdx
+version,cdxgen cyclonedx (archive): 12.8.6 vs 13.8.0,ekuiper,counted,,0.9078,0.9078,1.0,1.0,453,457,433,433,0,0,20,24,433,cdxgen-12.8.6-cyclonedx,cdxgen-13.8.0-cyclonedx
+tool,cyclonedx: cdxgen 12.8.6 vs ort 99.0.0,ekuiper,counted,,0.0,0.0,,,453,24,0,0,0,0,453,24,0,cdxgen-12.8.6-cyclonedx,ort-cyclonedx-archive
+tool,cyclonedx: cdxgen 12.8.6 vs scancodeio 38.2.0,ekuiper,counted,,0.0022,0.0044,0.0,0.0,453,7,2,0,0,2,451,5,2,cdxgen-12.8.6-cyclonedx,scancodeio-cyclonedx-archive
+tool,cyclonedx: cdxgen 12.8.6 vs syft 1.57.1,ekuiper,counted,,0.9868,0.989,0.9956,0.9956,453,452,450,448,2,0,3,2,450,cdxgen-12.8.6-cyclonedx,syft-1.57.1-cyclonedx
+tool,cyclonedx: cdxgen 12.8.6 vs trivy 0.76.2,ekuiper,counted,,0.8282,0.8282,1.0,1.0,453,430,400,400,0,0,53,30,400,cdxgen-12.8.6-cyclonedx,trivy-0.76.2-cyclonedx
+tool,cyclonedx: cdxgen 13.8.0 vs ort 99.0.0,ekuiper,counted,,0.0,0.0,,,457,24,0,0,0,0,457,24,0,cdxgen-13.8.0-cyclonedx,ort-cyclonedx-archive
+tool,cyclonedx: cdxgen 13.8.0 vs scancodeio 38.2.0,ekuiper,counted,,0.0087,0.0087,1.0,1.0,457,7,4,4,0,0,453,3,4,cdxgen-13.8.0-cyclonedx,scancodeio-cyclonedx-archive
+tool,cyclonedx: cdxgen 13.8.0 vs syft 1.57.1,ekuiper,counted,,0.8956,0.8977,0.9953,0.9953,457,452,430,428,2,0,27,22,430,cdxgen-13.8.0-cyclonedx,syft-1.57.1-cyclonedx
+tool,cyclonedx: cdxgen 13.8.0 vs trivy 0.76.2,ekuiper,counted,,0.9158,0.9158,1.0,1.0,457,430,424,424,0,0,33,6,424,cdxgen-13.8.0-cyclonedx,trivy-0.76.2-cyclonedx
+input,ort 99.0.0 cyclonedx: checkout vs archive,ekuiper,counted,,1.0,1.0,1.0,1.0,24,24,24,24,0,0,0,0,24,ort-cyclonedx-checkout,ort-cyclonedx-archive
+format,ort 99.0.0 (archive): cyclonedx vs spdx,ekuiper,counted,,0.9583,0.9583,1.0,1.0,24,23,23,23,0,0,1,0,4,ort-cyclonedx-archive,ort-spdx-archive
+tool,cyclonedx: ort 99.0.0 vs scancodeio 38.2.0,ekuiper,counted,,0.0,0.0,,,24,7,0,0,0,0,24,7,0,ort-cyclonedx-archive,scancodeio-cyclonedx-archive
+tool,cyclonedx: ort 99.0.0 vs syft 1.57.1,ekuiper,counted,,0.0021,0.0021,1.0,1.0,24,452,1,1,0,0,23,451,1,ort-cyclonedx-archive,syft-1.57.1-cyclonedx
+tool,cyclonedx: ort 99.0.0 vs trivy 0.76.2,ekuiper,counted,,0.0111,0.0111,1.0,,24,430,5,5,0,0,19,425,0,ort-cyclonedx-archive,trivy-0.76.2-cyclonedx
+format,ort 99.0.0 (checkout): cyclonedx vs spdx,ekuiper,counted,,0.9583,0.9583,1.0,1.0,24,23,23,23,0,0,1,0,4,ort-cyclonedx-checkout,ort-spdx-checkout
+input,ort 99.0.0 spdx: checkout vs archive,ekuiper,counted,,1.0,1.0,1.0,1.0,23,23,23,23,0,0,0,0,4,ort-spdx-checkout,ort-spdx-archive
+tool,spdx: ort 99.0.0 vs scancodeio 38.2.0,ekuiper,counted,,0.001,0.001,1.0,1.0,23,2069,2,2,0,0,21,2067,1,ort-spdx-archive,scancodeio-spdx-archive
+tool,spdx: ort 99.0.0 vs syft 1.57.1,ekuiper,counted,,0.0021,0.0021,1.0,1.0,23,452,1,1,0,0,22,451,1,ort-spdx-archive,syft-1.57.1-spdx
+tool,spdx: ort 99.0.0 vs trivy 0.76.2,ekuiper,counted,,0.0112,0.0112,1.0,,23,430,5,5,0,0,18,425,0,ort-spdx-archive,trivy-0.76.2-spdx
+format,scancodeio 38.2.0 (archive): cyclonedx vs spdx,ekuiper,counted,,0.0034,0.0034,1.0,1.0,7,2069,7,7,0,0,0,2062,7,scancodeio-cyclonedx-archive,scancodeio-spdx-archive
+tool,cyclonedx: scancodeio 38.2.0 vs syft 1.57.1,ekuiper,counted,,0.0022,0.0044,0.0,0.0,7,452,2,0,0,2,5,450,2,scancodeio-cyclonedx-archive,syft-1.57.1-cyclonedx
+tool,cyclonedx: scancodeio 38.2.0 vs trivy 0.76.2,ekuiper,counted,,0.0116,0.0116,1.0,1.0,7,430,5,5,0,0,2,425,5,scancodeio-cyclonedx-archive,trivy-0.76.2-cyclonedx
+tool,spdx: scancodeio 38.2.0 vs syft 1.57.1,ekuiper,counted,,0.201,0.201,1.0,1.0,2069,452,422,422,0,0,1647,30,422,scancodeio-spdx-archive,syft-1.57.1-spdx
+tool,spdx: scancodeio 38.2.0 vs trivy 0.76.2,ekuiper,counted,,0.1934,0.1934,1.0,1.0,2069,430,405,405,0,0,1664,25,405,scancodeio-spdx-archive,trivy-0.76.2-spdx
+format,syft 1.57.1 (archive): cyclonedx vs spdx,ekuiper,counted,,1.0,1.0,1.0,1.0,452,452,452,452,0,0,0,0,451,syft-1.57.1-cyclonedx,syft-1.57.1-spdx
+tool,cyclonedx: syft 1.57.1 vs trivy 0.76.2,ekuiper,counted,,0.8299,0.8299,1.0,1.0,452,430,400,400,0,0,52,30,400,syft-1.57.1-cyclonedx,trivy-0.76.2-cyclonedx
+tool,spdx: syft 1.57.1 vs trivy 0.76.2,ekuiper,counted,,0.8299,0.8299,1.0,1.0,452,430,400,400,0,0,52,30,400,syft-1.57.1-spdx,trivy-0.76.2-spdx
+format,trivy 0.76.2 (archive): cyclonedx vs spdx,ekuiper,counted,,1.0,1.0,1.0,1.0,430,430,430,430,0,0,0,0,425,trivy-0.76.2-cyclonedx,trivy-0.76.2-spdx
+version,cdxgen cyclonedx (archive): 12.8.6 vs 13.8.0,fledge,counted,,0.9512,0.9634,0.9747,0.9747,79,82,79,77,0,2,0,3,79,cdxgen-12.8.6-cyclonedx,cdxgen-13.8.0-cyclonedx
+tool,cyclonedx: cdxgen 12.8.6 vs ort 99.0.0,fledge,counted,,0.1458,0.1528,0.9091,0.9091,79,87,22,20,2,0,57,65,22,cdxgen-12.8.6-cyclonedx,ort-cyclonedx-archive
+tool,cyclonedx: cdxgen 12.8.6 vs scancodeio 38.2.0,fledge,counted,,0.0,0.0,,,79,2,0,0,0,0,79,2,0,cdxgen-12.8.6-cyclonedx,scancodeio-cyclonedx-archive
+tool,cyclonedx: cdxgen 12.8.6 vs syft 1.57.1,fledge,counted,,0.3554,0.4096,0.7353,0.7353,79,38,34,25,9,0,45,4,34,cdxgen-12.8.6-cyclonedx,syft-1.57.1-cyclonedx
+tool,cyclonedx: cdxgen 12.8.6 vs trivy 0.76.2,fledge,counted,,0.1905,0.1905,1.0,1.0,79,21,16,16,0,0,63,5,16,cdxgen-12.8.6-cyclonedx,trivy-0.76.2-cyclonedx
+tool,cyclonedx: cdxgen 13.8.0 vs ort 99.0.0,fledge,counted,,0.1429,0.1497,0.9091,0.9091,82,87,22,20,0,2,60,65,22,cdxgen-13.8.0-cyclonedx,ort-cyclonedx-archive
+tool,cyclonedx: cdxgen 13.8.0 vs scancodeio 38.2.0,fledge,counted,,0.006,0.012,0.0,0.0,82,2,1,0,1,0,81,1,1,cdxgen-13.8.0-cyclonedx,scancodeio-cyclonedx-archive
+tool,cyclonedx: cdxgen 13.8.0 vs syft 1.57.1,fledge,counted,,0.343,0.3953,0.7353,0.7353,82,38,34,25,9,0,48,4,34,cdxgen-13.8.0-cyclonedx,syft-1.57.1-cyclonedx
+tool,cyclonedx: cdxgen 13.8.0 vs trivy 0.76.2,fledge,counted,,0.1839,0.1839,1.0,1.0,82,21,16,16,0,0,66,5,16,cdxgen-13.8.0-cyclonedx,trivy-0.76.2-cyclonedx
+input,ort 99.0.0 cyclonedx: checkout vs archive,fledge,counted,,1.0,1.0,1.0,1.0,87,87,87,87,0,0,0,0,87,ort-cyclonedx-checkout,ort-cyclonedx-archive
+input,ort 99.0.0 cyclonedx: archive vs directory,fledge,counted,,0.9828,1.0,0.9655,0.9655,87,87,87,84,0,3,0,0,87,ort-cyclonedx-archive,ort-cyclonedx-directory
+format,ort 99.0.0 (archive): cyclonedx vs spdx,fledge,counted,,0.9885,0.9885,1.0,1.0,87,86,86,86,0,0,1,0,76,ort-cyclonedx-archive,ort-spdx-archive
+tool,cyclonedx: ort 99.0.0 vs scancodeio 38.2.0,fledge,counted,,0.0,0.0,,,87,2,0,0,0,0,87,2,0,ort-cyclonedx-archive,scancodeio-cyclonedx-archive
+tool,cyclonedx: ort 99.0.0 vs syft 1.57.1,fledge,counted,,0.2255,0.2255,1.0,1.0,87,38,23,23,0,0,64,15,23,ort-cyclonedx-archive,syft-1.57.1-cyclonedx
+tool,cyclonedx: ort 99.0.0 vs trivy 0.76.2,fledge,counted,,0.1368,0.1368,1.0,1.0,87,21,13,13,0,0,74,8,13,ort-cyclonedx-archive,trivy-0.76.2-cyclonedx
+input,ort 99.0.0 cyclonedx: checkout vs directory,fledge,counted,,0.9828,1.0,0.9655,0.9655,87,87,87,84,0,3,0,0,87,ort-cyclonedx-checkout,ort-cyclonedx-directory
+format,ort 99.0.0 (checkout): cyclonedx vs spdx,fledge,counted,,0.9885,0.9885,1.0,1.0,87,86,86,86,0,0,1,0,76,ort-cyclonedx-checkout,ort-spdx-checkout
+format,ort 99.0.0 (directory): cyclonedx vs spdx,fledge,counted,,0.9885,0.9885,1.0,1.0,87,86,86,86,0,0,1,0,76,ort-cyclonedx-directory,ort-spdx-directory
+input,ort 99.0.0 spdx: checkout vs archive,fledge,counted,,1.0,1.0,1.0,1.0,86,86,86,86,0,0,0,0,76,ort-spdx-checkout,ort-spdx-archive
+input,ort 99.0.0 spdx: archive vs directory,fledge,counted,,0.9826,1.0,0.9651,1.0,86,86,86,83,0,3,0,0,76,ort-spdx-archive,ort-spdx-directory
+tool,spdx: ort 99.0.0 vs scancodeio 38.2.0,fledge,counted,,0.2663,0.2826,0.8846,0.92,86,32,26,23,1,2,60,6,25,ort-spdx-archive,scancodeio-spdx-archive
+tool,spdx: ort 99.0.0 vs syft 1.57.1,fledge,counted,,0.2277,0.2277,1.0,1.0,86,38,23,23,0,0,63,15,23,ort-spdx-archive,syft-1.57.1-spdx
+tool,spdx: ort 99.0.0 vs trivy 0.76.2,fledge,counted,,0.1383,0.1383,1.0,1.0,86,21,13,13,0,0,73,8,13,ort-spdx-archive,trivy-0.76.2-spdx
+input,ort 99.0.0 spdx: checkout vs directory,fledge,counted,,0.9826,1.0,0.9651,1.0,86,86,86,83,0,3,0,0,76,ort-spdx-checkout,ort-spdx-directory
+format,scancodeio 38.2.0 (archive): cyclonedx vs spdx,fledge,counted,,0.0625,0.0625,1.0,1.0,2,32,2,2,0,0,0,30,2,scancodeio-cyclonedx-archive,scancodeio-spdx-archive
+tool,cyclonedx: scancodeio 38.2.0 vs syft 1.57.1,fledge,counted,,0.0,0.0,,,2,38,0,0,0,0,2,38,0,scancodeio-cyclonedx-archive,syft-1.57.1-cyclonedx
+tool,cyclonedx: scancodeio 38.2.0 vs trivy 0.76.2,fledge,counted,,0.0,0.0,,,2,21,0,0,0,0,2,21,0,scancodeio-cyclonedx-archive,trivy-0.76.2-cyclonedx
+tool,spdx: scancodeio 38.2.0 vs syft 1.57.1,fledge,counted,,0.6667,0.6667,1.0,1.0,32,38,28,28,0,0,4,10,28,scancodeio-spdx-archive,syft-1.57.1-spdx
+tool,spdx: scancodeio 38.2.0 vs trivy 0.76.2,fledge,counted,,0.5143,0.5143,1.0,1.0,32,21,18,18,0,0,14,3,18,scancodeio-spdx-archive,trivy-0.76.2-spdx
+format,syft 1.57.1 (archive): cyclonedx vs spdx,fledge,counted,,1.0,1.0,1.0,1.0,38,38,38,38,0,0,0,0,37,syft-1.57.1-cyclonedx,syft-1.57.1-spdx
+tool,cyclonedx: syft 1.57.1 vs trivy 0.76.2,fledge,counted,,0.439,0.439,1.0,1.0,38,21,18,18,0,0,20,3,18,syft-1.57.1-cyclonedx,trivy-0.76.2-cyclonedx
+tool,spdx: syft 1.57.1 vs trivy 0.76.2,fledge,counted,,0.439,0.439,1.0,1.0,38,21,18,18,0,0,20,3,18,syft-1.57.1-spdx,trivy-0.76.2-spdx
+format,trivy 0.76.2 (archive): cyclonedx vs spdx,fledge,counted,,1.0,1.0,1.0,1.0,21,21,21,21,0,0,0,0,18,trivy-0.76.2-cyclonedx,trivy-0.76.2-spdx
+version,cdxgen cyclonedx (archive): 12.8.6 vs 13.8.0,nanomq,counted,,0.9,0.9,1.0,1.0,36,40,36,36,0,0,0,4,36,cdxgen-12.8.6-cyclonedx,cdxgen-13.8.0-cyclonedx
+tool,cyclonedx: cdxgen 12.8.6 vs syft 1.57.1,nanomq,counted,,0.2683,0.4634,0.1579,0.1579,36,24,19,3,16,0,17,5,19,cdxgen-12.8.6-cyclonedx,syft-1.57.1-cyclonedx
+tool,cyclonedx: cdxgen 12.8.6 vs trivy 0.76.2,nanomq,not counted,no component to compare on side B,,,,,,,,,,,,,,cdxgen-12.8.6-cyclonedx,trivy-0.76.2-cyclonedx
+tool,cyclonedx: cdxgen 13.8.0 vs syft 1.57.1,nanomq,counted,,0.2444,0.4222,0.1579,0.1579,40,24,19,3,16,0,21,5,19,cdxgen-13.8.0-cyclonedx,syft-1.57.1-cyclonedx
+tool,cyclonedx: cdxgen 13.8.0 vs trivy 0.76.2,nanomq,not counted,no component to compare on side B,,,,,,,,,,,,,,cdxgen-13.8.0-cyclonedx,trivy-0.76.2-cyclonedx
+format,syft 1.57.1 (archive): cyclonedx vs spdx,nanomq,counted,,1.0,1.0,1.0,1.0,24,24,24,24,0,0,0,0,22,syft-1.57.1-cyclonedx,syft-1.57.1-spdx
+tool,cyclonedx: syft 1.57.1 vs trivy 0.76.2,nanomq,not counted,no component to compare on side B,,,,,,,,,,,,,,syft-1.57.1-cyclonedx,trivy-0.76.2-cyclonedx
+tool,spdx: syft 1.57.1 vs trivy 0.76.2,nanomq,not counted,no component to compare on side B,,,,,,,,,,,,,,syft-1.57.1-spdx,trivy-0.76.2-spdx
+format,trivy 0.76.2 (archive): cyclonedx vs spdx,nanomq,not counted,no component to compare on either side,,,,,,,,,,,,,,trivy-0.76.2-cyclonedx,trivy-0.76.2-spdx
+version,cdxgen cyclonedx (archive): 12.8.6 vs 13.8.0,ocre-runtime,counted,,0.7778,0.7778,1.0,1.0,21,27,21,21,0,0,0,6,21,cdxgen-12.8.6-cyclonedx,cdxgen-13.8.0-cyclonedx
+tool,cyclonedx: cdxgen 12.8.6 vs ort 99.0.0,ocre-runtime,counted,,0.0,0.0,,,21,11,0,0,0,0,21,11,0,cdxgen-12.8.6-cyclonedx,ort-cyclonedx-archive
+tool,cyclonedx: cdxgen 12.8.6 vs scancodeio 38.2.0,ocre-runtime,not counted,no component to compare on side B,,,,,,,,,,,,,,cdxgen-12.8.6-cyclonedx,scancodeio-cyclonedx-archive
+tool,cyclonedx: cdxgen 12.8.6 vs syft 1.57.1,ocre-runtime,counted,,0.2321,0.2857,0.625,0.625,21,15,8,5,3,0,13,7,8,cdxgen-12.8.6-cyclonedx,syft-1.57.1-cyclonedx
+tool,cyclonedx: cdxgen 12.8.6 vs trivy 0.76.2,ocre-runtime,not counted,no component to compare on side B,,,,,,,,,,,,,,cdxgen-12.8.6-cyclonedx,trivy-0.76.2-cyclonedx
+tool,cyclonedx: cdxgen 13.8.0 vs ort 99.0.0,ocre-runtime,counted,,0.0,0.0,,,27,11,0,0,0,0,27,11,0,cdxgen-13.8.0-cyclonedx,ort-cyclonedx-archive
+tool,cyclonedx: cdxgen 13.8.0 vs scancodeio 38.2.0,ocre-runtime,not counted,no component to compare on side B,,,,,,,,,,,,,,cdxgen-13.8.0-cyclonedx,scancodeio-cyclonedx-archive
+tool,cyclonedx: cdxgen 13.8.0 vs syft 1.57.1,ocre-runtime,counted,,0.1912,0.2353,0.625,0.625,27,15,8,5,3,0,19,7,8,cdxgen-13.8.0-cyclonedx,syft-1.57.1-cyclonedx
+tool,cyclonedx: cdxgen 13.8.0 vs trivy 0.76.2,ocre-runtime,not counted,no component to compare on side B,,,,,,,,,,,,,,cdxgen-13.8.0-cyclonedx,trivy-0.76.2-cyclonedx
+input,ort 99.0.0 cyclonedx: checkout vs archive,ocre-runtime,counted,,1.0,1.0,1.0,1.0,11,11,11,11,0,0,0,0,11,ort-cyclonedx-checkout,ort-cyclonedx-archive
+format,ort 99.0.0 (archive): cyclonedx vs spdx,ocre-runtime,counted,,0.9091,0.9091,1.0,,11,10,10,10,0,0,1,0,0,ort-cyclonedx-archive,ort-spdx-archive
+tool,cyclonedx: ort 99.0.0 vs scancodeio 38.2.0,ocre-runtime,not counted,no component to compare on side B,,,,,,,,,,,,,,ort-cyclonedx-archive,scancodeio-cyclonedx-archive
+tool,cyclonedx: ort 99.0.0 vs syft 1.57.1,ocre-runtime,counted,,0.0,0.0,,,11,15,0,0,0,0,11,15,0,ort-cyclonedx-archive,syft-1.57.1-cyclonedx
+tool,cyclonedx: ort 99.0.0 vs trivy 0.76.2,ocre-runtime,not counted,no component to compare on side B,,,,,,,,,,,,,,ort-cyclonedx-archive,trivy-0.76.2-cyclonedx
+format,ort 99.0.0 (checkout): cyclonedx vs spdx,ocre-runtime,counted,,0.9091,0.9091,1.0,,11,10,10,10,0,0,1,0,0,ort-cyclonedx-checkout,ort-spdx-checkout
+input,ort 99.0.0 spdx: checkout vs archive,ocre-runtime,counted,,1.0,1.0,1.0,,10,10,10,10,0,0,0,0,0,ort-spdx-checkout,ort-spdx-archive
+tool,spdx: ort 99.0.0 vs scancodeio 38.2.0,ocre-runtime,not counted,no component to compare on side B,,,,,,,,,,,,,,ort-spdx-archive,scancodeio-spdx-archive
+tool,spdx: ort 99.0.0 vs syft 1.57.1,ocre-runtime,counted,,0.0,0.0,,,10,15,0,0,0,0,10,15,0,ort-spdx-archive,syft-1.57.1-spdx
+tool,spdx: ort 99.0.0 vs trivy 0.76.2,ocre-runtime,not counted,no component to compare on side B,,,,,,,,,,,,,,ort-spdx-archive,trivy-0.76.2-spdx
+format,scancodeio 38.2.0 (archive): cyclonedx vs spdx,ocre-runtime,not counted,no component to compare on either side,,,,,,,,,,,,,,scancodeio-cyclonedx-archive,scancodeio-spdx-archive
+tool,cyclonedx: scancodeio 38.2.0 vs syft 1.57.1,ocre-runtime,not counted,no component to compare on side A,,,,,,,,,,,,,,scancodeio-cyclonedx-archive,syft-1.57.1-cyclonedx
+tool,cyclonedx: scancodeio 38.2.0 vs trivy 0.76.2,ocre-runtime,not counted,no component to compare on either side,,,,,,,,,,,,,,scancodeio-cyclonedx-archive,trivy-0.76.2-cyclonedx
+tool,spdx: scancodeio 38.2.0 vs syft 1.57.1,ocre-runtime,not counted,no component to compare on side A,,,,,,,,,,,,,,scancodeio-spdx-archive,syft-1.57.1-spdx
+tool,spdx: scancodeio 38.2.0 vs trivy 0.76.2,ocre-runtime,not counted,no component to compare on either side,,,,,,,,,,,,,,scancodeio-spdx-archive,trivy-0.76.2-spdx
+format,syft 1.57.1 (archive): cyclonedx vs spdx,ocre-runtime,counted,,1.0,1.0,1.0,1.0,15,15,15,15,0,0,0,0,8,syft-1.57.1-cyclonedx,syft-1.57.1-spdx
+tool,cyclonedx: syft 1.57.1 vs trivy 0.76.2,ocre-runtime,not counted,no component to compare on side B,,,,,,,,,,,,,,syft-1.57.1-cyclonedx,trivy-0.76.2-cyclonedx
+tool,spdx: syft 1.57.1 vs trivy 0.76.2,ocre-runtime,not counted,no component to compare on side B,,,,,,,,,,,,,,syft-1.57.1-spdx,trivy-0.76.2-spdx
+format,trivy 0.76.2 (archive): cyclonedx vs spdx,ocre-runtime,not counted,no component to compare on either side,,,,,,,,,,,,,,trivy-0.76.2-cyclonedx,trivy-0.76.2-spdx
+input,ort 99.0.0 cyclonedx: checkout vs archive,openleadr-rs,counted,,1.0,1.0,1.0,1.0,388,388,388,388,0,0,0,0,388,ort-cyclonedx-checkout,ort-cyclonedx-archive
+format,ort 99.0.0 (archive): cyclonedx vs spdx,openleadr-rs,counted,,0.9974,0.9974,1.0,1.0,388,387,387,387,0,0,1,0,381,ort-cyclonedx-archive,ort-spdx-archive
+tool,cyclonedx: ort 99.0.0 vs scancodeio 38.2.0,openleadr-rs,counted,,0.0039,0.0077,0.0,0.0,388,3,3,0,0,3,385,0,3,ort-cyclonedx-archive,scancodeio-cyclonedx-archive
+format,ort 99.0.0 (checkout): cyclonedx vs spdx,openleadr-rs,counted,,0.9974,0.9974,1.0,1.0,388,387,387,387,0,0,1,0,381,ort-cyclonedx-checkout,ort-spdx-checkout
+input,ort 99.0.0 spdx: checkout vs archive,openleadr-rs,counted,,1.0,1.0,1.0,1.0,387,387,387,387,0,0,0,0,381,ort-spdx-checkout,ort-spdx-archive
+tool,spdx: ort 99.0.0 vs scancodeio 38.2.0,openleadr-rs,counted,,0.829,0.829,1.0,1.0,387,458,383,383,0,0,4,75,381,ort-spdx-archive,scancodeio-spdx-archive
+format,scancodeio 38.2.0 (archive): cyclonedx vs spdx,openleadr-rs,counted,,0.0066,0.0066,1.0,1.0,3,458,3,3,0,0,0,455,3,scancodeio-cyclonedx-archive,scancodeio-spdx-archive

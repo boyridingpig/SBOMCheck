@@ -1,0 +1,3549 @@
+{
+  "schema_version": 4,
+  "sbomcheck_version": "0.5.4",
+  "run": {
+    "date": "2026-11-22T05:29:11Z",
+    "input": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/input/demo-iot-gateway.tar.gz",
+    "input_kind": "archive",
+    "input_identity": {
+      "sha256": "ddca2af263cc3c5ea9a05b424d71752a8a28022cdf9d695c60b2155e4734af25",
+      "bytes": 1486
+    },
+    "pipeline": "generate-and-check",
+    "generator": {
+      "tool": "syft",
+      "version": "1.57.1",
+      "format": "cyclonedx",
+      "binary_source": "cache",
+      "binary": "/tmp/toolcache/syft/1.57.1/syft",
+      "binary_sha256": "de3982edbbc250c4a40764c7b1f30bbf54b681f9b99391ee6b85bfdfa5d4dffe",
+      "command": [
+        "syft",
+        "scan",
+        "dir:<source>",
+        "-q",
+        "-o",
+        "cyclonedx-json=/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+      ],
+      "commands": [
+        [
+          "syft",
+          "scan",
+          "dir:/tmp/sbomcheck-u6de5tn8/demo-iot-gateway",
+          "-q",
+          "-o",
+          "cyclonedx-json=/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+        ]
+      ],
+      "environment": {
+        "SYFT_CHECK_FOR_APP_UPDATE": "false"
+      },
+      "analysis": "reads package manifests and lockfiles in the tree; runs no package manager",
+      "emits": "CycloneDX 1.7 JSON",
+      "exit_code": 0,
+      "issues": [],
+      "seconds": 1.3
+    },
+    "profiles": [
+      "ntia-2021",
+      "cisa-2026"
+    ],
+    "config": {
+      "profiles": [
+        "ntia-2021",
+        "cisa-2026"
+      ],
+      "fail_on": "error",
+      "tool": "syft",
+      "tool_version": "1.57.1",
+      "format": "cyclonedx",
+      "no_download": false,
+      "allow_unsupported_runtime": false,
+      "coverage": true
+    },
+    "host": {
+      "system": "Linux",
+      "release": "6.18.44-fc-v726",
+      "machine": "x86_64",
+      "python": "3.13.18"
+    },
+    "extraction": {
+      "files": 5,
+      "bytes": 2170,
+      "skipped_members": 0,
+      "recorded_commit": null
+    },
+    "sbom": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+    "sbom_sha256": "b6c33c098d3234b2261ee37fb798a2520d1ed701298393b7001197ca7284e4c3",
+    "stage": "pre-build",
+    "status": "completed",
+    "exit_code": 0,
+    "outcome": "no finding at or above --fail-on"
+  },
+  "sbom_summary": {
+    "format": "CycloneDX",
+    "spec_version": "1.7",
+    "components": 5,
+    "described_component": "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway",
+    "tools": [
+      {
+        "name": "syft",
+        "version": "1.57.1",
+        "pointer": "/metadata/tools/components/0"
+      }
+    ],
+    "lifecycles": [],
+    "signature": {
+      "present": false,
+      "structure_valid": null,
+      "verified": "not applicable",
+      "problems": []
+    }
+  },
+  "conformance": [
+    {
+      "profile": "ntia-2021",
+      "title": "NTIA 2021 Minimum Elements for an SBOM",
+      "short_title": "NTIA 2021",
+      "rows": [
+        {
+          "field": "supplier",
+          "label": "Supplier Name",
+          "rule": "NTIA-SUPPLIER-NAME",
+          "minimum": 1,
+          "scope": "component",
+          "where": "components[].supplier.name",
+          "total": 5,
+          "pass": 0,
+          "missing": 5,
+          "malformed": 0,
+          "unspecified": 0,
+          "examples": [
+            "cryptography",
+            "paho-mqtt",
+            "pyserial"
+          ],
+          "result": "missing",
+          "detail": "0 of 5 components",
+          "instances": [
+            {
+              "rule": "NTIA-SUPPLIER-NAME",
+              "status": "missing",
+              "pointer": "/components/0",
+              "expected": "supplier",
+              "observed": null,
+              "reason": "supplier is not given",
+              "component": "cryptography",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "NTIA-SUPPLIER-NAME",
+              "status": "missing",
+              "pointer": "/components/1",
+              "expected": "supplier",
+              "observed": null,
+              "reason": "supplier is not given",
+              "component": "paho-mqtt",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "NTIA-SUPPLIER-NAME",
+              "status": "missing",
+              "pointer": "/components/2",
+              "expected": "supplier",
+              "observed": null,
+              "reason": "supplier is not given",
+              "component": "pyserial",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "NTIA-SUPPLIER-NAME",
+              "status": "missing",
+              "pointer": "/components/3",
+              "expected": "supplier",
+              "observed": null,
+              "reason": "supplier is not given",
+              "component": "/tools/requirements.txt",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "NTIA-SUPPLIER-NAME",
+              "status": "missing",
+              "pointer": "/metadata/component",
+              "expected": "supplier",
+              "observed": null,
+              "reason": "supplier is not given",
+              "component": "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway",
+              "present": false,
+              "valid": null
+            }
+          ],
+          "instance_count": 5
+        },
+        {
+          "field": "name",
+          "label": "Component Name",
+          "rule": "NTIA-COMPONENT-NAME",
+          "minimum": 1,
+          "scope": "component",
+          "where": "components[].name",
+          "total": 5,
+          "pass": 5,
+          "missing": 0,
+          "malformed": 0,
+          "unspecified": 0,
+          "examples": [],
+          "result": "present",
+          "detail": "5 of 5 components",
+          "instances": [],
+          "instance_count": 0
+        },
+        {
+          "field": "version",
+          "label": "Version of the Component",
+          "rule": "NTIA-COMPONENT-VERSION",
+          "minimum": 1,
+          "scope": "component",
+          "where": "components[].version",
+          "total": 5,
+          "pass": 3,
+          "missing": 2,
+          "malformed": 0,
+          "unspecified": 0,
+          "examples": [
+            "/tools/requirements.txt",
+            "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway"
+          ],
+          "result": "partial",
+          "detail": "3 of 5 components",
+          "instances": [
+            {
+              "rule": "NTIA-COMPONENT-VERSION",
+              "status": "missing",
+              "pointer": "/components/3",
+              "expected": "version",
+              "observed": null,
+              "reason": "the component has no version",
+              "component": "/tools/requirements.txt",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "NTIA-COMPONENT-VERSION",
+              "status": "missing",
+              "pointer": "/metadata/component",
+              "expected": "version",
+              "observed": null,
+              "reason": "the component has no version",
+              "component": "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway",
+              "present": false,
+              "valid": null
+            }
+          ],
+          "instance_count": 2
+        },
+        {
+          "field": "identifiers",
+          "label": "Other Unique Identifiers",
+          "rule": "NTIA-UNIQUE-ID",
+          "minimum": 1,
+          "scope": "component",
+          "where": "components[].purl / cpe / swid / swhid / omniborId",
+          "total": 5,
+          "pass": 3,
+          "missing": 2,
+          "malformed": 0,
+          "unspecified": 0,
+          "examples": [
+            "/tools/requirements.txt",
+            "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway"
+          ],
+          "result": "partial",
+          "detail": "3 of 5 components",
+          "instances": [
+            {
+              "rule": "NTIA-UNIQUE-ID",
+              "status": "missing",
+              "pointer": "/components/3",
+              "expected": "purl / cpe / swid / swhid / omniborId",
+              "observed": null,
+              "reason": "no purl, CPE, SWID, SWHID or OmniBOR identifier",
+              "component": "/tools/requirements.txt",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "NTIA-UNIQUE-ID",
+              "status": "missing",
+              "pointer": "/metadata/component",
+              "expected": "purl / cpe / swid / swhid / omniborId",
+              "observed": null,
+              "reason": "no purl, CPE, SWID, SWHID or OmniBOR identifier",
+              "component": "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway",
+              "present": false,
+              "valid": null
+            }
+          ],
+          "instance_count": 2
+        },
+        {
+          "field": "dependency_relationship",
+          "label": "Dependency Relationship",
+          "rule": "NTIA-DEPENDENCY",
+          "minimum": 1,
+          "scope": "component",
+          "where": "dependencies[] (dependsOn), nested components",
+          "total": 5,
+          "pass": 0,
+          "missing": 5,
+          "malformed": 0,
+          "unspecified": 0,
+          "examples": [
+            "cryptography",
+            "paho-mqtt",
+            "pyserial"
+          ],
+          "result": "missing",
+          "detail": "0 of 5 components",
+          "instances": [
+            {
+              "rule": "NTIA-DEPENDENCY",
+              "status": "missing",
+              "pointer": "/components/0",
+              "expected": "dependencies[] entry",
+              "observed": null,
+              "reason": "no depends-on or contains relationship is declared for this component, and it is not declared to have none",
+              "component": "cryptography",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "NTIA-DEPENDENCY",
+              "status": "missing",
+              "pointer": "/components/1",
+              "expected": "dependencies[] entry",
+              "observed": null,
+              "reason": "no depends-on or contains relationship is declared for this component, and it is not declared to have none",
+              "component": "paho-mqtt",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "NTIA-DEPENDENCY",
+              "status": "missing",
+              "pointer": "/components/2",
+              "expected": "dependencies[] entry",
+              "observed": null,
+              "reason": "no depends-on or contains relationship is declared for this component, and it is not declared to have none",
+              "component": "pyserial",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "NTIA-DEPENDENCY",
+              "status": "missing",
+              "pointer": "/components/3",
+              "expected": "dependencies[] entry",
+              "observed": null,
+              "reason": "no depends-on or contains relationship is declared for this component, and it is not declared to have none",
+              "component": "/tools/requirements.txt",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "NTIA-DEPENDENCY",
+              "status": "missing",
+              "pointer": "/metadata/component",
+              "expected": "dependencies[] entry",
+              "observed": null,
+              "reason": "no depends-on or contains relationship is declared for this component, and it is not declared to have none",
+              "component": "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway",
+              "present": false,
+              "valid": null
+            }
+          ],
+          "instance_count": 5
+        },
+        {
+          "field": "author",
+          "label": "Author of SBOM Data",
+          "rule": "NTIA-AUTHOR",
+          "minimum": 1,
+          "scope": "document",
+          "where": "metadata.authors[].name, metadata.manufacturer.name (1.6+)",
+          "status": "missing",
+          "value": "",
+          "origin": "user-supplied",
+          "present": false,
+          "valid": null,
+          "result": "missing",
+          "detail": "",
+          "instances": [
+            {
+              "rule": "NTIA-AUTHOR",
+              "status": "missing",
+              "pointer": "/metadata",
+              "expected": "authors or manufacturer",
+              "observed": null,
+              "reason": "no author is named",
+              "component": null,
+              "present": false,
+              "valid": null
+            }
+          ],
+          "instance_count": 1
+        },
+        {
+          "field": "timestamp",
+          "label": "Timestamp",
+          "rule": "NTIA-TIMESTAMP",
+          "minimum": 1,
+          "scope": "document",
+          "where": "metadata.timestamp",
+          "status": "pass",
+          "value": "2026-11-22T00:29:12-05:00",
+          "origin": "tool-generated",
+          "present": true,
+          "valid": true,
+          "result": "present",
+          "detail": "2026-11-22T00:29:12-05:00",
+          "instances": [],
+          "instance_count": 0
+        }
+      ],
+      "other_fields": [
+        {
+          "field": "hash_value",
+          "label": "Hash of the Component",
+          "rule": "NTIA-REC-HASH",
+          "minimum": 0,
+          "scope": "component",
+          "where": "components[].hashes[].content",
+          "total": 5,
+          "pass": 1,
+          "missing": 4,
+          "malformed": 0,
+          "unspecified": 0,
+          "examples": [
+            "cryptography",
+            "paho-mqtt",
+            "pyserial"
+          ],
+          "result": "partial",
+          "detail": "1 of 5 components",
+          "instances": [
+            {
+              "rule": "NTIA-REC-HASH",
+              "status": "missing",
+              "pointer": "/components/0",
+              "expected": "hashes",
+              "observed": null,
+              "reason": "the component has no hash",
+              "component": "cryptography",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "NTIA-REC-HASH",
+              "status": "missing",
+              "pointer": "/components/1",
+              "expected": "hashes",
+              "observed": null,
+              "reason": "the component has no hash",
+              "component": "paho-mqtt",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "NTIA-REC-HASH",
+              "status": "missing",
+              "pointer": "/components/2",
+              "expected": "hashes",
+              "observed": null,
+              "reason": "the component has no hash",
+              "component": "pyserial",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "NTIA-REC-HASH",
+              "status": "missing",
+              "pointer": "/metadata/component",
+              "expected": "hashes",
+              "observed": null,
+              "reason": "the component has no hash",
+              "component": "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway",
+              "present": false,
+              "valid": null
+            }
+          ],
+          "instance_count": 4
+        },
+        {
+          "field": "generation_context",
+          "label": "Lifecycle Phase",
+          "rule": "NTIA-REC-LIFECYCLE",
+          "minimum": 0,
+          "scope": "document",
+          "where": "metadata.lifecycles[].phase",
+          "status": "missing",
+          "value": "",
+          "origin": "tool-generated",
+          "present": false,
+          "valid": null,
+          "result": "missing",
+          "detail": "",
+          "instances": [
+            {
+              "rule": "NTIA-REC-LIFECYCLE",
+              "status": "missing",
+              "pointer": "/metadata",
+              "expected": "lifecycles",
+              "observed": null,
+              "reason": "no lifecycle phase is stated",
+              "component": null,
+              "present": false,
+              "valid": null
+            }
+          ],
+          "instance_count": 1
+        },
+        {
+          "field": "other_relationships",
+          "label": "Other Component Relationships",
+          "rule": "NTIA-REC-RELATIONSHIPS",
+          "minimum": 0,
+          "scope": "component",
+          "where": "components[].pedigree (ancestors, descendants, variants)",
+          "total": 5,
+          "pass": 0,
+          "missing": 5,
+          "malformed": 0,
+          "unspecified": 0,
+          "examples": [
+            "cryptography",
+            "paho-mqtt",
+            "pyserial"
+          ],
+          "result": "missing",
+          "detail": "0 of 5 components",
+          "instances": [
+            {
+              "rule": "NTIA-REC-RELATIONSHIPS",
+              "status": "missing",
+              "pointer": "/components/0",
+              "expected": "pedigree",
+              "observed": null,
+              "reason": "no derivation relationship is recorded",
+              "component": "cryptography",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "NTIA-REC-RELATIONSHIPS",
+              "status": "missing",
+              "pointer": "/components/1",
+              "expected": "pedigree",
+              "observed": null,
+              "reason": "no derivation relationship is recorded",
+              "component": "paho-mqtt",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "NTIA-REC-RELATIONSHIPS",
+              "status": "missing",
+              "pointer": "/components/2",
+              "expected": "pedigree",
+              "observed": null,
+              "reason": "no derivation relationship is recorded",
+              "component": "pyserial",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "NTIA-REC-RELATIONSHIPS",
+              "status": "missing",
+              "pointer": "/components/3",
+              "expected": "pedigree",
+              "observed": null,
+              "reason": "no derivation relationship is recorded",
+              "component": "/tools/requirements.txt",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "NTIA-REC-RELATIONSHIPS",
+              "status": "missing",
+              "pointer": "/metadata/component",
+              "expected": "pedigree",
+              "observed": null,
+              "reason": "no derivation relationship is recorded",
+              "component": "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway",
+              "present": false,
+              "valid": null
+            }
+          ],
+          "instance_count": 5
+        },
+        {
+          "field": "license",
+          "label": "License Information",
+          "rule": "NTIA-REC-LICENSE",
+          "minimum": 0,
+          "scope": "component",
+          "where": "components[].licenses",
+          "total": 5,
+          "pass": 0,
+          "missing": 5,
+          "malformed": 0,
+          "unspecified": 0,
+          "examples": [
+            "cryptography",
+            "paho-mqtt",
+            "pyserial"
+          ],
+          "result": "missing",
+          "detail": "0 of 5 components",
+          "instances": [
+            {
+              "rule": "NTIA-REC-LICENSE",
+              "status": "missing",
+              "pointer": "/components/0",
+              "expected": "licenses",
+              "observed": null,
+              "reason": "no license is stated",
+              "component": "cryptography",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "NTIA-REC-LICENSE",
+              "status": "missing",
+              "pointer": "/components/1",
+              "expected": "licenses",
+              "observed": null,
+              "reason": "no license is stated",
+              "component": "paho-mqtt",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "NTIA-REC-LICENSE",
+              "status": "missing",
+              "pointer": "/components/2",
+              "expected": "licenses",
+              "observed": null,
+              "reason": "no license is stated",
+              "component": "pyserial",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "NTIA-REC-LICENSE",
+              "status": "missing",
+              "pointer": "/components/3",
+              "expected": "licenses",
+              "observed": null,
+              "reason": "no license is stated",
+              "component": "/tools/requirements.txt",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "NTIA-REC-LICENSE",
+              "status": "missing",
+              "pointer": "/metadata/component",
+              "expected": "licenses",
+              "observed": null,
+              "reason": "no license is stated",
+              "component": "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway",
+              "present": false,
+              "valid": null
+            }
+          ],
+          "instance_count": 5
+        }
+      ],
+      "summary": {
+        "required": 7,
+        "present": 2,
+        "missing": [
+          "Supplier Name",
+          "Dependency Relationship",
+          "Author of SBOM Data"
+        ],
+        "partial": [
+          "Version of the Component",
+          "Other Unique Identifiers"
+        ],
+        "malformed": [],
+        "unspecified": [],
+        "not_expressible": [],
+        "no_components": []
+      },
+      "document": [
+        {
+          "field": "author",
+          "label": "Author of SBOM Data",
+          "rule": "NTIA-AUTHOR",
+          "minimum": 1,
+          "scope": "document",
+          "where": "metadata.authors[].name, metadata.manufacturer.name (1.6+)",
+          "status": "missing",
+          "value": "",
+          "origin": "user-supplied",
+          "present": false,
+          "valid": null,
+          "result": "missing",
+          "detail": "",
+          "instances": [
+            {
+              "rule": "NTIA-AUTHOR",
+              "status": "missing",
+              "pointer": "/metadata",
+              "expected": "authors or manufacturer",
+              "observed": null,
+              "reason": "no author is named",
+              "component": null,
+              "present": false,
+              "valid": null
+            }
+          ],
+          "instance_count": 1
+        },
+        {
+          "field": "timestamp",
+          "label": "Timestamp",
+          "rule": "NTIA-TIMESTAMP",
+          "minimum": 1,
+          "scope": "document",
+          "where": "metadata.timestamp",
+          "status": "pass",
+          "value": "2026-11-22T00:29:12-05:00",
+          "origin": "tool-generated",
+          "present": true,
+          "valid": true,
+          "result": "present",
+          "detail": "2026-11-22T00:29:12-05:00",
+          "instances": [],
+          "instance_count": 0
+        }
+      ],
+      "component": [
+        {
+          "field": "supplier",
+          "label": "Supplier Name",
+          "rule": "NTIA-SUPPLIER-NAME",
+          "minimum": 1,
+          "scope": "component",
+          "where": "components[].supplier.name",
+          "total": 5,
+          "pass": 0,
+          "missing": 5,
+          "malformed": 0,
+          "unspecified": 0,
+          "examples": [
+            "cryptography",
+            "paho-mqtt",
+            "pyserial"
+          ],
+          "result": "missing",
+          "detail": "0 of 5 components",
+          "instances": [
+            {
+              "rule": "NTIA-SUPPLIER-NAME",
+              "status": "missing",
+              "pointer": "/components/0",
+              "expected": "supplier",
+              "observed": null,
+              "reason": "supplier is not given",
+              "component": "cryptography",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "NTIA-SUPPLIER-NAME",
+              "status": "missing",
+              "pointer": "/components/1",
+              "expected": "supplier",
+              "observed": null,
+              "reason": "supplier is not given",
+              "component": "paho-mqtt",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "NTIA-SUPPLIER-NAME",
+              "status": "missing",
+              "pointer": "/components/2",
+              "expected": "supplier",
+              "observed": null,
+              "reason": "supplier is not given",
+              "component": "pyserial",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "NTIA-SUPPLIER-NAME",
+              "status": "missing",
+              "pointer": "/components/3",
+              "expected": "supplier",
+              "observed": null,
+              "reason": "supplier is not given",
+              "component": "/tools/requirements.txt",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "NTIA-SUPPLIER-NAME",
+              "status": "missing",
+              "pointer": "/metadata/component",
+              "expected": "supplier",
+              "observed": null,
+              "reason": "supplier is not given",
+              "component": "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway",
+              "present": false,
+              "valid": null
+            }
+          ],
+          "instance_count": 5
+        },
+        {
+          "field": "name",
+          "label": "Component Name",
+          "rule": "NTIA-COMPONENT-NAME",
+          "minimum": 1,
+          "scope": "component",
+          "where": "components[].name",
+          "total": 5,
+          "pass": 5,
+          "missing": 0,
+          "malformed": 0,
+          "unspecified": 0,
+          "examples": [],
+          "result": "present",
+          "detail": "5 of 5 components",
+          "instances": [],
+          "instance_count": 0
+        },
+        {
+          "field": "version",
+          "label": "Version of the Component",
+          "rule": "NTIA-COMPONENT-VERSION",
+          "minimum": 1,
+          "scope": "component",
+          "where": "components[].version",
+          "total": 5,
+          "pass": 3,
+          "missing": 2,
+          "malformed": 0,
+          "unspecified": 0,
+          "examples": [
+            "/tools/requirements.txt",
+            "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway"
+          ],
+          "result": "partial",
+          "detail": "3 of 5 components",
+          "instances": [
+            {
+              "rule": "NTIA-COMPONENT-VERSION",
+              "status": "missing",
+              "pointer": "/components/3",
+              "expected": "version",
+              "observed": null,
+              "reason": "the component has no version",
+              "component": "/tools/requirements.txt",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "NTIA-COMPONENT-VERSION",
+              "status": "missing",
+              "pointer": "/metadata/component",
+              "expected": "version",
+              "observed": null,
+              "reason": "the component has no version",
+              "component": "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway",
+              "present": false,
+              "valid": null
+            }
+          ],
+          "instance_count": 2
+        },
+        {
+          "field": "identifiers",
+          "label": "Other Unique Identifiers",
+          "rule": "NTIA-UNIQUE-ID",
+          "minimum": 1,
+          "scope": "component",
+          "where": "components[].purl / cpe / swid / swhid / omniborId",
+          "total": 5,
+          "pass": 3,
+          "missing": 2,
+          "malformed": 0,
+          "unspecified": 0,
+          "examples": [
+            "/tools/requirements.txt",
+            "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway"
+          ],
+          "result": "partial",
+          "detail": "3 of 5 components",
+          "instances": [
+            {
+              "rule": "NTIA-UNIQUE-ID",
+              "status": "missing",
+              "pointer": "/components/3",
+              "expected": "purl / cpe / swid / swhid / omniborId",
+              "observed": null,
+              "reason": "no purl, CPE, SWID, SWHID or OmniBOR identifier",
+              "component": "/tools/requirements.txt",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "NTIA-UNIQUE-ID",
+              "status": "missing",
+              "pointer": "/metadata/component",
+              "expected": "purl / cpe / swid / swhid / omniborId",
+              "observed": null,
+              "reason": "no purl, CPE, SWID, SWHID or OmniBOR identifier",
+              "component": "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway",
+              "present": false,
+              "valid": null
+            }
+          ],
+          "instance_count": 2
+        },
+        {
+          "field": "dependency_relationship",
+          "label": "Dependency Relationship",
+          "rule": "NTIA-DEPENDENCY",
+          "minimum": 1,
+          "scope": "component",
+          "where": "dependencies[] (dependsOn), nested components",
+          "total": 5,
+          "pass": 0,
+          "missing": 5,
+          "malformed": 0,
+          "unspecified": 0,
+          "examples": [
+            "cryptography",
+            "paho-mqtt",
+            "pyserial"
+          ],
+          "result": "missing",
+          "detail": "0 of 5 components",
+          "instances": [
+            {
+              "rule": "NTIA-DEPENDENCY",
+              "status": "missing",
+              "pointer": "/components/0",
+              "expected": "dependencies[] entry",
+              "observed": null,
+              "reason": "no depends-on or contains relationship is declared for this component, and it is not declared to have none",
+              "component": "cryptography",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "NTIA-DEPENDENCY",
+              "status": "missing",
+              "pointer": "/components/1",
+              "expected": "dependencies[] entry",
+              "observed": null,
+              "reason": "no depends-on or contains relationship is declared for this component, and it is not declared to have none",
+              "component": "paho-mqtt",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "NTIA-DEPENDENCY",
+              "status": "missing",
+              "pointer": "/components/2",
+              "expected": "dependencies[] entry",
+              "observed": null,
+              "reason": "no depends-on or contains relationship is declared for this component, and it is not declared to have none",
+              "component": "pyserial",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "NTIA-DEPENDENCY",
+              "status": "missing",
+              "pointer": "/components/3",
+              "expected": "dependencies[] entry",
+              "observed": null,
+              "reason": "no depends-on or contains relationship is declared for this component, and it is not declared to have none",
+              "component": "/tools/requirements.txt",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "NTIA-DEPENDENCY",
+              "status": "missing",
+              "pointer": "/metadata/component",
+              "expected": "dependencies[] entry",
+              "observed": null,
+              "reason": "no depends-on or contains relationship is declared for this component, and it is not declared to have none",
+              "component": "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway",
+              "present": false,
+              "valid": null
+            }
+          ],
+          "instance_count": 5
+        }
+      ]
+    },
+    {
+      "profile": "cisa-2026",
+      "title": "CISA 2026 Minimum Elements for an SBOM",
+      "short_title": "CISA 2026",
+      "rows": [
+        {
+          "field": "author",
+          "label": "SBOM Author",
+          "rule": "CISA-AUTHOR",
+          "minimum": 1,
+          "scope": "document",
+          "where": "metadata.authors[].name, metadata.manufacturer.name (1.6+)",
+          "status": "missing",
+          "value": "",
+          "origin": "user-supplied",
+          "present": false,
+          "valid": null,
+          "result": "missing",
+          "detail": "",
+          "instances": [
+            {
+              "rule": "CISA-AUTHOR",
+              "status": "missing",
+              "pointer": "/metadata",
+              "expected": "authors or manufacturer",
+              "observed": null,
+              "reason": "no author is named",
+              "component": null,
+              "present": false,
+              "valid": null
+            }
+          ],
+          "instance_count": 1
+        },
+        {
+          "field": "author_signature",
+          "label": "SBOM Author Signature",
+          "rule": "CISA-AUTHOR-SIGNATURE",
+          "minimum": 1,
+          "scope": "document",
+          "where": "signature",
+          "status": "missing",
+          "value": "",
+          "origin": "user-supplied",
+          "present": false,
+          "valid": null,
+          "result": "missing",
+          "detail": "",
+          "instances": [
+            {
+              "rule": "CISA-AUTHOR-SIGNATURE",
+              "status": "missing",
+              "pointer": "",
+              "expected": "signature",
+              "observed": null,
+              "reason": "the document carries no signature",
+              "component": null,
+              "present": false,
+              "valid": null
+            }
+          ],
+          "instance_count": 1
+        },
+        {
+          "field": "format_name",
+          "label": "SBOM Data Format Name",
+          "rule": "CISA-FORMAT-NAME",
+          "minimum": 1,
+          "scope": "document",
+          "where": "bomFormat",
+          "status": "pass",
+          "value": "CycloneDX",
+          "origin": "tool-generated",
+          "present": true,
+          "valid": true,
+          "result": "present",
+          "detail": "CycloneDX",
+          "instances": [],
+          "instance_count": 0
+        },
+        {
+          "field": "format_version",
+          "label": "SBOM Data Format Version",
+          "rule": "CISA-FORMAT-VERSION",
+          "minimum": 1,
+          "scope": "document",
+          "where": "specVersion",
+          "status": "pass",
+          "value": "1.7",
+          "origin": "tool-generated",
+          "present": true,
+          "valid": true,
+          "result": "present",
+          "detail": "1.7",
+          "instances": [],
+          "instance_count": 0
+        },
+        {
+          "field": "generation_context",
+          "label": "SBOM Generation Context",
+          "rule": "CISA-GENERATION-CONTEXT",
+          "minimum": 1,
+          "scope": "document",
+          "where": "metadata.lifecycles[].phase",
+          "status": "missing",
+          "value": "",
+          "origin": "tool-generated",
+          "present": false,
+          "valid": null,
+          "result": "missing",
+          "detail": "",
+          "instances": [
+            {
+              "rule": "CISA-GENERATION-CONTEXT",
+              "status": "missing",
+              "pointer": "/metadata",
+              "expected": "lifecycles",
+              "observed": null,
+              "reason": "no lifecycle phase is stated",
+              "component": null,
+              "present": false,
+              "valid": null
+            }
+          ],
+          "instance_count": 1
+        },
+        {
+          "field": "timestamp",
+          "label": "SBOM Timestamp",
+          "rule": "CISA-TIMESTAMP",
+          "minimum": 1,
+          "scope": "document",
+          "where": "metadata.timestamp",
+          "status": "pass",
+          "value": "2026-11-22T00:29:12-05:00",
+          "origin": "tool-generated",
+          "present": true,
+          "valid": true,
+          "result": "present",
+          "detail": "2026-11-22T00:29:12-05:00",
+          "instances": [],
+          "instance_count": 0
+        },
+        {
+          "field": "tool_name",
+          "label": "SBOM Tool Name",
+          "rule": "CISA-TOOL-NAME",
+          "minimum": 1,
+          "scope": "document",
+          "where": "metadata.tools",
+          "status": "pass",
+          "value": "syft",
+          "origin": "tool-generated",
+          "present": true,
+          "valid": true,
+          "result": "present",
+          "detail": "syft",
+          "instances": [],
+          "instance_count": 0
+        },
+        {
+          "field": "tool_version",
+          "label": "SBOM Tool Version",
+          "rule": "CISA-TOOL-VERSION",
+          "minimum": 1,
+          "scope": "document",
+          "where": "metadata.tools",
+          "status": "pass",
+          "value": "1.57.1",
+          "origin": "tool-generated",
+          "present": true,
+          "valid": true,
+          "result": "present",
+          "detail": "1.57.1",
+          "instances": [],
+          "instance_count": 0
+        },
+        {
+          "field": "sbom_version",
+          "label": "SBOM Version",
+          "rule": "CISA-SBOM-VERSION",
+          "minimum": 1,
+          "scope": "document",
+          "where": "version",
+          "status": "pass",
+          "value": "1",
+          "origin": "tool-generated",
+          "present": true,
+          "valid": true,
+          "result": "present",
+          "detail": "1",
+          "instances": [],
+          "instance_count": 0
+        },
+        {
+          "field": "name",
+          "label": "Component Name",
+          "rule": "CISA-COMPONENT-NAME",
+          "minimum": 1,
+          "scope": "component",
+          "where": "components[].name",
+          "total": 5,
+          "pass": 5,
+          "missing": 0,
+          "malformed": 0,
+          "unspecified": 0,
+          "examples": [],
+          "result": "present",
+          "detail": "5 of 5 components",
+          "instances": [],
+          "instance_count": 0
+        },
+        {
+          "field": "version",
+          "label": "Component Version",
+          "rule": "CISA-COMPONENT-VERSION",
+          "minimum": 1,
+          "scope": "component",
+          "where": "components[].version",
+          "total": 5,
+          "pass": 3,
+          "missing": 2,
+          "malformed": 0,
+          "unspecified": 0,
+          "examples": [
+            "/tools/requirements.txt",
+            "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway"
+          ],
+          "result": "partial",
+          "detail": "3 of 5 components",
+          "instances": [
+            {
+              "rule": "CISA-COMPONENT-VERSION",
+              "status": "missing",
+              "pointer": "/components/3",
+              "expected": "version",
+              "observed": null,
+              "reason": "the component has no version",
+              "component": "/tools/requirements.txt",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "CISA-COMPONENT-VERSION",
+              "status": "missing",
+              "pointer": "/metadata/component",
+              "expected": "version",
+              "observed": null,
+              "reason": "the component has no version",
+              "component": "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway",
+              "present": false,
+              "valid": null
+            }
+          ],
+          "instance_count": 2
+        },
+        {
+          "field": "producer",
+          "label": "Component Producer",
+          "rule": "CISA-PRODUCER",
+          "minimum": 1,
+          "scope": "component",
+          "where": "components[].manufacturer.name (1.6+)",
+          "total": 5,
+          "pass": 0,
+          "missing": 5,
+          "malformed": 0,
+          "unspecified": 0,
+          "examples": [
+            "cryptography",
+            "paho-mqtt",
+            "pyserial"
+          ],
+          "result": "missing",
+          "detail": "0 of 5 components",
+          "instances": [
+            {
+              "rule": "CISA-PRODUCER",
+              "status": "missing",
+              "pointer": "/components/0",
+              "expected": "manufacturer",
+              "observed": null,
+              "reason": "manufacturer is not given",
+              "component": "cryptography",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "CISA-PRODUCER",
+              "status": "missing",
+              "pointer": "/components/1",
+              "expected": "manufacturer",
+              "observed": null,
+              "reason": "manufacturer is not given",
+              "component": "paho-mqtt",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "CISA-PRODUCER",
+              "status": "missing",
+              "pointer": "/components/2",
+              "expected": "manufacturer",
+              "observed": null,
+              "reason": "manufacturer is not given",
+              "component": "pyserial",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "CISA-PRODUCER",
+              "status": "missing",
+              "pointer": "/components/3",
+              "expected": "manufacturer",
+              "observed": null,
+              "reason": "manufacturer is not given",
+              "component": "/tools/requirements.txt",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "CISA-PRODUCER",
+              "status": "missing",
+              "pointer": "/metadata/component",
+              "expected": "manufacturer",
+              "observed": null,
+              "reason": "manufacturer is not given",
+              "component": "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway",
+              "present": false,
+              "valid": null
+            }
+          ],
+          "instance_count": 5
+        },
+        {
+          "field": "identifiers",
+          "label": "Component Identifiers",
+          "rule": "CISA-IDENTIFIERS",
+          "minimum": 1,
+          "scope": "component",
+          "where": "components[].purl / cpe / swid / swhid / omniborId",
+          "total": 5,
+          "pass": 3,
+          "missing": 2,
+          "malformed": 0,
+          "unspecified": 0,
+          "examples": [
+            "/tools/requirements.txt",
+            "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway"
+          ],
+          "result": "partial",
+          "detail": "3 of 5 components",
+          "instances": [
+            {
+              "rule": "CISA-IDENTIFIERS",
+              "status": "missing",
+              "pointer": "/components/3",
+              "expected": "purl / cpe / swid / swhid / omniborId",
+              "observed": null,
+              "reason": "no purl, CPE, SWID, SWHID or OmniBOR identifier",
+              "component": "/tools/requirements.txt",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "CISA-IDENTIFIERS",
+              "status": "missing",
+              "pointer": "/metadata/component",
+              "expected": "purl / cpe / swid / swhid / omniborId",
+              "observed": null,
+              "reason": "no purl, CPE, SWID, SWHID or OmniBOR identifier",
+              "component": "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway",
+              "present": false,
+              "valid": null
+            }
+          ],
+          "instance_count": 2
+        },
+        {
+          "field": "hash_value",
+          "label": "Component Hash Value",
+          "rule": "CISA-HASH-VALUE",
+          "minimum": 1,
+          "scope": "component",
+          "where": "components[].hashes[].content",
+          "total": 5,
+          "pass": 1,
+          "missing": 4,
+          "malformed": 0,
+          "unspecified": 0,
+          "examples": [
+            "cryptography",
+            "paho-mqtt",
+            "pyserial"
+          ],
+          "result": "partial",
+          "detail": "1 of 5 components",
+          "instances": [
+            {
+              "rule": "CISA-HASH-VALUE",
+              "status": "missing",
+              "pointer": "/components/0",
+              "expected": "hashes",
+              "observed": null,
+              "reason": "the component has no hash",
+              "component": "cryptography",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "CISA-HASH-VALUE",
+              "status": "missing",
+              "pointer": "/components/1",
+              "expected": "hashes",
+              "observed": null,
+              "reason": "the component has no hash",
+              "component": "paho-mqtt",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "CISA-HASH-VALUE",
+              "status": "missing",
+              "pointer": "/components/2",
+              "expected": "hashes",
+              "observed": null,
+              "reason": "the component has no hash",
+              "component": "pyserial",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "CISA-HASH-VALUE",
+              "status": "missing",
+              "pointer": "/metadata/component",
+              "expected": "hashes",
+              "observed": null,
+              "reason": "the component has no hash",
+              "component": "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway",
+              "present": false,
+              "valid": null
+            }
+          ],
+          "instance_count": 4
+        },
+        {
+          "field": "hash_algorithm",
+          "label": "Component Hash Algorithm",
+          "rule": "CISA-HASH-ALGORITHM",
+          "minimum": 1,
+          "scope": "component",
+          "where": "components[].hashes[].alg",
+          "total": 5,
+          "pass": 1,
+          "missing": 4,
+          "malformed": 0,
+          "unspecified": 0,
+          "examples": [
+            "cryptography",
+            "paho-mqtt",
+            "pyserial"
+          ],
+          "result": "partial",
+          "detail": "1 of 5 components",
+          "instances": [
+            {
+              "rule": "CISA-HASH-ALGORITHM",
+              "status": "missing",
+              "pointer": "/components/0",
+              "expected": "hashes",
+              "observed": null,
+              "reason": "the component has no hash, so no algorithm is named",
+              "component": "cryptography",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "CISA-HASH-ALGORITHM",
+              "status": "missing",
+              "pointer": "/components/1",
+              "expected": "hashes",
+              "observed": null,
+              "reason": "the component has no hash, so no algorithm is named",
+              "component": "paho-mqtt",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "CISA-HASH-ALGORITHM",
+              "status": "missing",
+              "pointer": "/components/2",
+              "expected": "hashes",
+              "observed": null,
+              "reason": "the component has no hash, so no algorithm is named",
+              "component": "pyserial",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "CISA-HASH-ALGORITHM",
+              "status": "missing",
+              "pointer": "/metadata/component",
+              "expected": "hashes",
+              "observed": null,
+              "reason": "the component has no hash, so no algorithm is named",
+              "component": "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway",
+              "present": false,
+              "valid": null
+            }
+          ],
+          "instance_count": 4
+        },
+        {
+          "field": "license",
+          "label": "Component License",
+          "rule": "CISA-LICENSE",
+          "minimum": 1,
+          "scope": "component",
+          "where": "components[].licenses",
+          "total": 5,
+          "pass": 0,
+          "missing": 5,
+          "malformed": 0,
+          "unspecified": 0,
+          "examples": [
+            "cryptography",
+            "paho-mqtt",
+            "pyserial"
+          ],
+          "result": "missing",
+          "detail": "0 of 5 components",
+          "instances": [
+            {
+              "rule": "CISA-LICENSE",
+              "status": "missing",
+              "pointer": "/components/0",
+              "expected": "licenses",
+              "observed": null,
+              "reason": "no license is stated",
+              "component": "cryptography",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "CISA-LICENSE",
+              "status": "missing",
+              "pointer": "/components/1",
+              "expected": "licenses",
+              "observed": null,
+              "reason": "no license is stated",
+              "component": "paho-mqtt",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "CISA-LICENSE",
+              "status": "missing",
+              "pointer": "/components/2",
+              "expected": "licenses",
+              "observed": null,
+              "reason": "no license is stated",
+              "component": "pyserial",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "CISA-LICENSE",
+              "status": "missing",
+              "pointer": "/components/3",
+              "expected": "licenses",
+              "observed": null,
+              "reason": "no license is stated",
+              "component": "/tools/requirements.txt",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "CISA-LICENSE",
+              "status": "missing",
+              "pointer": "/metadata/component",
+              "expected": "licenses",
+              "observed": null,
+              "reason": "no license is stated",
+              "component": "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway",
+              "present": false,
+              "valid": null
+            }
+          ],
+          "instance_count": 5
+        },
+        {
+          "field": "dependency_relationship",
+          "label": "Component Dependency Relationship",
+          "rule": "CISA-DEPENDENCY",
+          "minimum": 1,
+          "scope": "component",
+          "where": "dependencies[] (dependsOn), nested components",
+          "total": 5,
+          "pass": 0,
+          "missing": 5,
+          "malformed": 0,
+          "unspecified": 0,
+          "examples": [
+            "cryptography",
+            "paho-mqtt",
+            "pyserial"
+          ],
+          "result": "missing",
+          "detail": "0 of 5 components",
+          "instances": [
+            {
+              "rule": "CISA-DEPENDENCY",
+              "status": "missing",
+              "pointer": "/components/0",
+              "expected": "dependencies[] entry",
+              "observed": null,
+              "reason": "no depends-on or contains relationship is declared for this component, and it is not declared to have none",
+              "component": "cryptography",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "CISA-DEPENDENCY",
+              "status": "missing",
+              "pointer": "/components/1",
+              "expected": "dependencies[] entry",
+              "observed": null,
+              "reason": "no depends-on or contains relationship is declared for this component, and it is not declared to have none",
+              "component": "paho-mqtt",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "CISA-DEPENDENCY",
+              "status": "missing",
+              "pointer": "/components/2",
+              "expected": "dependencies[] entry",
+              "observed": null,
+              "reason": "no depends-on or contains relationship is declared for this component, and it is not declared to have none",
+              "component": "pyserial",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "CISA-DEPENDENCY",
+              "status": "missing",
+              "pointer": "/components/3",
+              "expected": "dependencies[] entry",
+              "observed": null,
+              "reason": "no depends-on or contains relationship is declared for this component, and it is not declared to have none",
+              "component": "/tools/requirements.txt",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "CISA-DEPENDENCY",
+              "status": "missing",
+              "pointer": "/metadata/component",
+              "expected": "dependencies[] entry",
+              "observed": null,
+              "reason": "no depends-on or contains relationship is declared for this component, and it is not declared to have none",
+              "component": "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway",
+              "present": false,
+              "valid": null
+            }
+          ],
+          "instance_count": 5
+        }
+      ],
+      "other_fields": [],
+      "summary": {
+        "required": 17,
+        "present": 7,
+        "missing": [
+          "SBOM Author",
+          "SBOM Author Signature",
+          "SBOM Generation Context",
+          "Component Producer",
+          "Component License",
+          "Component Dependency Relationship"
+        ],
+        "partial": [
+          "Component Version",
+          "Component Identifiers",
+          "Component Hash Value",
+          "Component Hash Algorithm"
+        ],
+        "malformed": [],
+        "unspecified": [],
+        "not_expressible": [],
+        "no_components": []
+      },
+      "document": [
+        {
+          "field": "author",
+          "label": "SBOM Author",
+          "rule": "CISA-AUTHOR",
+          "minimum": 1,
+          "scope": "document",
+          "where": "metadata.authors[].name, metadata.manufacturer.name (1.6+)",
+          "status": "missing",
+          "value": "",
+          "origin": "user-supplied",
+          "present": false,
+          "valid": null,
+          "result": "missing",
+          "detail": "",
+          "instances": [
+            {
+              "rule": "CISA-AUTHOR",
+              "status": "missing",
+              "pointer": "/metadata",
+              "expected": "authors or manufacturer",
+              "observed": null,
+              "reason": "no author is named",
+              "component": null,
+              "present": false,
+              "valid": null
+            }
+          ],
+          "instance_count": 1
+        },
+        {
+          "field": "author_signature",
+          "label": "SBOM Author Signature",
+          "rule": "CISA-AUTHOR-SIGNATURE",
+          "minimum": 1,
+          "scope": "document",
+          "where": "signature",
+          "status": "missing",
+          "value": "",
+          "origin": "user-supplied",
+          "present": false,
+          "valid": null,
+          "result": "missing",
+          "detail": "",
+          "instances": [
+            {
+              "rule": "CISA-AUTHOR-SIGNATURE",
+              "status": "missing",
+              "pointer": "",
+              "expected": "signature",
+              "observed": null,
+              "reason": "the document carries no signature",
+              "component": null,
+              "present": false,
+              "valid": null
+            }
+          ],
+          "instance_count": 1
+        },
+        {
+          "field": "format_name",
+          "label": "SBOM Data Format Name",
+          "rule": "CISA-FORMAT-NAME",
+          "minimum": 1,
+          "scope": "document",
+          "where": "bomFormat",
+          "status": "pass",
+          "value": "CycloneDX",
+          "origin": "tool-generated",
+          "present": true,
+          "valid": true,
+          "result": "present",
+          "detail": "CycloneDX",
+          "instances": [],
+          "instance_count": 0
+        },
+        {
+          "field": "format_version",
+          "label": "SBOM Data Format Version",
+          "rule": "CISA-FORMAT-VERSION",
+          "minimum": 1,
+          "scope": "document",
+          "where": "specVersion",
+          "status": "pass",
+          "value": "1.7",
+          "origin": "tool-generated",
+          "present": true,
+          "valid": true,
+          "result": "present",
+          "detail": "1.7",
+          "instances": [],
+          "instance_count": 0
+        },
+        {
+          "field": "generation_context",
+          "label": "SBOM Generation Context",
+          "rule": "CISA-GENERATION-CONTEXT",
+          "minimum": 1,
+          "scope": "document",
+          "where": "metadata.lifecycles[].phase",
+          "status": "missing",
+          "value": "",
+          "origin": "tool-generated",
+          "present": false,
+          "valid": null,
+          "result": "missing",
+          "detail": "",
+          "instances": [
+            {
+              "rule": "CISA-GENERATION-CONTEXT",
+              "status": "missing",
+              "pointer": "/metadata",
+              "expected": "lifecycles",
+              "observed": null,
+              "reason": "no lifecycle phase is stated",
+              "component": null,
+              "present": false,
+              "valid": null
+            }
+          ],
+          "instance_count": 1
+        },
+        {
+          "field": "timestamp",
+          "label": "SBOM Timestamp",
+          "rule": "CISA-TIMESTAMP",
+          "minimum": 1,
+          "scope": "document",
+          "where": "metadata.timestamp",
+          "status": "pass",
+          "value": "2026-11-22T00:29:12-05:00",
+          "origin": "tool-generated",
+          "present": true,
+          "valid": true,
+          "result": "present",
+          "detail": "2026-11-22T00:29:12-05:00",
+          "instances": [],
+          "instance_count": 0
+        },
+        {
+          "field": "tool_name",
+          "label": "SBOM Tool Name",
+          "rule": "CISA-TOOL-NAME",
+          "minimum": 1,
+          "scope": "document",
+          "where": "metadata.tools",
+          "status": "pass",
+          "value": "syft",
+          "origin": "tool-generated",
+          "present": true,
+          "valid": true,
+          "result": "present",
+          "detail": "syft",
+          "instances": [],
+          "instance_count": 0
+        },
+        {
+          "field": "tool_version",
+          "label": "SBOM Tool Version",
+          "rule": "CISA-TOOL-VERSION",
+          "minimum": 1,
+          "scope": "document",
+          "where": "metadata.tools",
+          "status": "pass",
+          "value": "1.57.1",
+          "origin": "tool-generated",
+          "present": true,
+          "valid": true,
+          "result": "present",
+          "detail": "1.57.1",
+          "instances": [],
+          "instance_count": 0
+        },
+        {
+          "field": "sbom_version",
+          "label": "SBOM Version",
+          "rule": "CISA-SBOM-VERSION",
+          "minimum": 1,
+          "scope": "document",
+          "where": "version",
+          "status": "pass",
+          "value": "1",
+          "origin": "tool-generated",
+          "present": true,
+          "valid": true,
+          "result": "present",
+          "detail": "1",
+          "instances": [],
+          "instance_count": 0
+        }
+      ],
+      "component": [
+        {
+          "field": "name",
+          "label": "Component Name",
+          "rule": "CISA-COMPONENT-NAME",
+          "minimum": 1,
+          "scope": "component",
+          "where": "components[].name",
+          "total": 5,
+          "pass": 5,
+          "missing": 0,
+          "malformed": 0,
+          "unspecified": 0,
+          "examples": [],
+          "result": "present",
+          "detail": "5 of 5 components",
+          "instances": [],
+          "instance_count": 0
+        },
+        {
+          "field": "version",
+          "label": "Component Version",
+          "rule": "CISA-COMPONENT-VERSION",
+          "minimum": 1,
+          "scope": "component",
+          "where": "components[].version",
+          "total": 5,
+          "pass": 3,
+          "missing": 2,
+          "malformed": 0,
+          "unspecified": 0,
+          "examples": [
+            "/tools/requirements.txt",
+            "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway"
+          ],
+          "result": "partial",
+          "detail": "3 of 5 components",
+          "instances": [
+            {
+              "rule": "CISA-COMPONENT-VERSION",
+              "status": "missing",
+              "pointer": "/components/3",
+              "expected": "version",
+              "observed": null,
+              "reason": "the component has no version",
+              "component": "/tools/requirements.txt",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "CISA-COMPONENT-VERSION",
+              "status": "missing",
+              "pointer": "/metadata/component",
+              "expected": "version",
+              "observed": null,
+              "reason": "the component has no version",
+              "component": "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway",
+              "present": false,
+              "valid": null
+            }
+          ],
+          "instance_count": 2
+        },
+        {
+          "field": "producer",
+          "label": "Component Producer",
+          "rule": "CISA-PRODUCER",
+          "minimum": 1,
+          "scope": "component",
+          "where": "components[].manufacturer.name (1.6+)",
+          "total": 5,
+          "pass": 0,
+          "missing": 5,
+          "malformed": 0,
+          "unspecified": 0,
+          "examples": [
+            "cryptography",
+            "paho-mqtt",
+            "pyserial"
+          ],
+          "result": "missing",
+          "detail": "0 of 5 components",
+          "instances": [
+            {
+              "rule": "CISA-PRODUCER",
+              "status": "missing",
+              "pointer": "/components/0",
+              "expected": "manufacturer",
+              "observed": null,
+              "reason": "manufacturer is not given",
+              "component": "cryptography",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "CISA-PRODUCER",
+              "status": "missing",
+              "pointer": "/components/1",
+              "expected": "manufacturer",
+              "observed": null,
+              "reason": "manufacturer is not given",
+              "component": "paho-mqtt",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "CISA-PRODUCER",
+              "status": "missing",
+              "pointer": "/components/2",
+              "expected": "manufacturer",
+              "observed": null,
+              "reason": "manufacturer is not given",
+              "component": "pyserial",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "CISA-PRODUCER",
+              "status": "missing",
+              "pointer": "/components/3",
+              "expected": "manufacturer",
+              "observed": null,
+              "reason": "manufacturer is not given",
+              "component": "/tools/requirements.txt",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "CISA-PRODUCER",
+              "status": "missing",
+              "pointer": "/metadata/component",
+              "expected": "manufacturer",
+              "observed": null,
+              "reason": "manufacturer is not given",
+              "component": "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway",
+              "present": false,
+              "valid": null
+            }
+          ],
+          "instance_count": 5
+        },
+        {
+          "field": "identifiers",
+          "label": "Component Identifiers",
+          "rule": "CISA-IDENTIFIERS",
+          "minimum": 1,
+          "scope": "component",
+          "where": "components[].purl / cpe / swid / swhid / omniborId",
+          "total": 5,
+          "pass": 3,
+          "missing": 2,
+          "malformed": 0,
+          "unspecified": 0,
+          "examples": [
+            "/tools/requirements.txt",
+            "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway"
+          ],
+          "result": "partial",
+          "detail": "3 of 5 components",
+          "instances": [
+            {
+              "rule": "CISA-IDENTIFIERS",
+              "status": "missing",
+              "pointer": "/components/3",
+              "expected": "purl / cpe / swid / swhid / omniborId",
+              "observed": null,
+              "reason": "no purl, CPE, SWID, SWHID or OmniBOR identifier",
+              "component": "/tools/requirements.txt",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "CISA-IDENTIFIERS",
+              "status": "missing",
+              "pointer": "/metadata/component",
+              "expected": "purl / cpe / swid / swhid / omniborId",
+              "observed": null,
+              "reason": "no purl, CPE, SWID, SWHID or OmniBOR identifier",
+              "component": "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway",
+              "present": false,
+              "valid": null
+            }
+          ],
+          "instance_count": 2
+        },
+        {
+          "field": "hash_value",
+          "label": "Component Hash Value",
+          "rule": "CISA-HASH-VALUE",
+          "minimum": 1,
+          "scope": "component",
+          "where": "components[].hashes[].content",
+          "total": 5,
+          "pass": 1,
+          "missing": 4,
+          "malformed": 0,
+          "unspecified": 0,
+          "examples": [
+            "cryptography",
+            "paho-mqtt",
+            "pyserial"
+          ],
+          "result": "partial",
+          "detail": "1 of 5 components",
+          "instances": [
+            {
+              "rule": "CISA-HASH-VALUE",
+              "status": "missing",
+              "pointer": "/components/0",
+              "expected": "hashes",
+              "observed": null,
+              "reason": "the component has no hash",
+              "component": "cryptography",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "CISA-HASH-VALUE",
+              "status": "missing",
+              "pointer": "/components/1",
+              "expected": "hashes",
+              "observed": null,
+              "reason": "the component has no hash",
+              "component": "paho-mqtt",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "CISA-HASH-VALUE",
+              "status": "missing",
+              "pointer": "/components/2",
+              "expected": "hashes",
+              "observed": null,
+              "reason": "the component has no hash",
+              "component": "pyserial",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "CISA-HASH-VALUE",
+              "status": "missing",
+              "pointer": "/metadata/component",
+              "expected": "hashes",
+              "observed": null,
+              "reason": "the component has no hash",
+              "component": "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway",
+              "present": false,
+              "valid": null
+            }
+          ],
+          "instance_count": 4
+        },
+        {
+          "field": "hash_algorithm",
+          "label": "Component Hash Algorithm",
+          "rule": "CISA-HASH-ALGORITHM",
+          "minimum": 1,
+          "scope": "component",
+          "where": "components[].hashes[].alg",
+          "total": 5,
+          "pass": 1,
+          "missing": 4,
+          "malformed": 0,
+          "unspecified": 0,
+          "examples": [
+            "cryptography",
+            "paho-mqtt",
+            "pyserial"
+          ],
+          "result": "partial",
+          "detail": "1 of 5 components",
+          "instances": [
+            {
+              "rule": "CISA-HASH-ALGORITHM",
+              "status": "missing",
+              "pointer": "/components/0",
+              "expected": "hashes",
+              "observed": null,
+              "reason": "the component has no hash, so no algorithm is named",
+              "component": "cryptography",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "CISA-HASH-ALGORITHM",
+              "status": "missing",
+              "pointer": "/components/1",
+              "expected": "hashes",
+              "observed": null,
+              "reason": "the component has no hash, so no algorithm is named",
+              "component": "paho-mqtt",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "CISA-HASH-ALGORITHM",
+              "status": "missing",
+              "pointer": "/components/2",
+              "expected": "hashes",
+              "observed": null,
+              "reason": "the component has no hash, so no algorithm is named",
+              "component": "pyserial",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "CISA-HASH-ALGORITHM",
+              "status": "missing",
+              "pointer": "/metadata/component",
+              "expected": "hashes",
+              "observed": null,
+              "reason": "the component has no hash, so no algorithm is named",
+              "component": "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway",
+              "present": false,
+              "valid": null
+            }
+          ],
+          "instance_count": 4
+        },
+        {
+          "field": "license",
+          "label": "Component License",
+          "rule": "CISA-LICENSE",
+          "minimum": 1,
+          "scope": "component",
+          "where": "components[].licenses",
+          "total": 5,
+          "pass": 0,
+          "missing": 5,
+          "malformed": 0,
+          "unspecified": 0,
+          "examples": [
+            "cryptography",
+            "paho-mqtt",
+            "pyserial"
+          ],
+          "result": "missing",
+          "detail": "0 of 5 components",
+          "instances": [
+            {
+              "rule": "CISA-LICENSE",
+              "status": "missing",
+              "pointer": "/components/0",
+              "expected": "licenses",
+              "observed": null,
+              "reason": "no license is stated",
+              "component": "cryptography",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "CISA-LICENSE",
+              "status": "missing",
+              "pointer": "/components/1",
+              "expected": "licenses",
+              "observed": null,
+              "reason": "no license is stated",
+              "component": "paho-mqtt",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "CISA-LICENSE",
+              "status": "missing",
+              "pointer": "/components/2",
+              "expected": "licenses",
+              "observed": null,
+              "reason": "no license is stated",
+              "component": "pyserial",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "CISA-LICENSE",
+              "status": "missing",
+              "pointer": "/components/3",
+              "expected": "licenses",
+              "observed": null,
+              "reason": "no license is stated",
+              "component": "/tools/requirements.txt",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "CISA-LICENSE",
+              "status": "missing",
+              "pointer": "/metadata/component",
+              "expected": "licenses",
+              "observed": null,
+              "reason": "no license is stated",
+              "component": "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway",
+              "present": false,
+              "valid": null
+            }
+          ],
+          "instance_count": 5
+        },
+        {
+          "field": "dependency_relationship",
+          "label": "Component Dependency Relationship",
+          "rule": "CISA-DEPENDENCY",
+          "minimum": 1,
+          "scope": "component",
+          "where": "dependencies[] (dependsOn), nested components",
+          "total": 5,
+          "pass": 0,
+          "missing": 5,
+          "malformed": 0,
+          "unspecified": 0,
+          "examples": [
+            "cryptography",
+            "paho-mqtt",
+            "pyserial"
+          ],
+          "result": "missing",
+          "detail": "0 of 5 components",
+          "instances": [
+            {
+              "rule": "CISA-DEPENDENCY",
+              "status": "missing",
+              "pointer": "/components/0",
+              "expected": "dependencies[] entry",
+              "observed": null,
+              "reason": "no depends-on or contains relationship is declared for this component, and it is not declared to have none",
+              "component": "cryptography",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "CISA-DEPENDENCY",
+              "status": "missing",
+              "pointer": "/components/1",
+              "expected": "dependencies[] entry",
+              "observed": null,
+              "reason": "no depends-on or contains relationship is declared for this component, and it is not declared to have none",
+              "component": "paho-mqtt",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "CISA-DEPENDENCY",
+              "status": "missing",
+              "pointer": "/components/2",
+              "expected": "dependencies[] entry",
+              "observed": null,
+              "reason": "no depends-on or contains relationship is declared for this component, and it is not declared to have none",
+              "component": "pyserial",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "CISA-DEPENDENCY",
+              "status": "missing",
+              "pointer": "/components/3",
+              "expected": "dependencies[] entry",
+              "observed": null,
+              "reason": "no depends-on or contains relationship is declared for this component, and it is not declared to have none",
+              "component": "/tools/requirements.txt",
+              "present": false,
+              "valid": null
+            },
+            {
+              "rule": "CISA-DEPENDENCY",
+              "status": "missing",
+              "pointer": "/metadata/component",
+              "expected": "dependencies[] entry",
+              "observed": null,
+              "reason": "no depends-on or contains relationship is declared for this component, and it is not declared to have none",
+              "component": "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway",
+              "present": false,
+              "valid": null
+            }
+          ],
+          "instance_count": 5
+        }
+      ]
+    }
+  ],
+  "format": [],
+  "consistency": [
+    {
+      "rule": "Q-FILE-LEVEL",
+      "kind": "info",
+      "message": "file-level entries listed as components",
+      "count": 1,
+      "examples": [
+        "/tools/requirements.txt"
+      ],
+      "instances": [
+        {
+          "rule": "Q-FILE-LEVEL",
+          "status": "observation",
+          "pointer": "/components/3",
+          "expected": null,
+          "observed": null,
+          "reason": "recorded with type file",
+          "component": "/tools/requirements.txt",
+          "present": null,
+          "valid": null
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "status": "evaluated",
+    "reason": "",
+    "tool": "syft",
+    "version": "1.57.1",
+    "docs": {
+      "tool": "syft",
+      "version": "1.57.1",
+      "exact_version": true,
+      "tag": "v1.57.1",
+      "commit": "a0c0d3890a9d79421c403e8fcadec50a2e55bf21",
+      "released": "2026-11-09",
+      "repository": "anchore/syft",
+      "kind": "per-cataloger capability declarations (capabilities.yaml) in the official repository"
+    },
+    "summary": {
+      "mechanisms": 3,
+      "declared": 1,
+      "partial": 0,
+      "gap": 2,
+      "unknown": 0
+    },
+    "rows": [
+      {
+        "mechanism": "cmake_find_package",
+        "label": "CMake find_package / pkg-config",
+        "ecosystem": "cpp",
+        "kind": "in-file",
+        "code_in_tree": false,
+        "declared": "not-declared",
+        "verdict": "gap",
+        "needs_review": false,
+        "basis": "",
+        "note": "",
+        "license_declared": null,
+        "license_note": "",
+        "docs_version": "1.57.1",
+        "exact_version": true,
+        "alternatives": [
+          "cdxgen 12.8.6+"
+        ],
+        "files": 1,
+        "other_files": {},
+        "locations": [
+          {
+            "path": "CMakeLists.txt",
+            "line": 5,
+            "snippet": "find_package(OpenSSL 3.0 REQUIRED)",
+            "source": "rule",
+            "detail": ""
+          }
+        ]
+      },
+      {
+        "mechanism": "cmake_fetchcontent",
+        "label": "CMake FetchContent",
+        "ecosystem": "cpp",
+        "kind": "in-file",
+        "code_in_tree": false,
+        "declared": "not-declared",
+        "verdict": "gap",
+        "needs_review": false,
+        "basis": "",
+        "note": "",
+        "license_declared": null,
+        "license_note": "",
+        "docs_version": "1.57.1",
+        "exact_version": true,
+        "alternatives": [
+          "cdxgen 13.4.0+"
+        ],
+        "files": 1,
+        "other_files": {},
+        "locations": [
+          {
+            "path": "CMakeLists.txt",
+            "line": 9,
+            "snippet": "FetchContent_Declare(",
+            "source": "rule",
+            "detail": ""
+          }
+        ]
+      },
+      {
+        "mechanism": "python_requirements",
+        "label": "Python requirements file",
+        "ecosystem": "python",
+        "kind": "file",
+        "code_in_tree": false,
+        "declared": "yes",
+        "verdict": "declared",
+        "needs_review": false,
+        "basis": "syft/pkg/cataloger/python/capabilities.yaml (python-package-cataloger)",
+        "note": "",
+        "license_declared": "no",
+        "license_note": "",
+        "docs_version": "1.57.1",
+        "exact_version": true,
+        "alternatives": [],
+        "files": 1,
+        "other_files": {},
+        "locations": [
+          {
+            "path": "tools/requirements.txt",
+            "line": 0,
+            "snippet": "",
+            "source": "rule",
+            "detail": ""
+          }
+        ]
+      }
+    ],
+    "secondary_only": [],
+    "notes": [
+      {
+        "field": "Component License",
+        "scope": "CMake find_package / pkg-config",
+        "explanation": "Code brought in through CMake find_package / pkg-config is fetched or installed later. Before build the working tree holds no license text for it, so a missing license for these components is a limit of the input unless the manifest itself states one."
+      },
+      {
+        "field": "Component License",
+        "scope": "CMake FetchContent",
+        "explanation": "Code brought in through CMake FetchContent is fetched or installed later. Before build the working tree holds no license text for it, so a missing license for these components is a limit of the input unless the manifest itself states one."
+      },
+      {
+        "field": "Component License",
+        "scope": "Python requirements file",
+        "explanation": "Per its docs, syft does not extract a license from this source: Python requirements file."
+      }
+    ]
+  },
+  "composition": {
+    "total_components": 4,
+    "by_purl_type": {
+      "pypi": 3,
+      "(no purl)": 1
+    },
+    "checks": [
+      {
+        "ecosystem": "cpp",
+        "mechanisms_used": [
+          "cmake_find_package",
+          "cmake_fetchcontent"
+        ],
+        "components_typed": 0,
+        "components_generic_or_vcs": 0,
+        "declared_mechanisms": [],
+        "status": "empty"
+      },
+      {
+        "ecosystem": "python",
+        "mechanisms_used": [
+          "python_requirements"
+        ],
+        "components_typed": 3,
+        "components_generic_or_vcs": 0,
+        "declared_mechanisms": [
+          "python_requirements"
+        ],
+        "status": "present"
+      }
+    ]
+  },
+  "findings": [
+    {
+      "rule": "SBC010",
+      "level": "warning",
+      "message": "[ntia-2021] Author of SBOM Data is missing: no author is named; the person running the generator must supply it.",
+      "locations": [
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/metadata"
+        }
+      ],
+      "field": "author",
+      "check": "NTIA-AUTHOR",
+      "profile": "ntia-2021",
+      "instances": [
+        {
+          "rule": "NTIA-AUTHOR",
+          "status": "missing",
+          "pointer": "/metadata",
+          "expected": "authors or manufacturer",
+          "observed": null,
+          "reason": "no author is named",
+          "component": null,
+          "present": false,
+          "valid": null
+        }
+      ],
+      "instance_count": 1,
+      "id": "F001"
+    },
+    {
+      "rule": "SBC011",
+      "level": "warning",
+      "message": "[ntia-2021] Supplier Name: missing on 5 of 5 components. For example /components/0 (cryptography): no supplier; /components/1 (paho-mqtt): no supplier.",
+      "locations": [
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/components/0"
+        },
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/components/1"
+        },
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/components/2"
+        },
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/components/3"
+        },
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/metadata/component"
+        }
+      ],
+      "field": "supplier",
+      "check": "NTIA-SUPPLIER-NAME",
+      "profile": "ntia-2021",
+      "instances": [
+        {
+          "rule": "NTIA-SUPPLIER-NAME",
+          "status": "missing",
+          "pointer": "/components/0",
+          "expected": "supplier",
+          "observed": null,
+          "reason": "supplier is not given",
+          "component": "cryptography",
+          "present": false,
+          "valid": null
+        },
+        {
+          "rule": "NTIA-SUPPLIER-NAME",
+          "status": "missing",
+          "pointer": "/components/1",
+          "expected": "supplier",
+          "observed": null,
+          "reason": "supplier is not given",
+          "component": "paho-mqtt",
+          "present": false,
+          "valid": null
+        },
+        {
+          "rule": "NTIA-SUPPLIER-NAME",
+          "status": "missing",
+          "pointer": "/components/2",
+          "expected": "supplier",
+          "observed": null,
+          "reason": "supplier is not given",
+          "component": "pyserial",
+          "present": false,
+          "valid": null
+        },
+        {
+          "rule": "NTIA-SUPPLIER-NAME",
+          "status": "missing",
+          "pointer": "/components/3",
+          "expected": "supplier",
+          "observed": null,
+          "reason": "supplier is not given",
+          "component": "/tools/requirements.txt",
+          "present": false,
+          "valid": null
+        },
+        {
+          "rule": "NTIA-SUPPLIER-NAME",
+          "status": "missing",
+          "pointer": "/metadata/component",
+          "expected": "supplier",
+          "observed": null,
+          "reason": "supplier is not given",
+          "component": "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway",
+          "present": false,
+          "valid": null
+        }
+      ],
+      "instance_count": 5,
+      "id": "F002"
+    },
+    {
+      "rule": "SBC011",
+      "level": "warning",
+      "message": "[ntia-2021] Version of the Component: missing on 2 of 5 components. For example /components/3 (/tools/requirements.txt): no version; /metadata/component (/tmp/sbomcheck-u6de5tn8/demo-iot-gateway): no version.",
+      "locations": [
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/components/3"
+        },
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/metadata/component"
+        }
+      ],
+      "field": "version",
+      "check": "NTIA-COMPONENT-VERSION",
+      "profile": "ntia-2021",
+      "instances": [
+        {
+          "rule": "NTIA-COMPONENT-VERSION",
+          "status": "missing",
+          "pointer": "/components/3",
+          "expected": "version",
+          "observed": null,
+          "reason": "the component has no version",
+          "component": "/tools/requirements.txt",
+          "present": false,
+          "valid": null
+        },
+        {
+          "rule": "NTIA-COMPONENT-VERSION",
+          "status": "missing",
+          "pointer": "/metadata/component",
+          "expected": "version",
+          "observed": null,
+          "reason": "the component has no version",
+          "component": "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway",
+          "present": false,
+          "valid": null
+        }
+      ],
+      "instance_count": 2,
+      "id": "F003"
+    },
+    {
+      "rule": "SBC011",
+      "level": "warning",
+      "message": "[ntia-2021] Other Unique Identifiers: missing on 2 of 5 components. For example /components/3 (/tools/requirements.txt): no purl / cpe / swid / swhid / omniborId; /metadata/component (/tmp/sbomcheck-u6de5tn8/demo-iot-gateway): no purl / cpe / swid / swhid / omniborId.",
+      "locations": [
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/components/3"
+        },
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/metadata/component"
+        }
+      ],
+      "field": "identifiers",
+      "check": "NTIA-UNIQUE-ID",
+      "profile": "ntia-2021",
+      "instances": [
+        {
+          "rule": "NTIA-UNIQUE-ID",
+          "status": "missing",
+          "pointer": "/components/3",
+          "expected": "purl / cpe / swid / swhid / omniborId",
+          "observed": null,
+          "reason": "no purl, CPE, SWID, SWHID or OmniBOR identifier",
+          "component": "/tools/requirements.txt",
+          "present": false,
+          "valid": null
+        },
+        {
+          "rule": "NTIA-UNIQUE-ID",
+          "status": "missing",
+          "pointer": "/metadata/component",
+          "expected": "purl / cpe / swid / swhid / omniborId",
+          "observed": null,
+          "reason": "no purl, CPE, SWID, SWHID or OmniBOR identifier",
+          "component": "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway",
+          "present": false,
+          "valid": null
+        }
+      ],
+      "instance_count": 2,
+      "id": "F004"
+    },
+    {
+      "rule": "SBC011",
+      "level": "warning",
+      "message": "[ntia-2021] Dependency Relationship: missing on 5 of 5 components. For example /components/0 (cryptography): no dependencies[] entry; /components/1 (paho-mqtt): no dependencies[] entry.",
+      "locations": [
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/components/0"
+        },
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/components/1"
+        },
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/components/2"
+        },
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/components/3"
+        },
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/metadata/component"
+        }
+      ],
+      "field": "dependency_relationship",
+      "check": "NTIA-DEPENDENCY",
+      "profile": "ntia-2021",
+      "instances": [
+        {
+          "rule": "NTIA-DEPENDENCY",
+          "status": "missing",
+          "pointer": "/components/0",
+          "expected": "dependencies[] entry",
+          "observed": null,
+          "reason": "no depends-on or contains relationship is declared for this component, and it is not declared to have none",
+          "component": "cryptography",
+          "present": false,
+          "valid": null
+        },
+        {
+          "rule": "NTIA-DEPENDENCY",
+          "status": "missing",
+          "pointer": "/components/1",
+          "expected": "dependencies[] entry",
+          "observed": null,
+          "reason": "no depends-on or contains relationship is declared for this component, and it is not declared to have none",
+          "component": "paho-mqtt",
+          "present": false,
+          "valid": null
+        },
+        {
+          "rule": "NTIA-DEPENDENCY",
+          "status": "missing",
+          "pointer": "/components/2",
+          "expected": "dependencies[] entry",
+          "observed": null,
+          "reason": "no depends-on or contains relationship is declared for this component, and it is not declared to have none",
+          "component": "pyserial",
+          "present": false,
+          "valid": null
+        },
+        {
+          "rule": "NTIA-DEPENDENCY",
+          "status": "missing",
+          "pointer": "/components/3",
+          "expected": "dependencies[] entry",
+          "observed": null,
+          "reason": "no depends-on or contains relationship is declared for this component, and it is not declared to have none",
+          "component": "/tools/requirements.txt",
+          "present": false,
+          "valid": null
+        },
+        {
+          "rule": "NTIA-DEPENDENCY",
+          "status": "missing",
+          "pointer": "/metadata/component",
+          "expected": "dependencies[] entry",
+          "observed": null,
+          "reason": "no depends-on or contains relationship is declared for this component, and it is not declared to have none",
+          "component": "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway",
+          "present": false,
+          "valid": null
+        }
+      ],
+      "instance_count": 5,
+      "id": "F005"
+    },
+    {
+      "rule": "SBC010",
+      "level": "warning",
+      "message": "[cisa-2026] SBOM Author is missing: no author is named; the person running the generator must supply it.",
+      "locations": [
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/metadata"
+        }
+      ],
+      "field": "author",
+      "check": "CISA-AUTHOR",
+      "profile": "cisa-2026",
+      "instances": [
+        {
+          "rule": "CISA-AUTHOR",
+          "status": "missing",
+          "pointer": "/metadata",
+          "expected": "authors or manufacturer",
+          "observed": null,
+          "reason": "no author is named",
+          "component": null,
+          "present": false,
+          "valid": null
+        }
+      ],
+      "instance_count": 1,
+      "id": "F006"
+    },
+    {
+      "rule": "SBC010",
+      "level": "warning",
+      "message": "[cisa-2026] SBOM Author Signature is missing: the document carries no signature; the person running the generator must supply it.",
+      "locations": [
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": ""
+        }
+      ],
+      "field": "author_signature",
+      "check": "CISA-AUTHOR-SIGNATURE",
+      "profile": "cisa-2026",
+      "instances": [
+        {
+          "rule": "CISA-AUTHOR-SIGNATURE",
+          "status": "missing",
+          "pointer": "",
+          "expected": "signature",
+          "observed": null,
+          "reason": "the document carries no signature",
+          "component": null,
+          "present": false,
+          "valid": null
+        }
+      ],
+      "instance_count": 1,
+      "id": "F007"
+    },
+    {
+      "rule": "SBC010",
+      "level": "warning",
+      "message": "[cisa-2026] SBOM Generation Context is missing: no lifecycle phase is stated; the generator is expected to write it.",
+      "locations": [
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/metadata"
+        }
+      ],
+      "field": "generation_context",
+      "check": "CISA-GENERATION-CONTEXT",
+      "profile": "cisa-2026",
+      "instances": [
+        {
+          "rule": "CISA-GENERATION-CONTEXT",
+          "status": "missing",
+          "pointer": "/metadata",
+          "expected": "lifecycles",
+          "observed": null,
+          "reason": "no lifecycle phase is stated",
+          "component": null,
+          "present": false,
+          "valid": null
+        }
+      ],
+      "instance_count": 1,
+      "id": "F008"
+    },
+    {
+      "rule": "SBC011",
+      "level": "warning",
+      "message": "[cisa-2026] Component Version: missing on 2 of 5 components. For example /components/3 (/tools/requirements.txt): no version; /metadata/component (/tmp/sbomcheck-u6de5tn8/demo-iot-gateway): no version.",
+      "locations": [
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/components/3"
+        },
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/metadata/component"
+        }
+      ],
+      "field": "version",
+      "check": "CISA-COMPONENT-VERSION",
+      "profile": "cisa-2026",
+      "instances": [
+        {
+          "rule": "CISA-COMPONENT-VERSION",
+          "status": "missing",
+          "pointer": "/components/3",
+          "expected": "version",
+          "observed": null,
+          "reason": "the component has no version",
+          "component": "/tools/requirements.txt",
+          "present": false,
+          "valid": null
+        },
+        {
+          "rule": "CISA-COMPONENT-VERSION",
+          "status": "missing",
+          "pointer": "/metadata/component",
+          "expected": "version",
+          "observed": null,
+          "reason": "the component has no version",
+          "component": "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway",
+          "present": false,
+          "valid": null
+        }
+      ],
+      "instance_count": 2,
+      "id": "F009"
+    },
+    {
+      "rule": "SBC011",
+      "level": "warning",
+      "message": "[cisa-2026] Component Producer: missing on 5 of 5 components. For example /components/0 (cryptography): no manufacturer; /components/1 (paho-mqtt): no manufacturer.",
+      "locations": [
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/components/0"
+        },
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/components/1"
+        },
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/components/2"
+        },
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/components/3"
+        },
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/metadata/component"
+        }
+      ],
+      "field": "producer",
+      "check": "CISA-PRODUCER",
+      "profile": "cisa-2026",
+      "instances": [
+        {
+          "rule": "CISA-PRODUCER",
+          "status": "missing",
+          "pointer": "/components/0",
+          "expected": "manufacturer",
+          "observed": null,
+          "reason": "manufacturer is not given",
+          "component": "cryptography",
+          "present": false,
+          "valid": null
+        },
+        {
+          "rule": "CISA-PRODUCER",
+          "status": "missing",
+          "pointer": "/components/1",
+          "expected": "manufacturer",
+          "observed": null,
+          "reason": "manufacturer is not given",
+          "component": "paho-mqtt",
+          "present": false,
+          "valid": null
+        },
+        {
+          "rule": "CISA-PRODUCER",
+          "status": "missing",
+          "pointer": "/components/2",
+          "expected": "manufacturer",
+          "observed": null,
+          "reason": "manufacturer is not given",
+          "component": "pyserial",
+          "present": false,
+          "valid": null
+        },
+        {
+          "rule": "CISA-PRODUCER",
+          "status": "missing",
+          "pointer": "/components/3",
+          "expected": "manufacturer",
+          "observed": null,
+          "reason": "manufacturer is not given",
+          "component": "/tools/requirements.txt",
+          "present": false,
+          "valid": null
+        },
+        {
+          "rule": "CISA-PRODUCER",
+          "status": "missing",
+          "pointer": "/metadata/component",
+          "expected": "manufacturer",
+          "observed": null,
+          "reason": "manufacturer is not given",
+          "component": "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway",
+          "present": false,
+          "valid": null
+        }
+      ],
+      "instance_count": 5,
+      "id": "F010"
+    },
+    {
+      "rule": "SBC011",
+      "level": "warning",
+      "message": "[cisa-2026] Component Identifiers: missing on 2 of 5 components. For example /components/3 (/tools/requirements.txt): no purl / cpe / swid / swhid / omniborId; /metadata/component (/tmp/sbomcheck-u6de5tn8/demo-iot-gateway): no purl / cpe / swid / swhid / omniborId.",
+      "locations": [
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/components/3"
+        },
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/metadata/component"
+        }
+      ],
+      "field": "identifiers",
+      "check": "CISA-IDENTIFIERS",
+      "profile": "cisa-2026",
+      "instances": [
+        {
+          "rule": "CISA-IDENTIFIERS",
+          "status": "missing",
+          "pointer": "/components/3",
+          "expected": "purl / cpe / swid / swhid / omniborId",
+          "observed": null,
+          "reason": "no purl, CPE, SWID, SWHID or OmniBOR identifier",
+          "component": "/tools/requirements.txt",
+          "present": false,
+          "valid": null
+        },
+        {
+          "rule": "CISA-IDENTIFIERS",
+          "status": "missing",
+          "pointer": "/metadata/component",
+          "expected": "purl / cpe / swid / swhid / omniborId",
+          "observed": null,
+          "reason": "no purl, CPE, SWID, SWHID or OmniBOR identifier",
+          "component": "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway",
+          "present": false,
+          "valid": null
+        }
+      ],
+      "instance_count": 2,
+      "id": "F011"
+    },
+    {
+      "rule": "SBC011",
+      "level": "warning",
+      "message": "[cisa-2026] Component Hash Value: missing on 4 of 5 components. For example /components/0 (cryptography): no hashes; /components/1 (paho-mqtt): no hashes.",
+      "locations": [
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/components/0"
+        },
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/components/1"
+        },
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/components/2"
+        },
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/metadata/component"
+        }
+      ],
+      "field": "hash_value",
+      "check": "CISA-HASH-VALUE",
+      "profile": "cisa-2026",
+      "instances": [
+        {
+          "rule": "CISA-HASH-VALUE",
+          "status": "missing",
+          "pointer": "/components/0",
+          "expected": "hashes",
+          "observed": null,
+          "reason": "the component has no hash",
+          "component": "cryptography",
+          "present": false,
+          "valid": null
+        },
+        {
+          "rule": "CISA-HASH-VALUE",
+          "status": "missing",
+          "pointer": "/components/1",
+          "expected": "hashes",
+          "observed": null,
+          "reason": "the component has no hash",
+          "component": "paho-mqtt",
+          "present": false,
+          "valid": null
+        },
+        {
+          "rule": "CISA-HASH-VALUE",
+          "status": "missing",
+          "pointer": "/components/2",
+          "expected": "hashes",
+          "observed": null,
+          "reason": "the component has no hash",
+          "component": "pyserial",
+          "present": false,
+          "valid": null
+        },
+        {
+          "rule": "CISA-HASH-VALUE",
+          "status": "missing",
+          "pointer": "/metadata/component",
+          "expected": "hashes",
+          "observed": null,
+          "reason": "the component has no hash",
+          "component": "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway",
+          "present": false,
+          "valid": null
+        }
+      ],
+      "instance_count": 4,
+      "id": "F012"
+    },
+    {
+      "rule": "SBC011",
+      "level": "warning",
+      "message": "[cisa-2026] Component Hash Algorithm: missing on 4 of 5 components. For example /components/0 (cryptography): no hashes; /components/1 (paho-mqtt): no hashes.",
+      "locations": [
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/components/0"
+        },
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/components/1"
+        },
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/components/2"
+        },
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/metadata/component"
+        }
+      ],
+      "field": "hash_algorithm",
+      "check": "CISA-HASH-ALGORITHM",
+      "profile": "cisa-2026",
+      "instances": [
+        {
+          "rule": "CISA-HASH-ALGORITHM",
+          "status": "missing",
+          "pointer": "/components/0",
+          "expected": "hashes",
+          "observed": null,
+          "reason": "the component has no hash, so no algorithm is named",
+          "component": "cryptography",
+          "present": false,
+          "valid": null
+        },
+        {
+          "rule": "CISA-HASH-ALGORITHM",
+          "status": "missing",
+          "pointer": "/components/1",
+          "expected": "hashes",
+          "observed": null,
+          "reason": "the component has no hash, so no algorithm is named",
+          "component": "paho-mqtt",
+          "present": false,
+          "valid": null
+        },
+        {
+          "rule": "CISA-HASH-ALGORITHM",
+          "status": "missing",
+          "pointer": "/components/2",
+          "expected": "hashes",
+          "observed": null,
+          "reason": "the component has no hash, so no algorithm is named",
+          "component": "pyserial",
+          "present": false,
+          "valid": null
+        },
+        {
+          "rule": "CISA-HASH-ALGORITHM",
+          "status": "missing",
+          "pointer": "/metadata/component",
+          "expected": "hashes",
+          "observed": null,
+          "reason": "the component has no hash, so no algorithm is named",
+          "component": "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway",
+          "present": false,
+          "valid": null
+        }
+      ],
+      "instance_count": 4,
+      "id": "F013"
+    },
+    {
+      "rule": "SBC011",
+      "level": "warning",
+      "message": "[cisa-2026] Component License: missing on 5 of 5 components. For example /components/0 (cryptography): no licenses; /components/1 (paho-mqtt): no licenses.",
+      "locations": [
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/components/0"
+        },
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/components/1"
+        },
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/components/2"
+        },
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/components/3"
+        },
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/metadata/component"
+        }
+      ],
+      "field": "license",
+      "check": "CISA-LICENSE",
+      "profile": "cisa-2026",
+      "instances": [
+        {
+          "rule": "CISA-LICENSE",
+          "status": "missing",
+          "pointer": "/components/0",
+          "expected": "licenses",
+          "observed": null,
+          "reason": "no license is stated",
+          "component": "cryptography",
+          "present": false,
+          "valid": null
+        },
+        {
+          "rule": "CISA-LICENSE",
+          "status": "missing",
+          "pointer": "/components/1",
+          "expected": "licenses",
+          "observed": null,
+          "reason": "no license is stated",
+          "component": "paho-mqtt",
+          "present": false,
+          "valid": null
+        },
+        {
+          "rule": "CISA-LICENSE",
+          "status": "missing",
+          "pointer": "/components/2",
+          "expected": "licenses",
+          "observed": null,
+          "reason": "no license is stated",
+          "component": "pyserial",
+          "present": false,
+          "valid": null
+        },
+        {
+          "rule": "CISA-LICENSE",
+          "status": "missing",
+          "pointer": "/components/3",
+          "expected": "licenses",
+          "observed": null,
+          "reason": "no license is stated",
+          "component": "/tools/requirements.txt",
+          "present": false,
+          "valid": null
+        },
+        {
+          "rule": "CISA-LICENSE",
+          "status": "missing",
+          "pointer": "/metadata/component",
+          "expected": "licenses",
+          "observed": null,
+          "reason": "no license is stated",
+          "component": "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway",
+          "present": false,
+          "valid": null
+        }
+      ],
+      "instance_count": 5,
+      "id": "F014"
+    },
+    {
+      "rule": "SBC011",
+      "level": "warning",
+      "message": "[cisa-2026] Component Dependency Relationship: missing on 5 of 5 components. For example /components/0 (cryptography): no dependencies[] entry; /components/1 (paho-mqtt): no dependencies[] entry.",
+      "locations": [
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/components/0"
+        },
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/components/1"
+        },
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/components/2"
+        },
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/components/3"
+        },
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/metadata/component"
+        }
+      ],
+      "field": "dependency_relationship",
+      "check": "CISA-DEPENDENCY",
+      "profile": "cisa-2026",
+      "instances": [
+        {
+          "rule": "CISA-DEPENDENCY",
+          "status": "missing",
+          "pointer": "/components/0",
+          "expected": "dependencies[] entry",
+          "observed": null,
+          "reason": "no depends-on or contains relationship is declared for this component, and it is not declared to have none",
+          "component": "cryptography",
+          "present": false,
+          "valid": null
+        },
+        {
+          "rule": "CISA-DEPENDENCY",
+          "status": "missing",
+          "pointer": "/components/1",
+          "expected": "dependencies[] entry",
+          "observed": null,
+          "reason": "no depends-on or contains relationship is declared for this component, and it is not declared to have none",
+          "component": "paho-mqtt",
+          "present": false,
+          "valid": null
+        },
+        {
+          "rule": "CISA-DEPENDENCY",
+          "status": "missing",
+          "pointer": "/components/2",
+          "expected": "dependencies[] entry",
+          "observed": null,
+          "reason": "no depends-on or contains relationship is declared for this component, and it is not declared to have none",
+          "component": "pyserial",
+          "present": false,
+          "valid": null
+        },
+        {
+          "rule": "CISA-DEPENDENCY",
+          "status": "missing",
+          "pointer": "/components/3",
+          "expected": "dependencies[] entry",
+          "observed": null,
+          "reason": "no depends-on or contains relationship is declared for this component, and it is not declared to have none",
+          "component": "/tools/requirements.txt",
+          "present": false,
+          "valid": null
+        },
+        {
+          "rule": "CISA-DEPENDENCY",
+          "status": "missing",
+          "pointer": "/metadata/component",
+          "expected": "dependencies[] entry",
+          "observed": null,
+          "reason": "no depends-on or contains relationship is declared for this component, and it is not declared to have none",
+          "component": "/tmp/sbomcheck-u6de5tn8/demo-iot-gateway",
+          "present": false,
+          "valid": null
+        }
+      ],
+      "instance_count": 5,
+      "id": "F015"
+    },
+    {
+      "rule": "SBC022",
+      "level": "note",
+      "message": "file-level entries listed as components (1). For example /components/3 (/tools/requirements.txt): recorded with type file.",
+      "locations": [
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 1,
+          "pointer": "/components/3"
+        }
+      ],
+      "check": "Q-FILE-LEVEL",
+      "instances": [
+        {
+          "rule": "Q-FILE-LEVEL",
+          "status": "observation",
+          "pointer": "/components/3",
+          "expected": null,
+          "observed": null,
+          "reason": "recorded with type file",
+          "component": "/tools/requirements.txt",
+          "present": null,
+          "valid": null
+        }
+      ],
+      "instance_count": 1,
+      "id": "F016"
+    },
+    {
+      "rule": "SBC001",
+      "level": "warning",
+      "message": "The project uses CMake find_package / pkg-config (1 file(s), e.g. CMakeLists.txt:5). syft 1.57.1 does not declare support before build: its documentation does not mention it. This is a statement about the documentation; whether the SBOM holds what is brought in this way was not checked. Declared by: cdxgen 12.8.6+.",
+      "locations": [
+        {
+          "path": "CMakeLists.txt",
+          "line": 5
+        }
+      ],
+      "mechanism": "cmake_find_package",
+      "id": "F017"
+    },
+    {
+      "rule": "SBC001",
+      "level": "warning",
+      "message": "The project uses CMake FetchContent (1 file(s), e.g. CMakeLists.txt:9). syft 1.57.1 does not declare support before build: its documentation does not mention it. This is a statement about the documentation; whether the SBOM holds what is brought in this way was not checked. Declared by: cdxgen 13.4.0+.",
+      "locations": [
+        {
+          "path": "CMakeLists.txt",
+          "line": 9
+        }
+      ],
+      "mechanism": "cmake_fetchcontent",
+      "id": "F018"
+    },
+    {
+      "rule": "SBC005",
+      "level": "warning",
+      "message": "The project uses 2 C/C++ dependency mechanism(s), but none of the SBOM's 4 components has a C/C++ package type or a generic/VCS identifier.",
+      "locations": [
+        {
+          "path": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json",
+          "line": 0
+        }
+      ],
+      "id": "F019"
+    }
+  ]
+}

@@ -1,0 +1,1271 @@
+{
+  "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "sbomcheck",
+          "version": "0.5.4",
+          "informationUri": "https://github.com/",
+          "rules": [
+            {
+              "id": "CISA-AUTHOR",
+              "shortDescription": {
+                "text": "The document names at least one author with a non-empty name."
+              },
+              "properties": {
+                "category": "SBC010",
+                "kind": "standard-requirement",
+                "standard": "cisa-2026",
+                "clause": "Data Fields, SBOM Metadata; Appendix A, Table 1: SBOM Author"
+              }
+            },
+            {
+              "id": "CISA-AUTHOR-SIGNATURE",
+              "shortDescription": {
+                "text": "A signature is present and has the structure the format's schema requires; this is judged from the complete schema result of the document, however many other violations it has. sbomcheck does not verify the signature cryptographically and does not check who signed; a passing result says the field is present and well-formed, nothing more."
+              },
+              "properties": {
+                "category": "SBC010",
+                "kind": "standard-requirement",
+                "standard": "cisa-2026",
+                "clause": "Data Fields, SBOM Metadata; Appendix A, Table 1: SBOM Author Signature"
+              }
+            },
+            {
+              "id": "CISA-COMPONENT-VERSION",
+              "shortDescription": {
+                "text": "Every component has a non-empty version. See NTIA-COMPONENT-VERSION for NOASSERTION."
+              },
+              "properties": {
+                "category": "SBC011",
+                "kind": "standard-requirement",
+                "standard": "cisa-2026",
+                "clause": "Data Fields, Component Data; Appendix A, Table 1: Component Version"
+              }
+            },
+            {
+              "id": "CISA-DEPENDENCY",
+              "shortDescription": {
+                "text": "Every component takes part in at least one declared depends-on or contains relationship, or is declared to have none."
+              },
+              "properties": {
+                "category": "SBC011",
+                "kind": "standard-requirement",
+                "standard": "cisa-2026",
+                "clause": "Data Fields, Component Data; Appendix A, Table 1: Component Dependency Relationship"
+              }
+            },
+            {
+              "id": "CISA-GENERATION-CONTEXT",
+              "shortDescription": {
+                "text": "The document states the lifecycle phase in which it was generated."
+              },
+              "properties": {
+                "category": "SBC010",
+                "kind": "standard-requirement",
+                "standard": "cisa-2026",
+                "clause": "Data Fields, SBOM Metadata; Appendix A, Table 1: SBOM Generation Context"
+              }
+            },
+            {
+              "id": "CISA-HASH-ALGORITHM",
+              "shortDescription": {
+                "text": "Every hash of every component names its algorithm, and every component has at least one hash. Whether the algorithm is approved by an authority is not checked."
+              },
+              "properties": {
+                "category": "SBC011",
+                "kind": "standard-requirement",
+                "standard": "cisa-2026",
+                "clause": "Data Fields, Component Data; Appendix A, Table 1: Component Hash Algorithm"
+              }
+            },
+            {
+              "id": "CISA-HASH-VALUE",
+              "shortDescription": {
+                "text": "Every component has at least one hash whose value is hexadecimal. The standard defines the hash over the executable artifact; which artifact a hash was computed over is not checked. A value whose length does not fit its algorithm is malformed."
+              },
+              "properties": {
+                "category": "SBC011",
+                "kind": "standard-requirement",
+                "standard": "cisa-2026",
+                "clause": "Data Fields, Component Data; Appendix A, Table 1: Component Hash Value"
+              }
+            },
+            {
+              "id": "CISA-IDENTIFIERS",
+              "shortDescription": {
+                "text": "Every component carries at least one software identifier with a non-empty value. A package URL that does not parse is reported as malformed when the component has no other identifier."
+              },
+              "properties": {
+                "category": "SBC011",
+                "kind": "standard-requirement",
+                "standard": "cisa-2026",
+                "clause": "Data Fields, Component Data; Appendix A, Table 1: Component Identifiers"
+              }
+            },
+            {
+              "id": "CISA-LICENSE",
+              "shortDescription": {
+                "text": "Every component states a license. NOASSERTION, and a declared NONE without a conclusion, are reported as unspecified: they do not say whether the license is unknown or withheld, which the standard asks authors to distinguish."
+              },
+              "properties": {
+                "category": "SBC011",
+                "kind": "standard-requirement",
+                "standard": "cisa-2026",
+                "clause": "Data Fields, Component Data; Appendix A, Table 1: Component License"
+              }
+            },
+            {
+              "id": "CISA-PRODUCER",
+              "shortDescription": {
+                "text": "Every component names its producer in the listed field. SPDX NOASSERTION is reported as unspecified. A CycloneDX 1.4 or 1.5 document is reported as not expressible."
+              },
+              "properties": {
+                "category": "SBC011",
+                "kind": "standard-requirement",
+                "standard": "cisa-2026",
+                "clause": "Data Fields, Component Data; Appendix A, Table 1: Component Producer"
+              }
+            },
+            {
+              "id": "NTIA-AUTHOR",
+              "shortDescription": {
+                "text": "The document names at least one author with a non-empty name."
+              },
+              "properties": {
+                "category": "SBC010",
+                "kind": "standard-requirement",
+                "standard": "ntia-2021",
+                "clause": "Section IV, Data Fields table (pp. 8-9): Author of SBOM Data"
+              }
+            },
+            {
+              "id": "NTIA-COMPONENT-VERSION",
+              "shortDescription": {
+                "text": "Every component has a non-empty version. In SPDX, the literal values NOASSERTION and NONE are not defined for versionInfo; they are reported as unspecified."
+              },
+              "properties": {
+                "category": "SBC011",
+                "kind": "standard-requirement",
+                "standard": "ntia-2021",
+                "clause": "Section IV, Data Fields table (pp. 8-9): Version of the Component"
+              }
+            },
+            {
+              "id": "NTIA-DEPENDENCY",
+              "shortDescription": {
+                "text": "Every component takes part in at least one declared depends-on or contains relationship, or is declared to have none. A component whose only such relationship has the target NOASSERTION is reported as unspecified."
+              },
+              "properties": {
+                "category": "SBC011",
+                "kind": "standard-requirement",
+                "standard": "ntia-2021",
+                "clause": "Section IV, Data Fields table (pp. 8-9): Dependency Relationship; Practices and Processes: Depth, Known Unknowns (pp. 12-13)"
+              }
+            },
+            {
+              "id": "NTIA-SUPPLIER-NAME",
+              "shortDescription": {
+                "text": "Every component names its supplier: a non-empty supplier name. SPDX NOASSERTION is reported as unspecified."
+              },
+              "properties": {
+                "category": "SBC011",
+                "kind": "standard-requirement",
+                "standard": "ntia-2021",
+                "clause": "Section IV, Data Fields table (pp. 8-9): Supplier Name"
+              }
+            },
+            {
+              "id": "NTIA-UNIQUE-ID",
+              "shortDescription": {
+                "text": "Every component carries at least one such identifier with a non-empty value. A package URL that does not parse is reported as malformed when the component has no other identifier."
+              },
+              "properties": {
+                "category": "SBC011",
+                "kind": "standard-requirement",
+                "standard": "ntia-2021",
+                "clause": "Section IV, Data Fields table (pp. 8-9): Other Unique Identifiers"
+              }
+            },
+            {
+              "id": "Q-FILE-LEVEL",
+              "shortDescription": {
+                "text": "Lists file-level entries recorded as components. The described component is left out: a generator that scans a directory may describe it as type file (Syft does), and that is not an entry of the inventory."
+              },
+              "properties": {
+                "category": "SBC022",
+                "kind": "heuristic",
+                "standard": null,
+                "clause": "none"
+              }
+            },
+            {
+              "id": "SBC001",
+              "shortDescription": {
+                "text": "Project uses a dependency mechanism the generator does not declare support for"
+              }
+            },
+            {
+              "id": "SBC005",
+              "shortDescription": {
+                "text": "Project uses C/C++ dependency mechanisms but the SBOM holds no component that could be C/C++"
+              }
+            }
+          ]
+        }
+      },
+      "invocations": [
+        {
+          "executionSuccessful": true,
+          "endTimeUtc": "2026-11-22T05:29:11Z"
+        }
+      ],
+      "properties": {
+        "input": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/input/demo-iot-gateway.tar.gz",
+        "inputIdentity": {
+          "sha256": "ddca2af263cc3c5ea9a05b424d71752a8a28022cdf9d695c60b2155e4734af25",
+          "bytes": 1486
+        },
+        "pipeline": "generate-and-check",
+        "generator": {
+          "tool": "syft",
+          "version": "1.57.1",
+          "format": "cyclonedx"
+        }
+      },
+      "results": [
+        {
+          "ruleId": "NTIA-AUTHOR",
+          "level": "warning",
+          "message": {
+            "text": "[ntia-2021] Author of SBOM Data is missing: no author is named; the person running the generator must supply it."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/metadata",
+                  "kind": "member"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "category": "SBC010",
+            "profile": "ntia-2021",
+            "instanceCount": 1
+          }
+        },
+        {
+          "ruleId": "NTIA-SUPPLIER-NAME",
+          "level": "warning",
+          "message": {
+            "text": "[ntia-2021] Supplier Name: missing on 5 of 5 components. For example /components/0 (cryptography): no supplier; /components/1 (paho-mqtt): no supplier."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/components/0",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/components/1",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/components/2",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/components/3",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/metadata/component",
+                  "kind": "member"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "category": "SBC011",
+            "profile": "ntia-2021",
+            "instanceCount": 5
+          }
+        },
+        {
+          "ruleId": "NTIA-COMPONENT-VERSION",
+          "level": "warning",
+          "message": {
+            "text": "[ntia-2021] Version of the Component: missing on 2 of 5 components. For example /components/3 (/tools/requirements.txt): no version; /metadata/component (/tmp/sbomcheck-u6de5tn8/demo-iot-gateway): no version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/components/3",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/metadata/component",
+                  "kind": "member"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "category": "SBC011",
+            "profile": "ntia-2021",
+            "instanceCount": 2
+          }
+        },
+        {
+          "ruleId": "NTIA-UNIQUE-ID",
+          "level": "warning",
+          "message": {
+            "text": "[ntia-2021] Other Unique Identifiers: missing on 2 of 5 components. For example /components/3 (/tools/requirements.txt): no purl / cpe / swid / swhid / omniborId; /metadata/component (/tmp/sbomcheck-u6de5tn8/demo-iot-gateway): no purl / cpe / swid / swhid / omniborId."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/components/3",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/metadata/component",
+                  "kind": "member"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "category": "SBC011",
+            "profile": "ntia-2021",
+            "instanceCount": 2
+          }
+        },
+        {
+          "ruleId": "NTIA-DEPENDENCY",
+          "level": "warning",
+          "message": {
+            "text": "[ntia-2021] Dependency Relationship: missing on 5 of 5 components. For example /components/0 (cryptography): no dependencies[] entry; /components/1 (paho-mqtt): no dependencies[] entry."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/components/0",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/components/1",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/components/2",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/components/3",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/metadata/component",
+                  "kind": "member"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "category": "SBC011",
+            "profile": "ntia-2021",
+            "instanceCount": 5
+          }
+        },
+        {
+          "ruleId": "CISA-AUTHOR",
+          "level": "warning",
+          "message": {
+            "text": "[cisa-2026] SBOM Author is missing: no author is named; the person running the generator must supply it."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/metadata",
+                  "kind": "member"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "category": "SBC010",
+            "profile": "cisa-2026",
+            "instanceCount": 1
+          }
+        },
+        {
+          "ruleId": "CISA-AUTHOR-SIGNATURE",
+          "level": "warning",
+          "message": {
+            "text": "[cisa-2026] SBOM Author Signature is missing: the document carries no signature; the person running the generator must supply it."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/",
+                  "kind": "member"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "category": "SBC010",
+            "profile": "cisa-2026",
+            "instanceCount": 1
+          }
+        },
+        {
+          "ruleId": "CISA-GENERATION-CONTEXT",
+          "level": "warning",
+          "message": {
+            "text": "[cisa-2026] SBOM Generation Context is missing: no lifecycle phase is stated; the generator is expected to write it."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/metadata",
+                  "kind": "member"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "category": "SBC010",
+            "profile": "cisa-2026",
+            "instanceCount": 1
+          }
+        },
+        {
+          "ruleId": "CISA-COMPONENT-VERSION",
+          "level": "warning",
+          "message": {
+            "text": "[cisa-2026] Component Version: missing on 2 of 5 components. For example /components/3 (/tools/requirements.txt): no version; /metadata/component (/tmp/sbomcheck-u6de5tn8/demo-iot-gateway): no version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/components/3",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/metadata/component",
+                  "kind": "member"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "category": "SBC011",
+            "profile": "cisa-2026",
+            "instanceCount": 2
+          }
+        },
+        {
+          "ruleId": "CISA-PRODUCER",
+          "level": "warning",
+          "message": {
+            "text": "[cisa-2026] Component Producer: missing on 5 of 5 components. For example /components/0 (cryptography): no manufacturer; /components/1 (paho-mqtt): no manufacturer."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/components/0",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/components/1",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/components/2",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/components/3",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/metadata/component",
+                  "kind": "member"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "category": "SBC011",
+            "profile": "cisa-2026",
+            "instanceCount": 5
+          }
+        },
+        {
+          "ruleId": "CISA-IDENTIFIERS",
+          "level": "warning",
+          "message": {
+            "text": "[cisa-2026] Component Identifiers: missing on 2 of 5 components. For example /components/3 (/tools/requirements.txt): no purl / cpe / swid / swhid / omniborId; /metadata/component (/tmp/sbomcheck-u6de5tn8/demo-iot-gateway): no purl / cpe / swid / swhid / omniborId."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/components/3",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/metadata/component",
+                  "kind": "member"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "category": "SBC011",
+            "profile": "cisa-2026",
+            "instanceCount": 2
+          }
+        },
+        {
+          "ruleId": "CISA-HASH-VALUE",
+          "level": "warning",
+          "message": {
+            "text": "[cisa-2026] Component Hash Value: missing on 4 of 5 components. For example /components/0 (cryptography): no hashes; /components/1 (paho-mqtt): no hashes."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/components/0",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/components/1",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/components/2",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/metadata/component",
+                  "kind": "member"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "category": "SBC011",
+            "profile": "cisa-2026",
+            "instanceCount": 4
+          }
+        },
+        {
+          "ruleId": "CISA-HASH-ALGORITHM",
+          "level": "warning",
+          "message": {
+            "text": "[cisa-2026] Component Hash Algorithm: missing on 4 of 5 components. For example /components/0 (cryptography): no hashes; /components/1 (paho-mqtt): no hashes."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/components/0",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/components/1",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/components/2",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/metadata/component",
+                  "kind": "member"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "category": "SBC011",
+            "profile": "cisa-2026",
+            "instanceCount": 4
+          }
+        },
+        {
+          "ruleId": "CISA-LICENSE",
+          "level": "warning",
+          "message": {
+            "text": "[cisa-2026] Component License: missing on 5 of 5 components. For example /components/0 (cryptography): no licenses; /components/1 (paho-mqtt): no licenses."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/components/0",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/components/1",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/components/2",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/components/3",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/metadata/component",
+                  "kind": "member"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "category": "SBC011",
+            "profile": "cisa-2026",
+            "instanceCount": 5
+          }
+        },
+        {
+          "ruleId": "CISA-DEPENDENCY",
+          "level": "warning",
+          "message": {
+            "text": "[cisa-2026] Component Dependency Relationship: missing on 5 of 5 components. For example /components/0 (cryptography): no dependencies[] entry; /components/1 (paho-mqtt): no dependencies[] entry."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/components/0",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/components/1",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/components/2",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/components/3",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/metadata/component",
+                  "kind": "member"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "category": "SBC011",
+            "profile": "cisa-2026",
+            "instanceCount": 5
+          }
+        },
+        {
+          "ruleId": "Q-FILE-LEVEL",
+          "level": "note",
+          "message": {
+            "text": "file-level entries listed as components (1). For example /components/3 (/tools/requirements.txt): recorded with type file."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/components/3",
+                  "kind": "member"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "category": "SBC022",
+            "profile": null,
+            "instanceCount": 1
+          }
+        },
+        {
+          "ruleId": "SBC001",
+          "level": "warning",
+          "message": {
+            "text": "The project uses CMake find_package / pkg-config (1 file(s), e.g. CMakeLists.txt:5). syft 1.57.1 does not declare support before build: its documentation does not mention it. This is a statement about the documentation; whether the SBOM holds what is brought in this way was not checked. Declared by: cdxgen 12.8.6+."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "CMakeLists.txt"
+                },
+                "region": {
+                  "startLine": 5
+                }
+              }
+            }
+          ],
+          "properties": {
+            "category": "SBC001",
+            "profile": null,
+            "instanceCount": null
+          }
+        },
+        {
+          "ruleId": "SBC001",
+          "level": "warning",
+          "message": {
+            "text": "The project uses CMake FetchContent (1 file(s), e.g. CMakeLists.txt:9). syft 1.57.1 does not declare support before build: its documentation does not mention it. This is a statement about the documentation; whether the SBOM holds what is brought in this way was not checked. Declared by: cdxgen 13.4.0+."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "CMakeLists.txt"
+                },
+                "region": {
+                  "startLine": 9
+                }
+              }
+            }
+          ],
+          "properties": {
+            "category": "SBC001",
+            "profile": null,
+            "instanceCount": null
+          }
+        },
+        {
+          "ruleId": "SBC005",
+          "level": "warning",
+          "message": {
+            "text": "The project uses 2 C/C++ dependency mechanism(s), but none of the SBOM's 4 components has a C/C++ package type or a generic/VCS identifier."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "category": "SBC005",
+            "profile": null,
+            "instanceCount": null
+          }
+        }
+      ]
+    }
+  ]
+}

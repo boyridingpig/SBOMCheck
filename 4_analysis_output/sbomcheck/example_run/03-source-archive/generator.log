@@ -1,0 +1,9 @@
+$ /tmp/toolcache/syft/1.57.1/syft scan dir:/tmp/sbomcheck-u6de5tn8/demo-iot-gateway -q -o cyclonedx-json=/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json
+
+--- exit code ---
+0
+--- stdout ---
+
+--- stderr ---
+
+

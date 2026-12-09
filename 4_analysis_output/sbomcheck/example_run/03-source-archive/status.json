@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "sbomcheck_version": "0.5.4",
+  "status": "completed",
+  "exit_code": 0,
+  "outcome": "no finding at or above --fail-on",
+  "failed_step": null,
+  "error": null,
+  "fail_on": "error",
+  "date": "2026-11-22T05:29:11Z",
+  "input": "/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/input/demo-iot-gateway.tar.gz",
+  "input_kind": "archive",
+  "input_identity": {
+    "sha256": "ddca2af263cc3c5ea9a05b424d71752a8a28022cdf9d695c60b2155e4734af25",
+    "bytes": 1486
+  },
+  "pipeline": "generate-and-check",
+  "generator": {
+    "tool": "syft",
+    "version": "1.57.1",
+    "format": "cyclonedx",
+    "binary_source": "cache",
+    "binary": "/tmp/toolcache/syft/1.57.1/syft",
+    "binary_sha256": "de3982edbbc250c4a40764c7b1f30bbf54b681f9b99391ee6b85bfdfa5d4dffe",
+    "command": [
+      "syft",
+      "scan",
+      "dir:<source>",
+      "-q",
+      "-o",
+      "cyclonedx-json=/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+    ],
+    "commands": [
+      [
+        "syft",
+        "scan",
+        "dir:/tmp/sbomcheck-u6de5tn8/demo-iot-gateway",
+        "-q",
+        "-o",
+        "cyclonedx-json=/home/claude/safeiot-supply-chain-pipeline/4_analysis_output/sbomcheck/runs/demo-20261122T052908Z-886/03-source-archive/sbom.syft-1.57.1.cdx.json"
+      ]
+    ],
+    "environment": {
+      "SYFT_CHECK_FOR_APP_UPDATE": "false"
+    },
+    "analysis": "reads package manifests and lockfiles in the tree; runs no package manager",
+    "emits": "CycloneDX 1.7 JSON",
+    "exit_code": 0,
+    "issues": [],
+    "seconds": 1.3
+  },
+  "config": {
+    "profiles": [
+      "ntia-2021",
+      "cisa-2026"
+    ],
+    "fail_on": "error",
+    "tool": "syft",
+    "tool_version": "1.57.1",
+    "format": "cyclonedx",
+    "no_download": false,
+    "allow_unsupported_runtime": false,
+    "coverage": true
+  },
+  "host": {
+    "system": "Linux",
+    "release": "6.18.44-fc-v726",
+    "machine": "x86_64",
+    "python": "3.13.18"
+  },
+  "findings": {
+    "error": 0,
+    "warning": 18,
+    "note": 1
+  },
+  "files": [
+    "generator.log",
+    "report.json",
+    "report.md",
+    "report.sarif",
+    "sbom.syft-1.57.1.cdx.json",
+    "status.json"
+  ]
+}

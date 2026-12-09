@@ -1,0 +1,64 @@
+# The versions of each generator that sbomcheck was run with, newest first. `sbomcheck tools` lists them
+# as the versions to choose from for --version. generators.py reads this file into GENERATORS.
+# The newest version of each generator is its default version: the one check and setup use when --version
+# is not given. Adding a newer version here, after it was run, moves the default; nothing else defines it.
+#
+# How a version got here: `sbomcheck check <source directory> --tool T --version V --format F` was run for
+# every format the generator offers, on the demo source tree of this repository, on Linux x86_64. The version
+# was fetched from where the generator is published, the run completed and wrote its report, and the generator
+# reported the version that was asked for. `cyclonedx` and `spdx` are the format versions it wrote.
+# Tried and left out, because no SBOM was produced: scancodeio 38.1.0, 38.0.0 and 37.2.0 (with the packages
+# pip resolves for them today, the scan stops in plugincode with a pluggy error).
+# A version that is not here can still be given to --version; it was not run.
+schema_version: 1
+verified_on: "2026-11-27"
+verified_with: "the check command of sbomcheck 0.5.7, which 0.5.8 does not change; Ubuntu 24.04, x86_64; cdxgen on Node.js 24.22.1"
+generators:
+  syft:
+    - {version: "1.57.2", cyclonedx: "CycloneDX 1.7", spdx: "SPDX 2.3"}
+    - {version: "1.57.1", cyclonedx: "CycloneDX 1.7", spdx: "SPDX 2.3"}
+    - {version: "1.56.0", cyclonedx: "CycloneDX 1.7", spdx: "SPDX 2.3"}
+    - {version: "1.55.0", cyclonedx: "CycloneDX 1.7", spdx: "SPDX 2.3"}
+    - {version: "1.54.1", cyclonedx: "CycloneDX 1.7", spdx: "SPDX 2.3"}
+    - {version: "1.52.0", cyclonedx: "CycloneDX 1.7", spdx: "SPDX 2.3"}
+    - {version: "1.50.0", cyclonedx: "CycloneDX 1.7", spdx: "SPDX 2.3"}
+    - {version: "1.45.1", cyclonedx: "CycloneDX 1.6", spdx: "SPDX 2.3"}
+    - {version: "1.40.1", cyclonedx: "CycloneDX 1.6", spdx: "SPDX 2.3"}
+    - {version: "1.30.0", cyclonedx: "CycloneDX 1.6", spdx: "SPDX 2.3"}
+    - {version: "1.20.0", cyclonedx: "CycloneDX 1.6", spdx: "SPDX 2.3"}
+    - {version: "1.10.0", cyclonedx: "CycloneDX 1.6", spdx: "SPDX 2.3"}
+    - {version: "1.0.1", cyclonedx: "CycloneDX 1.5", spdx: "SPDX 2.3"}
+    - {version: "1.0.0", cyclonedx: "CycloneDX 1.5", spdx: "SPDX 2.3"}
+  trivy:
+    - {version: "0.76.2", cyclonedx: "CycloneDX 1.7", spdx: "SPDX 2.3"}
+    - {version: "0.76.1", cyclonedx: "CycloneDX 1.7", spdx: "SPDX 2.3"}
+    - {version: "0.76.0", cyclonedx: "CycloneDX 1.7", spdx: "SPDX 2.3"}
+    - {version: "0.75.0", cyclonedx: "CycloneDX 1.7", spdx: "SPDX 2.3"}
+    - {version: "0.74.0", cyclonedx: "CycloneDX 1.7", spdx: "SPDX 2.3"}
+    - {version: "0.73.0", cyclonedx: "CycloneDX 1.7", spdx: "SPDX 2.3"}
+    - {version: "0.72.0", cyclonedx: "CycloneDX 1.7", spdx: "SPDX 2.3"}
+    - {version: "0.71.2", cyclonedx: "CycloneDX 1.7", spdx: "SPDX 2.3"}
+    - {version: "0.70.0", cyclonedx: "CycloneDX 1.6", spdx: "SPDX 2.3"}
+    - {version: "0.69.3", cyclonedx: "CycloneDX 1.6", spdx: "SPDX 2.3"}
+  cdxgen:
+    - {version: "13.8.0", cyclonedx: "CycloneDX 1.7"}
+    - {version: "13.7.0", cyclonedx: "CycloneDX 1.7"}
+    - {version: "13.6.0", cyclonedx: "CycloneDX 1.7"}
+    - {version: "13.5.0", cyclonedx: "CycloneDX 1.7"}
+    - {version: "13.4.0", cyclonedx: "CycloneDX 1.7"}
+    - {version: "13.0.0", cyclonedx: "CycloneDX 1.7"}
+    - {version: "12.9.3", cyclonedx: "CycloneDX 1.7"}
+    - {version: "12.8.6", cyclonedx: "CycloneDX 1.7"}
+    - {version: "12.0.0", cyclonedx: "CycloneDX 1.6"}
+    - {version: "11.11.0", cyclonedx: "CycloneDX 1.6"}
+  ort:
+    - {version: "99.2.0", cyclonedx: "CycloneDX 1.6", spdx: "SPDX 2.3"}
+    - {version: "99.1.0", cyclonedx: "CycloneDX 1.6", spdx: "SPDX 2.3"}
+    - {version: "99.0.0", cyclonedx: "CycloneDX 1.6", spdx: "SPDX 2.3"}
+    - {version: "98.0.0", cyclonedx: "CycloneDX 1.6", spdx: "SPDX 2.3"}
+    - {version: "97.3.0", cyclonedx: "CycloneDX 1.6", spdx: "SPDX 2.3"}
+  scancodeio:
+    - {version: "38.3.2", cyclonedx: "CycloneDX 1.6", spdx: "SPDX 2.3"}
+    - {version: "38.3.1", cyclonedx: "CycloneDX 1.6", spdx: "SPDX 2.3"}
+    - {version: "38.3.0", cyclonedx: "CycloneDX 1.6", spdx: "SPDX 2.3"}
+    - {version: "38.2.0", cyclonedx: "CycloneDX 1.6", spdx: "SPDX 2.3"}

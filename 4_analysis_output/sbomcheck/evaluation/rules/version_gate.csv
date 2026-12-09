@@ -1,0 +1,39 @@
+sample,tool,expected,did,detail
+version-cdx-1.3.cdx.json,sbomcheck,refused,refused,"unsupported SBOM: CycloneDX specVersion '1.3'; this checker reads CycloneDX 1.4, 1.5, 1.6, 1.7 and applies no mapping to other versions"
+version-cdx-1.3.cdx.json,sbomcheck-0.5.4,refused,refused,"unsupported SBOM: CycloneDX specVersion '1.3'; this checker reads CycloneDX 1.4, 1.5, 1.6, 1.7 and applies no mapping to other versions"
+version-cdx-1.3.cdx.json,sbomcheck-0.5.2,refused,refused,"unsupported SBOM: CycloneDX specVersion '1.3'; this checker reads CycloneDX 1.4, 1.5, 1.6, 1.7 and applies no mapping to other versions"
+version-cdx-1.3.cdx.json,sbomcheck-0.4.1,refused,refused,"unsupported SBOM: CycloneDX specVersion '1.3'; this checker reads CycloneDX 1.4, 1.5, 1.6, 1.7 and applies no mapping to other versions"
+version-cdx-1.3.cdx.json,sbomcheck-0.4.0,refused,refused,"unsupported SBOM: CycloneDX specVersion '1.3'; this checker reads CycloneDX 1.4, 1.5, 1.6, 1.7 and applies no mapping to other versions"
+version-cdx-1.3.cdx.json,sbomcheck-0.3.0+local.2,refused,checked it and reported nothing,
+version-cdx-1.3.cdx.json,sbomqs,refused,checked it and reported nothing,
+version-cdx-1.3.cdx.json,cyclonedx-cli,refused,judged it invalid,
+version-cdx-1.3.cdx.json,sbom-utility,refused,judged it invalid,
+version-cdx-2.0.cdx.json,sbomcheck,refused,refused,"unsupported SBOM: CycloneDX specVersion '2.0'; this checker reads CycloneDX 1.4, 1.5, 1.6, 1.7 and applies no mapping to other versions"
+version-cdx-2.0.cdx.json,sbomcheck-0.5.4,refused,refused,"unsupported SBOM: CycloneDX specVersion '2.0'; this checker reads CycloneDX 1.4, 1.5, 1.6, 1.7 and applies no mapping to other versions"
+version-cdx-2.0.cdx.json,sbomcheck-0.5.2,refused,refused,"unsupported SBOM: CycloneDX specVersion '2.0'; this checker reads CycloneDX 1.4, 1.5, 1.6, 1.7 and applies no mapping to other versions"
+version-cdx-2.0.cdx.json,sbomcheck-0.4.1,refused,refused,"unsupported SBOM: CycloneDX specVersion '2.0'; this checker reads CycloneDX 1.4, 1.5, 1.6, 1.7 and applies no mapping to other versions"
+version-cdx-2.0.cdx.json,sbomcheck-0.4.0,refused,refused,"unsupported SBOM: CycloneDX specVersion '2.0'; this checker reads CycloneDX 1.4, 1.5, 1.6, 1.7 and applies no mapping to other versions"
+version-cdx-2.0.cdx.json,sbomcheck-0.3.0+local.2,refused,checked it and reported nothing,
+version-cdx-2.0.cdx.json,sbomqs,refused,refused,Error: invalid specification version
+version-cdx-2.0.cdx.json,cyclonedx-cli,refused,judged it invalid,
+version-cdx-2.0.cdx.json,sbom-utility,refused,refused,
+version-spdx-2.2.spdx.json,sbomcheck,refused,refused,unsupported SBOM: SPDX-2.2; this checker reads SPDX 2.3 JSON and applies no mapping to other versions
+version-spdx-2.2.spdx.json,sbomcheck-0.5.4,refused,refused,unsupported SBOM: SPDX-2.2; this checker reads SPDX 2.3 JSON and applies no mapping to other versions
+version-spdx-2.2.spdx.json,sbomcheck-0.5.2,refused,refused,unsupported SBOM: SPDX-2.2; this checker reads SPDX 2.3 JSON and applies no mapping to other versions
+version-spdx-2.2.spdx.json,sbomcheck-0.4.1,refused,refused,unsupported SBOM: SPDX-2.2; this checker reads SPDX 2.3 JSON and applies no mapping to other versions
+version-spdx-2.2.spdx.json,sbomcheck-0.4.0,refused,refused,unsupported SBOM: SPDX-2.2; this checker reads SPDX 2.3 JSON and applies no mapping to other versions
+version-spdx-2.2.spdx.json,sbomcheck-0.3.0+local.2,refused,"checked it and reported CISA-AUTHOR-SIGNATURE, CISA-GENERATION-CONTEXT, CISA-SBOM-VERSION",
+version-spdx-2.2.spdx.json,sbomqs,refused,"checked it and reported CISA-AUTHOR-SIGNATURE, CISA-SBOM-VERSION",
+version-spdx-2.2.spdx.json,ntia-checker,refused,checked it and reported nothing,
+version-spdx-2.2.spdx.json,sbom-utility,refused,judged it invalid,
+version-spdx-2.2.spdx.json,ntia-checker-validation,refused,judged it invalid,
+version-spdx-3.0.spdx.json,sbomcheck,refused,refused,unsupported SBOM: this looks like SPDX 3.x JSON-LD; this checker reads SPDX 2.3 JSON and does not read SPDX 3.x as if it were 2.x
+version-spdx-3.0.spdx.json,sbomcheck-0.5.4,refused,refused,unsupported SBOM: this looks like SPDX 3.x JSON-LD; this checker reads SPDX 2.3 JSON and does not read SPDX 3.x as if it were 2.x
+version-spdx-3.0.spdx.json,sbomcheck-0.5.2,refused,refused,unsupported SBOM: this looks like SPDX 3.x JSON-LD; this checker reads SPDX 2.3 JSON and does not read SPDX 3.x as if it were 2.x
+version-spdx-3.0.spdx.json,sbomcheck-0.4.1,refused,refused,unsupported SBOM: this looks like SPDX 3.x JSON-LD; this checker reads SPDX 2.3 JSON and does not read SPDX 3.x as if it were 2.x
+version-spdx-3.0.spdx.json,sbomcheck-0.4.0,refused,refused,unsupported SBOM: this looks like SPDX 3.x JSON-LD; this checker reads SPDX 2.3 JSON and does not read SPDX 3.x as if it were 2.x
+version-spdx-3.0.spdx.json,sbomcheck-0.3.0+local.2,refused,refused,unsupported SBOM: expected CycloneDX JSON or SPDX 2.x JSON
+version-spdx-3.0.spdx.json,sbomqs,refused,"checked it and reported CISA-AUTHOR, CISA-AUTHOR-SIGNATURE, CISA-COMPONENT-NAME, CISA-DEPENDENCY, CISA-GENERATION-CONTEXT, CISA-SBOM-VERSION, CISA-TIMESTAMP, CISA-TOOL-NAME, CISA-TOOL-VERSION, NTIA-AUTHOR, NTIA-DEPENDENCY, NTIA-TIMESTAMP",
+version-spdx-3.0.spdx.json,ntia-checker,refused,"checked it and reported NTIA-AUTHOR, NTIA-DEPENDENCY, NTIA-TIMESTAMP",
+version-spdx-3.0.spdx.json,sbom-utility,refused,refused,
+version-spdx-3.0.spdx.json,ntia-checker-validation,refused,judged it valid,

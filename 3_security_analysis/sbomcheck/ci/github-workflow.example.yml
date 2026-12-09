@@ -1,0 +1,42 @@
+# NOT VERIFIED. This workflow has not been run on GitHub Actions. It shows how a job would call
+# the harness; the harness itself is what was tested (see pipeline_harness/sbomcheck/README.md).
+#
+# The job checks out this pipeline repository and the project to analyse, generates a pre-build
+# SBOM of the project with a named generator version, checks it, and uploads the SARIF report.
+# The step fails when the check finds a warning or an error (the default, --fail-on warning); the
+# reports are written all the same, and the SARIF upload runs either way.
+name: sbomcheck
+on: [workflow_dispatch]
+
+permissions:
+  contents: read
+  security-events: write   # for the SARIF upload
+
+jobs:
+  sbomcheck:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4            # this repository
+      - uses: actions/checkout@v4            # the project whose SBOM is generated and checked
+        with:
+          repository: OWNER/PROJECT          # replace
+          path: target
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate and check the SBOM
+        run: |
+          ./pipeline_harness/sbomcheck/run.sh check target \
+            --tool syft --version 1.57.2 --format cyclonedx \
+            --out-dir sbomcheck-report
+      - name: Upload SARIF
+        if: always() && hashFiles('sbomcheck-report/report.sarif') != ''
+        uses: github/codeql-action/upload-sarif@v3
+        with:
+          sarif_file: sbomcheck-report/report.sarif
+      - name: Upload reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sbomcheck-report
+          path: sbomcheck-report/

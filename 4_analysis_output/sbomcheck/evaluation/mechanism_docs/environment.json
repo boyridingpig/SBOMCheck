@@ -1,0 +1,81 @@
+{
+  "date": "2026-11-28T22:27:23Z",
+  "sbomcheck": "0.5.11",
+  "python": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
+  "support_table": {
+    "path": "3_security_analysis/sbomcheck/src/sbomcheck/data/tool_support.yaml",
+    "sha256": "0545bdb359baf4d14bd1fa26a9f0d12eb798b0a6a2c7bed3e948db752bb443df"
+  },
+  "generators": [
+    {
+      "generator": "syft",
+      "version": "1.57.1",
+      "version_taken_from": "4_analysis_output/sbomcheck/evaluation/pipeline_summary.csv",
+      "documentation_read": {
+        "version": "1.57.1",
+        "exact_version": true,
+        "tag": "v1.57.1",
+        "commit": "a0c0d3890a9d79421c403e8fcadec50a2e55bf21"
+      }
+    },
+    {
+      "generator": "trivy",
+      "version": "0.76.2",
+      "version_taken_from": "4_analysis_output/sbomcheck/evaluation/pipeline_summary.csv",
+      "documentation_read": {
+        "version": "0.76.2",
+        "exact_version": true,
+        "tag": "v0.76.2",
+        "commit": "3f6334d223b52188324af3b9923b4249cd206652"
+      }
+    },
+    {
+      "generator": "cdxgen",
+      "version": "12.8.6",
+      "version_taken_from": "4_analysis_output/sbomcheck/evaluation/pipeline_summary.csv",
+      "documentation_read": {
+        "version": "12.8.6",
+        "exact_version": true,
+        "tag": "v12.8.6",
+        "commit": "5976f9b8c586d16cea649bb23dd325ba64c1a77b"
+      }
+    },
+    {
+      "generator": "cdxgen",
+      "version": "13.8.0",
+      "version_taken_from": "4_analysis_output/sbomcheck/evaluation/pipeline_summary.csv",
+      "documentation_read": {
+        "version": "13.8.0",
+        "exact_version": true,
+        "tag": "v13.8.0",
+        "commit": "dba99159b96aab295c999e194333278886e14e1e"
+      }
+    },
+    {
+      "generator": "ort",
+      "version": "99.0.0",
+      "version_taken_from": "4_analysis_output/sbomcheck/evaluation/source_generators/source_generators.csv",
+      "documentation_read": {
+        "version": "99.0.0",
+        "exact_version": true,
+        "tag": "99.0.0",
+        "commit": "dbd50cd755093305319ca85f9aa2a3f5d20320fe"
+      }
+    },
+    {
+      "generator": "scancodeio",
+      "version": "38.2.0",
+      "version_taken_from": "4_analysis_output/sbomcheck/evaluation/source_generators/source_generators.csv",
+      "documentation_read": {
+        "version": "38.2.0",
+        "exact_version": true,
+        "tag": "v38.2.0",
+        "commit": "07f65237559bf4b9b0a5e5c8ae58f603fa35f244"
+      }
+    }
+  ],
+  "projects": 7,
+  "rows": 132,
+  "note": "no generator was run and no SBOM was read; see the module docstring"
+}

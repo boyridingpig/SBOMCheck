@@ -1,0 +1,4 @@
+# Used by tools/provision.py on the engineer's workstation, not on the device.
+paho-mqtt==2.1.0
+pyserial==3.5
+cryptography==43.0.3

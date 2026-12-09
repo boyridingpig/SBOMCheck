@@ -1,0 +1,66 @@
+project,commit,mechanism,path,line,snippet,found_by
+fledge,a20fc6dce1bfa47657e50760458383f815944ba2,cmake_find_package,CMakeLists.txt,16,find_package(PkgConfig REQUIRED),rule
+fledge,a20fc6dce1bfa47657e50760458383f815944ba2,cmake_find_package,C/common/CMakeLists.txt,30,find_package(Boost 1.53.0 COMPONENTS ${BOOST_COMPONENTS} REQUIRED),rule
+fledge,a20fc6dce1bfa47657e50760458383f815944ba2,cmake_find_package,C/plugins/common/CMakeLists.txt,19,find_package(Boost 1.53.0 COMPONENTS ${BOOST_COMPONENTS} REQUIRED),rule
+fledge,a20fc6dce1bfa47657e50760458383f815944ba2,cmake_find_package,C/plugins/filter/common/CMakeLists.txt,16,find_package(Boost 1.53.0 COMPONENTS ${BOOST_COMPONENTS} REQUIRED),rule
+fledge,a20fc6dce1bfa47657e50760458383f815944ba2,cmake_find_package,C/plugins/storage/sqlite/CMakeLists.txt,32,find_package(sqlite3),rule
+fledge,a20fc6dce1bfa47657e50760458383f815944ba2,cmake_find_package,C/plugins/storage/sqlitelb/CMakeLists.txt,33,find_package(sqlite3),rule
+fledge,a20fc6dce1bfa47657e50760458383f815944ba2,cmake_find_package,C/plugins/storage/sqlitememory/CMakeLists.txt,37,find_package(sqlite3),rule
+fledge,a20fc6dce1bfa47657e50760458383f815944ba2,cmake_find_package,C/services/common/CMakeLists.txt,18,pkg_check_modules(PYTHON REQUIRED python3),rule
+fledge,a20fc6dce1bfa47657e50760458383f815944ba2,cmake_find_package,C/services/core/CMakeLists.txt,13,find_package(Threads REQUIRED),rule
+fledge,a20fc6dce1bfa47657e50760458383f815944ba2,cmake_find_package,C/services/filter-plugin-interfaces/python/CMakeLists.txt,16,pkg_check_modules(PYTHON REQUIRED python3),rule
+fledge,a20fc6dce1bfa47657e50760458383f815944ba2,cmake_find_package,C/services/filter-plugin-interfaces/python/filter_ingest_pymodule/CMakeLists.txt,17,pkg_check_modules(PYTHON REQUIRED python3),rule
+fledge,a20fc6dce1bfa47657e50760458383f815944ba2,cmake_find_package,C/services/north/CMakeLists.txt,15,find_package(Threads REQUIRED),rule
+fledge,a20fc6dce1bfa47657e50760458383f815944ba2,cmake_find_package,C/services/north-plugin-interfaces/python/CMakeLists.txt,16,pkg_check_modules(PYTHON REQUIRED python3),rule
+fledge,a20fc6dce1bfa47657e50760458383f815944ba2,cmake_find_package,C/services/notification-plugin-interfaces/python/CMakeLists.txt,16,pkg_check_modules(PYTHON REQUIRED python3),rule
+fledge,a20fc6dce1bfa47657e50760458383f815944ba2,cmake_find_package,C/services/south/CMakeLists.txt,16,find_package(Threads REQUIRED),rule
+fledge,a20fc6dce1bfa47657e50760458383f815944ba2,cmake_find_package,C/services/south-plugin-interfaces/python/CMakeLists.txt,16,pkg_check_modules(PYTHON REQUIRED python3),rule
+fledge,a20fc6dce1bfa47657e50760458383f815944ba2,cmake_find_package,C/services/south-plugin-interfaces/python/async_ingest_pymodule/CMakeLists.txt,17,pkg_check_modules(PYTHON REQUIRED python3),rule
+fledge,a20fc6dce1bfa47657e50760458383f815944ba2,cmake_find_package,C/services/storage/CMakeLists.txt,15,find_package(Threads REQUIRED),rule
+fledge,a20fc6dce1bfa47657e50760458383f815944ba2,cmake_find_package,C/tasks/check_updates/CMakeLists.txt,9,find_package(Threads REQUIRED),rule
+fledge,a20fc6dce1bfa47657e50760458383f815944ba2,cmake_find_package,C/tasks/north/sending_process/CMakeLists.txt,14,find_package(Threads REQUIRED),rule
+fledge,a20fc6dce1bfa47657e50760458383f815944ba2,cmake_find_package,C/tasks/purge_system/CMakeLists.txt,9,find_package(Threads REQUIRED),rule
+fledge,a20fc6dce1bfa47657e50760458383f815944ba2,cmake_find_package,C/tasks/statistics_history/CMakeLists.txt,11,find_package(Threads REQUIRED),rule
+fledge,a20fc6dce1bfa47657e50760458383f815944ba2,cmake_find_package,tests-manual/C/services/core/CMakeLists.txt,8,find_package(GTest REQUIRED),rule
+fledge,a20fc6dce1bfa47657e50760458383f815944ba2,vendored_dir,C/thirdparty/,,,rule
+fledge,a20fc6dce1bfa47657e50760458383f815944ba2,script_fetch,requirements.sh,171,yum install -y @development,rule
+fledge,a20fc6dce1bfa47657e50760458383f815944ba2,python_requirements,python/requirements-dev.txt,,,rule
+fledge,a20fc6dce1bfa47657e50760458383f815944ba2,python_requirements,python/requirements-test.txt,,,rule
+fledge,a20fc6dce1bfa47657e50760458383f815944ba2,python_requirements,python/requirements.txt,,,rule
+fledge,a20fc6dce1bfa47657e50760458383f815944ba2,python_setup_py,python/setup.py,,,rule
+nanomq,9c9a313b4038640824365f5be68fbfa9a0310889,cmake_find_package,nanomq/CMakeLists.txt,77,pkg_check_modules(LIBMYSQLCLIENT REQUIRED mysqlclient),rule
+nanomq,9c9a313b4038640824365f5be68fbfa9a0310889,cmake_find_package,nanomq_cli/CMakeLists.txt,42,find_package(CycloneDDS REQUIRED),rule
+nanomq,9c9a313b4038640824365f5be68fbfa9a0310889,git_submodule,.gitmodules,1,"[submodule ""nanonng""]",rule
+nanomq,9c9a313b4038640824365f5be68fbfa9a0310889,script_fetch,deploy/docker/Dockerfile,5,RUN apk add gcc cmake make musl-dev g++,rule
+nanomq,9c9a313b4038640824365f5be68fbfa9a0310889,script_fetch,deploy/docker/Dockerfile-dev,6,&& DEBIAN_FRONTEND=noninteractive apt install -y --no-install-recommends cmake libmbedtls-dev libssl-dev libtool pkg-config build-essential autoconf automake g++ \,rule
+nanomq,9c9a313b4038640824365f5be68fbfa9a0310889,script_fetch,deploy/docker/Dockerfile-full,7,&& DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends libatomic1 libmysqlclient-dev\,rule
+nanomq,9c9a313b4038640824365f5be68fbfa9a0310889,script_fetch,deploy/docker/Dockerfile-slim,5,RUN apt update && DEBIAN_FRONTEND=noninteractive apt install -y --no-install-recommends libmbedtls-dev cmake && rm -rf /var/lib/apt/lists/*,rule
+client-sdk-fidoiot,27b066efd913309bbf345e32fa1c48ebe4df346f,cmake_manual_lib,CMakeLists.txt,80,$ENV{OPENSSL3_ROOT}/include,rule
+client-sdk-fidoiot,27b066efd913309bbf345e32fa1c48ebe4df346f,cmake_manual_lib,cmake/extension.cmake,186,client_sdk_ld_options(-L$ENV{OPENSSL_BIN_ROOT}/lib),rule
+client-sdk-fidoiot,27b066efd913309bbf345e32fa1c48ebe4df346f,cmake_manual_lib,mbedos/CMakeLists.txt,33,$ENV{SAFESTRING_ROOT} ${MBED_OS_DIR}/safestring),rule
+client-sdk-fidoiot,27b066efd913309bbf345e32fa1c48ebe4df346f,yocto_recipe,utils/meta-intel-sdo/recipes-connectivity/clientsdk/clientsdk.bb,,,rule
+client-sdk-fidoiot,27b066efd913309bbf345e32fa1c48ebe4df346f,yocto_recipe,utils/meta-intel-sdo/recipes-connectivity/clientsdk-mbedtls/clientsdk-mbedtls.bb,,,rule
+client-sdk-fidoiot,27b066efd913309bbf345e32fa1c48ebe4df346f,script_fetch,utils/install_openssl_curl.sh,17,wget $OPENSSL_LINK,rule
+client-sdk-fidoiot,27b066efd913309bbf345e32fa1c48ebe4df346f,script_fetch,utils/install_tpm_libs.sh,23,apt -y install \,rule
+client-sdk-fidoiot,27b066efd913309bbf345e32fa1c48ebe4df346f,script_fetch,utils/install_tpm_libs_rhel.sh,12,yum -y install \,rule
+ocre-runtime,c21cc29faf2e4cc71a18ef08cf47bb9e263bda02,cmake_find_package,zephyr/CMakeLists.txt,10,find_package(Zephyr REQUIRED HINTS $ENV{ZEPHYR_BASE}),rule
+ocre-runtime,c21cc29faf2e4cc71a18ef08cf47bb9e263bda02,cmake_externalproject,cmake/state_information.cmake,15,ExternalProject_Add(,rule
+ocre-runtime,c21cc29faf2e4cc71a18ef08cf47bb9e263bda02,git_submodule,.gitmodules,6,"[submodule ""wasm-micro-runtime""]",rule
+ocre-runtime,c21cc29faf2e4cc71a18ef08cf47bb9e263bda02,zephyr_west,west.yml,,,rule
+device-sdk-c,c66ad399284d106d83b0c2b27b05f9c4c608122b,cmake_find_package,src/CMakeLists.txt,22,find_package (LIBMICROHTTP REQUIRED),rule
+device-sdk-c,c66ad399284d106d83b0c2b27b05f9c4c608122b,script_fetch,scripts/Dockerfile.alpine,20,RUN wget https://iotech.jfrog.io/artifactory/api/security/keypair/public/repositories/alpine-release -O /etc/apk/keys/alpine.dev.rsa.pub,rule
+device-sdk-c,c66ad399284d106d83b0c2b27b05f9c4c608122b,script_fetch,scripts/Dockerfile.alpine-base,19,RUN wget https://iotech.jfrog.io/artifactory/api/security/keypair/public/repositories/alpine-release -O /etc/apk/keys/alpine.dev.rsa.pub,rule
+ekuiper,8cdc96454c7f68c701ee262dfc25142b5f61d48d,script_fetch,build-plugins.sh,48,"wget ""https://www.taosdata.com/assets-download/TDengine-client-2.4.0.18-Linux-x64.tar.gz"" -O /tmp/TDengine-client-2.4.0.18.tar.gz;",rule
+ekuiper,8cdc96454c7f68c701ee262dfc25142b5f61d48d,script_fetch,deploy/docker/Dockerfile-full,32,&& apt-get install -y pkg-config libczmq-dev wget \,rule
+ekuiper,8cdc96454c7f68c701ee262dfc25142b5f61d48d,script_fetch,deploy/docker/Dockerfile-slim,32,&& apt-get install -y wget \,rule
+ekuiper,8cdc96454c7f68c701ee262dfc25142b5f61d48d,script_fetch,deploy/docker/Dockerfile-slim-python,33,&& apt-get install -y --no-install-recommends \,rule
+ekuiper,8cdc96454c7f68c701ee262dfc25142b5f61d48d,script_fetch,extensions/sinks/zmq/install.sh,52,&& apt-get install -y libczmq-dev 2> /dev/null \,rule
+ekuiper,8cdc96454c7f68c701ee262dfc25142b5f61d48d,script_fetch,extensions/sources/video/install.sh,53,&& apt install -y ffmpeg 2> /dev/null \,rule
+ekuiper,8cdc96454c7f68c701ee262dfc25142b5f61d48d,script_fetch,extensions/sources/zmq/install.sh,52,&& apt-get install -y libczmq-dev 2> /dev/null \,rule
+ekuiper,8cdc96454c7f68c701ee262dfc25142b5f61d48d,python_setup_py,sdk/python/setup.py,,,rule
+ekuiper,8cdc96454c7f68c701ee262dfc25142b5f61d48d,go_mod,go.mod,,,rule
+ekuiper,8cdc96454c7f68c701ee262dfc25142b5f61d48d,go_mod,contract/go.mod,,,rule
+ekuiper,8cdc96454c7f68c701ee262dfc25142b5f61d48d,go_mod,sdk/go/go.mod,,,rule
+ekuiper,8cdc96454c7f68c701ee262dfc25142b5f61d48d,go_mod,tools/kubernetes/go.mod,,,rule
+openleadr-rs,9502d51cc2445898a6e86633df4fdc04a7972d57,script_fetch,vtn.Dockerfile,7,RUN apk add cmake g++ make openssl3-dev libgcc,rule
+openleadr-rs,9502d51cc2445898a6e86633df4fdc04a7972d57,rust_cargo_lock,Cargo.lock,,,rule

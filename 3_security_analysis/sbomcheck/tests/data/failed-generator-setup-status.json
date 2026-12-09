@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "sbomcheck_version": "0.5.1",
+  "status": "failed",
+  "exit_code": 2,
+  "outcome": "tool failure",
+  "failed_step": "generator-setup",
+  "error": "trivy 0.76.2 is not installed (trivy on PATH is 0.71.0, which is not the requested version) and downloads are disabled (--no-download)",
+  "fail_on": "never",
+  "date": "2026-11-18T22:41:41Z",
+  "input": "/tmp/sbom051batch-_icjidqw/verification/demo.tar.gz",
+  "input_kind": "archive",
+  "input_identity": {
+    "sha256": "071b04663296798efcc9468ff7b3bbc6facc36f5c14979a5a32399d40a6c0024",
+    "bytes": 1634
+  },
+  "pipeline": "generate-and-check",
+  "generator": null,
+  "config": {
+    "profiles": [
+      "ntia-2021",
+      "cisa-2026"
+    ],
+    "fail_on": "never",
+    "tool": "trivy",
+    "tool_version": "0.76.2",
+    "format": "cyclonedx",
+    "no_download": true,
+    "allow_unsupported_runtime": false,
+    "coverage": false
+  },
+  "host": {
+    "system": "Linux",
+    "release": "6.6.87.2-microsoft-standard-WSL2",
+    "machine": "x86_64",
+    "python": "3.13.9"
+  },
+  "findings": null,
+  "files": [
+    "status.json"
+  ]
+}

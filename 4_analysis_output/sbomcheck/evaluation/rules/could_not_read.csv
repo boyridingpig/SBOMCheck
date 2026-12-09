@@ -1,0 +1,17 @@
+tool,sample,what,detail
+sbomcheck-0.3.0+local.2,single-type-licenses-string.cdx.json,no verdict on any rule,internal error: AttributeError: 'str' object has no attribute 'get'
+sbomcheck-0.3.0+local.2,single-type-checksums-string.spdx.json,no verdict on any rule,internal error: AttributeError: 'str' object has no attribute 'get'
+sbomqs,single-type-authors-string.cdx.json,no verdict on any rule,Error: json: cannot unmarshal string into Go struct field BOM.metadata.authors of type []cyclonedx.OrganizationalContact
+sbomqs,single-type-licenses-string.cdx.json,no verdict on any rule,Error: json: cannot unmarshal string into Go struct field BOM.components.0.licenses of type cyclonedx.Licenses
+sbomqs,single-type-checksums-string.spdx.json,no verdict on any rule,Error: json: cannot unmarshal string into Go struct field pkg.checksums of type []common.Checksum
+ntia-checker,single-name-missing.spdx.json,no verdict on any rule,"Error while constructing Package: ['SetterError Package: Method spdx_tools.common.typing.dataclass_with_properties.make_setter.set_field() parameter name=""None"" violates type hint <class \'str\'>, as <class ""builtins.NoneType""> ""None"" not instance of str.: None']"
+ntia-checker,single-timestamp-missing.spdx.json,no verdict on any rule,"Error while constructing CreationInfo: ['SetterError CreationInfo: Method spdx_tools.common.typing.dataclass_with_properties.make_setter.set_field() parameter created=""None"" violates type hint <class \'datetime.datetime\'>, as <class ""builtins.NoneType""> ""None"" not instance of <class ""datetime.datet"
+ntia-checker,single-timestamp-impossible.spdx.json,no verdict on any rule,"Error while parsing Document: [""time data '2026-99-99T25:61:61Z' does not match format '%Y-%m-%dT%H:%M:%SZ'""]"
+ntia-checker,single-timestamp-feb-30.spdx.json,no verdict on any rule,Error while parsing Document: ['day is out of range for month']
+ntia-checker,single-timestamp-not-utc.spdx.json,no verdict on any rule,"Error while parsing Document: [""time data '2026-10-01T10:30:00+02:00' does not match format '%Y-%m-%dT%H:%M:%SZ'""]"
+ntia-checker,single-hash-algorithm-missing.spdx.json,no verdict on any rule,"Error while parsing Package: [""Error while parsing Checksum: ['Invalid ChecksumAlgorithm: ']""]"
+ntia-checker,single-download-location-missing.spdx.json,no verdict on any rule,"Error while constructing Package: ['SetterError Package: Method spdx_tools.common.typing.dataclass_with_properties.make_setter.set_field() parameter download_location=""None"" violates type hint typing.Union[str, spdx_tools.spdx.model.spdx_no_assertion.SpdxNoAssertion, spdx_tools.spdx.model.spdx_none."
+ntia-checker,single-relationship-type-unknown.spdx.json,no verdict on any rule,Error while parsing Relationship: ['Invalid RelationshipType: DEPENDS']
+ntia-checker,single-type-checksums-string.spdx.json,no verdict on any rule,Error parsing file: AttributeError: 'str' object has no attribute 'get'
+ntia-checker,multi-spdx-2.spdx.json,no verdict on any rule,Error while parsing Document: ['day is out of range for month']
+sbom-utility,valid-cdx-1.7.cdx.json,no verdict on any rule,

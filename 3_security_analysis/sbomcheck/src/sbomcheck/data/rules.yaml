@@ -1,0 +1,449 @@
+# Rule mapping table of sbomcheck.
+#
+# One entry per check. `kind` says what the rule rests on:
+#   standard-requirement     a minimum element of the named standard
+#   standard-recommendation  a data field the standard names but does not make a minimum element
+#   format-constraint        a rule of the SBOM format the document declares (schema or specification)
+#   heuristic                a hint from sbomcheck; no standard or format says the document is wrong
+# `class` is the SBC category used in findings. `level` is the level of the finding ("none": the
+# result is shown in the report table and produces no finding).
+# `read_from` names the document fields the rule reads, per format; "-" means the format version has
+# no element for it. Where a standard does not name format fields, the mapping is sbomcheck's reading
+# of the standard's definition and is marked `mapping: interpretation` with the reason.
+
+standards:
+  ntia-2021:
+    title: "The Minimum Elements For a Software Bill of Materials (SBOM)"
+    publisher: "U.S. Department of Commerce, NTIA"
+    version: "2021-07-12"
+    status: "published; the 2026 edition by CISA and partner agencies revises it (its Appendix B lists the changes)"
+    source: "https://www.ntia.gov/sites/default/files/publications/sbom_minimum_elements_report_0.pdf"
+  cisa-2026:
+    title: "2026 Minimum Elements for a Software Bill of Materials (SBOM)"
+    publisher: "CISA, NSA and partner agencies"
+    version: "2.1, 2026-07-29"
+    status: "published, not labelled draft; revises draft version 2.0 of 2025-08-22"
+    source: "https://www.ic3.gov/CSA/2026/260729.pdf"
+  cyclonedx:
+    title: "CycloneDX JSON schema, bom-1.4 to bom-1.7 (ECMA-424)"
+    publisher: "OWASP CycloneDX / Ecma TC54"
+    version: "1.4, 1.5, 1.6, 1.7; schema files as shipped in cyclonedx-python-lib"
+    status: "published"
+    source: "https://cyclonedx.org/docs/1.6/json/"
+  spdx-2.3:
+    title: "SPDX Specification 2.3 and its JSON schema"
+    publisher: "The Linux Foundation, SPDX"
+    version: "2.3"
+    status: "published"
+    source: "https://spdx.github.io/spdx-spec/v2.3/"
+  rfc3339:
+    title: "RFC 3339, Date and Time on the Internet: Timestamps"
+    publisher: "IETF"
+    version: "2002-07"
+    status: "published"
+    source: "https://www.rfc-editor.org/rfc/rfc3339"
+  purl:
+    title: "Package URL specification"
+    publisher: "package-url"
+    version: "as implemented by packageurl-python"
+    status: "published"
+    source: "https://github.com/package-url/purl-spec"
+
+rules:
+  # ------------------------------------------------------------------ NTIA 2021, minimum elements
+  - id: NTIA-SUPPLIER-NAME
+    class: SBC011
+    level: warning
+    kind: standard-requirement
+    standard: ntia-2021
+    clause: "Section IV, Data Fields table (pp. 8-9): Supplier Name"
+    field: supplier
+    read_from: {cyclonedx: "components[].supplier.name", spdx: "packages[].supplier (clause 7.5)"}
+    mapping: interpretation
+    mapping_note: "NTIA names no format fields. `supplier` is the field both formats define for the supplying party. manufacturer, publisher, author and originator are other roles and do not satisfy this rule."
+    condition: "Every component names its supplier: a non-empty supplier name. SPDX NOASSERTION is reported as unspecified."
+  - id: NTIA-COMPONENT-NAME
+    class: SBC011
+    level: warning
+    kind: standard-requirement
+    standard: ntia-2021
+    clause: "Section IV, Data Fields table (pp. 8-9): Component Name"
+    field: name
+    read_from: {cyclonedx: "components[].name", spdx: "packages[].name (clause 7.1)"}
+    condition: "Every component has a non-empty name."
+  - id: NTIA-COMPONENT-VERSION
+    class: SBC011
+    level: warning
+    kind: standard-requirement
+    standard: ntia-2021
+    clause: "Section IV, Data Fields table (pp. 8-9): Version of the Component"
+    field: version
+    read_from: {cyclonedx: "components[].version", spdx: "packages[].versionInfo (clause 7.3)"}
+    condition: "Every component has a non-empty version. In SPDX, the literal values NOASSERTION and NONE are not defined for versionInfo; they are reported as unspecified."
+  - id: NTIA-UNIQUE-ID
+    class: SBC011
+    level: warning
+    kind: standard-requirement
+    standard: ntia-2021
+    clause: "Section IV, Data Fields table (pp. 8-9): Other Unique Identifiers"
+    field: identifiers
+    read_from: {cyclonedx: "components[].purl / cpe / swid / swhid / omniborId", spdx: "packages[].externalRefs with referenceType purl, cpe22Type, cpe23Type, swh, gitoid (clause 7.21)"}
+    mapping: interpretation
+    mapping_note: "The standard describes identifiers that serve as look-up keys for databases and gives CPE, SWID and PURL as examples. Document-internal references (bom-ref, SPDXID) are not counted. Tools that follow the SPDX-side mapping, which counts SPDXID, give a different result."
+    condition: "Every component carries at least one such identifier with a non-empty value. A package URL that does not parse, or a CPE whose format is invalid, is reported as malformed when the component has no usable identifier. A CPE is checked for syntax only, without the CPE dictionary: a CPE 2.3 formatted string (`cpe:2.3:` and eleven components) or a CPE 2.2 URI (`cpe:/` and at most seven), with the patterns of SPDX 2.3.1 Annex F.2.1 and F.2.2; an SPDX reference is read by its type (`cpe23Type`, `cpe22Type`). SWID, SWHID and OmniBOR identifiers are checked for presence only."
+  - id: NTIA-DEPENDENCY
+    class: SBC011
+    level: warning
+    kind: standard-requirement
+    standard: ntia-2021
+    clause: "Section IV, Data Fields table (pp. 8-9): Dependency Relationship; Practices and Processes: Depth, Known Unknowns (pp. 12-13)"
+    field: dependency_relationship
+    read_from: {cyclonedx: "dependencies[].ref / dependsOn, nested components[].components", spdx: "relationships[] of the dependency and containment types (clause 11.1)"}
+    mapping: interpretation
+    mapping_note: "The standard defines the relationship as an upstream component being included in software. Counted: depends-on and contains statements, in either direction, and the explicit statement that a component has no dependencies (an entry with an empty dependsOn; SPDX `DEPENDS_ON NONE`). Not counted: CycloneDX `provides`, SPDX tool, description, derivation and other types. Only relationships the document declares are looked at."
+    condition: "Every component takes part in at least one declared depends-on or contains relationship, or is declared to have none. A component whose only such relationship has the target NOASSERTION is reported as unspecified."
+  - id: NTIA-AUTHOR
+    class: SBC010
+    level: warning
+    kind: standard-requirement
+    standard: ntia-2021
+    clause: "Section IV, Data Fields table (pp. 8-9): Author of SBOM Data"
+    field: author
+    read_from: {cyclonedx: "metadata.authors[].name; from 1.6 also metadata.manufacturer.name, which that schema defines as the organization that created the BOM", spdx: "creationInfo.creators entries of type Person or Organization (clause 6.8)"}
+    mapping: interpretation
+    mapping_note: "metadata.supplier and the pre-1.6 metadata.manufacture describe the supplier and maker of the described software, not the author of the SBOM, and do not satisfy this rule. An SPDX `Tool:` creator is a tool, not an author."
+    condition: "The document names at least one author with a non-empty name."
+  - id: NTIA-TIMESTAMP
+    class: SBC010
+    level: warning
+    kind: standard-requirement
+    standard: ntia-2021
+    clause: "Section IV, Data Fields table (pp. 8-9): Timestamp"
+    field: timestamp
+    read_from: {cyclonedx: "metadata.timestamp", spdx: "creationInfo.created (clause 6.9)"}
+    condition: "The timestamp is present and is a valid date and time in the form its format requires (see FMT-TIMESTAMP)."
+  # ------------------------------------------------------------------ NTIA 2021, recommended data fields
+  - id: NTIA-REC-HASH
+    class: SBC011
+    level: none
+    kind: standard-recommendation
+    standard: ntia-2021
+    clause: "Section V, Recommended Data Fields (pp. 14-15): Hash of the Component"
+    field: hash_value
+    read_from: {cyclonedx: "components[].hashes[].content", spdx: "packages[].checksums[].checksumValue (clause 7.10)"}
+    condition: "Every component has at least one hash whose value is hexadecimal."
+  - id: NTIA-REC-LIFECYCLE
+    class: SBC010
+    level: none
+    kind: standard-recommendation
+    standard: ntia-2021
+    clause: "Section V, Recommended Data Fields (pp. 14-15): Lifecycle Phase"
+    field: generation_context
+    read_from: {cyclonedx: "metadata.lifecycles[].phase or name (1.5 and later)", spdx: "creationInfo.comment (clause 6.10)"}
+    mapping: interpretation
+    mapping_note: "NTIA names no format fields. In SPDX 2.3 the phase is read where SPDX 2.3.1 Annex L.2.2 places the generation context, with the same reading as CISA-GENERATION-CONTEXT."
+    condition: "The document states the lifecycle phase the data was captured in."
+  - id: NTIA-REC-RELATIONSHIPS
+    class: SBC011
+    level: none
+    kind: standard-recommendation
+    standard: ntia-2021
+    clause: "Section V, Recommended Data Fields (pp. 14-15): Other Component Relationships"
+    field: other_relationships
+    read_from: {cyclonedx: "components[].pedigree (ancestors, descendants, variants)", spdx: "relationships[] of type DESCENDANT_OF, ANCESTOR_OF, VARIANT_OF, COPY_OF, PATCH_FOR, PATCH_APPLIED"}
+    condition: "Counts the components for which a derivation relationship is recorded. Most components have none; absence is not a defect."
+  - id: NTIA-REC-LICENSE
+    class: SBC011
+    level: none
+    kind: standard-recommendation
+    standard: ntia-2021
+    clause: "Section V, Recommended Data Fields (pp. 14-15): License Information"
+    field: license
+    read_from: {cyclonedx: "components[].licenses[] (license.id, license.name or expression)", spdx: "packages[].licenseConcluded / licenseDeclared (clauses 7.13, 7.15)"}
+    condition: "Every component states a license. SPDX NONE is a statement (no license); NOASSERTION is reported as unspecified."
+  # ------------------------------------------------------------------ CISA 2026, SBOM metadata
+  - id: CISA-AUTHOR
+    class: SBC010
+    level: warning
+    kind: standard-requirement
+    standard: cisa-2026
+    clause: "Data Fields, SBOM Metadata; Appendix A, Table 1: SBOM Author"
+    field: author
+    read_from: {cyclonedx: "metadata.authors[].name; from 1.6 also metadata.manufacturer.name", spdx: "creationInfo.creators entries of type Person or Organization (clause 6.8)"}
+    mapping: interpretation
+    mapping_note: "The standard means the entity that generated the SBOM data, not the tool. See NTIA-AUTHOR for the fields that are not read."
+    condition: "The document names at least one author with a non-empty name."
+  - id: CISA-AUTHOR-SIGNATURE
+    class: SBC010
+    level: warning
+    kind: standard-requirement
+    standard: cisa-2026
+    clause: "Data Fields, SBOM Metadata; Appendix A, Table 1: SBOM Author Signature"
+    field: author_signature
+    read_from: {cyclonedx: "signature (JSON Signature Format)", spdx: "-"}
+    condition: "A signature is present and has the structure the format's schema requires; this is judged from the complete schema result of the document, however many other violations it has. sbomcheck does not verify the signature cryptographically and does not check who signed; a passing result says the field is present and well-formed, nothing more."
+  - id: CISA-FORMAT-NAME
+    class: SBC010
+    level: warning
+    kind: standard-requirement
+    standard: cisa-2026
+    clause: "Data Fields, SBOM Metadata; Appendix A, Table 1: SBOM Data Format Name"
+    field: format_name
+    read_from: {cyclonedx: "bomFormat", spdx: "spdxVersion (the SPDX- prefix)"}
+    condition: "The document names its data format."
+  - id: CISA-FORMAT-VERSION
+    class: SBC010
+    level: warning
+    kind: standard-requirement
+    standard: cisa-2026
+    clause: "Data Fields, SBOM Metadata; Appendix A, Table 1: SBOM Data Format Version"
+    field: format_version
+    read_from: {cyclonedx: "specVersion", spdx: "spdxVersion"}
+    condition: "The document names the version of its data format. Whether the version is deprecated by its maintainers is not checked."
+  - id: CISA-GENERATION-CONTEXT
+    class: SBC010
+    level: warning
+    kind: standard-requirement
+    standard: cisa-2026
+    clause: "Data Fields, SBOM Metadata; Appendix A, Table 1: SBOM Generation Context"
+    field: generation_context
+    read_from: {cyclonedx: "metadata.lifecycles[].phase or name (1.5 and later)", spdx: "creationInfo.comment (clause 6.10)"}
+    mapping: interpretation
+    mapping_note: "SPDX 2.3.1 Annex L.2.2 maps this field to the creator comment, which contains one of Design, Source, Build, Analyzed, Deployed, Runtime. The comment is free text, so sbomcheck applies one rule: each of the six words counts when it stands as a word of its own, in any letter case; a word joined to another by a hyphen does not (`pre-build` names no phase). A comment that names none of them, or no comment, leaves the phase unstated."
+    condition: "The document states the lifecycle phase in which it was generated."
+  - id: CISA-TIMESTAMP
+    class: SBC010
+    level: warning
+    kind: standard-requirement
+    standard: cisa-2026
+    clause: "Data Fields, SBOM Metadata; Appendix A, Table 1: SBOM Timestamp (refers to RFC 9557)"
+    field: timestamp
+    read_from: {cyclonedx: "metadata.timestamp", spdx: "creationInfo.created (clause 6.9)"}
+    condition: "The timestamp is present and is a valid date and time in the form its format requires (see FMT-TIMESTAMP). Both formats' forms are RFC 3339 forms, which RFC 9557 extends."
+  - id: CISA-TOOL-NAME
+    class: SBC010
+    level: warning
+    kind: standard-requirement
+    standard: cisa-2026
+    clause: "Data Fields, SBOM Metadata; Appendix A, Table 1: SBOM Tool Name"
+    field: tool_name
+    read_from: {cyclonedx: "metadata.tools (legacy array, or components and services)", spdx: "creationInfo.creators entries of type Tool (clause 6.8)"}
+    condition: "The document names at least one tool."
+  - id: CISA-TOOL-VERSION
+    class: SBC010
+    level: warning
+    kind: standard-requirement
+    standard: cisa-2026
+    clause: "Data Fields, SBOM Metadata; Appendix A, Table 1: SBOM Tool Version"
+    field: tool_version
+    read_from: {cyclonedx: "metadata.tools[].version", spdx: "the version part of a `Tool: name-version` creator (clause 6.8)"}
+    condition: "Every named tool has a version."
+  - id: CISA-SBOM-VERSION
+    class: SBC010
+    level: warning
+    kind: standard-requirement
+    standard: cisa-2026
+    clause: "Data Fields, SBOM Metadata; Appendix A, Table 1: SBOM Version"
+    field: sbom_version
+    read_from: {cyclonedx: "version", spdx: "-"}
+    condition: "The document carries the author's version of this SBOM."
+  # ------------------------------------------------------------------ CISA 2026, component data
+  - id: CISA-COMPONENT-NAME
+    class: SBC011
+    level: warning
+    kind: standard-requirement
+    standard: cisa-2026
+    clause: "Data Fields, Component Data; Appendix A, Table 1: Component Name"
+    field: name
+    read_from: {cyclonedx: "components[].name", spdx: "packages[].name (clause 7.1)"}
+    condition: "Every component has a non-empty name."
+  - id: CISA-COMPONENT-VERSION
+    class: SBC011
+    level: warning
+    kind: standard-requirement
+    standard: cisa-2026
+    clause: "Data Fields, Component Data; Appendix A, Table 1: Component Version"
+    field: version
+    read_from: {cyclonedx: "components[].version", spdx: "packages[].versionInfo (clause 7.3)"}
+    condition: "Every component has a non-empty version. See NTIA-COMPONENT-VERSION for NOASSERTION."
+  - id: CISA-PRODUCER
+    class: SBC011
+    level: warning
+    kind: standard-requirement
+    standard: cisa-2026
+    clause: "Data Fields, Component Data; Appendix A, Table 1: Component Producer"
+    field: producer
+    read_from: {cyclonedx: "components[].manufacturer.name (1.6 and later; 1.4 and 1.5 have no element for it)", spdx: "packages[].originator (clause 7.6)"}
+    mapping: interpretation
+    mapping_note: "The standard defines the producer as the entity that created, developed or originated the component, and renamed the field because Supplier Name was read as the distributor as well. manufacturer (CycloneDX: the organization that created the component) and originator (SPDX 2.3.1 Annex L.2.2 maps Component Producer to it) are the formats' fields for that party. supplier may name a distributor and does not satisfy this rule, whatever the name looks like; publisher and author are other roles and do not satisfy it either."
+    condition: "Every component names its producer in the listed field. SPDX NOASSERTION is reported as unspecified. A CycloneDX 1.4 or 1.5 document is reported as not expressible."
+  - id: CISA-IDENTIFIERS
+    class: SBC011
+    level: warning
+    kind: standard-requirement
+    standard: cisa-2026
+    clause: "Data Fields, Component Data; Appendix A, Table 1: Component Identifiers"
+    field: identifiers
+    read_from: {cyclonedx: "components[].purl / cpe / swid / swhid / omniborId", spdx: "packages[].externalRefs with referenceType purl, cpe22Type, cpe23Type, swh, gitoid (clause 7.21)"}
+    condition: "Every component carries at least one software identifier with a non-empty value. A package URL that does not parse, or a CPE whose format is invalid, is reported as malformed when the component has no usable identifier. A CPE is checked for syntax only, without the CPE dictionary: a CPE 2.3 formatted string (`cpe:2.3:` and eleven components) or a CPE 2.2 URI (`cpe:/` and at most seven), with the patterns of SPDX 2.3.1 Annex F.2.1 and F.2.2; an SPDX reference is read by its type (`cpe23Type`, `cpe22Type`). SWID, SWHID and OmniBOR identifiers are checked for presence only."
+  - id: CISA-HASH-VALUE
+    class: SBC011
+    level: warning
+    kind: standard-requirement
+    standard: cisa-2026
+    clause: "Data Fields, Component Data; Appendix A, Table 1: Component Hash Value"
+    field: hash_value
+    read_from: {cyclonedx: "components[].hashes[].content", spdx: "packages[].checksums[].checksumValue (clause 7.10)"}
+    condition: "Every component has at least one hash whose value is hexadecimal. The standard defines the hash over the executable artifact; which artifact a hash was computed over is not checked. A value whose length does not fit its algorithm is malformed."
+  - id: CISA-HASH-ALGORITHM
+    class: SBC011
+    level: warning
+    kind: standard-requirement
+    standard: cisa-2026
+    clause: "Data Fields, Component Data; Appendix A, Table 1: Component Hash Algorithm"
+    field: hash_algorithm
+    read_from: {cyclonedx: "components[].hashes[].alg", spdx: "packages[].checksums[].algorithm (clause 7.10)"}
+    condition: "Every hash of every component names its algorithm, and every component has at least one hash. Whether the algorithm is approved by an authority is not checked."
+  - id: CISA-LICENSE
+    class: SBC011
+    level: warning
+    kind: standard-requirement
+    standard: cisa-2026
+    clause: "Data Fields, Component Data; Appendix A, Table 1: Component License"
+    field: license
+    read_from: {cyclonedx: "components[].licenses[] (license.id, license.name or expression)", spdx: "packages[].licenseConcluded / licenseDeclared (clauses 7.13, 7.15)"}
+    mapping_note: "SPDX special values are read per field. licenseConcluded NONE (clause 7.13: the author concludes there is no license) is taken as a statement and passes. licenseDeclared NONE (clause 7.15: the package carries no license information) describes the package, not the author's conclusion; without a concluded license it is reported as unspecified. Whether an explicit 'no license' meets the standard's field is sbomcheck's reading."
+    condition: "Every component states a license. NOASSERTION, and a declared NONE without a conclusion, are reported as unspecified: they do not say whether the license is unknown or withheld, which the standard asks authors to distinguish."
+  - id: CISA-DEPENDENCY
+    class: SBC011
+    level: warning
+    kind: standard-requirement
+    standard: cisa-2026
+    clause: "Data Fields, Component Data; Appendix A, Table 1: Component Dependency Relationship"
+    field: dependency_relationship
+    read_from: {cyclonedx: "dependencies[].ref / dependsOn, nested components[].components", spdx: "relationships[] of the dependency and containment types (clause 11.1)"}
+    mapping: interpretation
+    mapping_note: "Same reading as NTIA-DEPENDENCY."
+    condition: "Every component takes part in at least one declared depends-on or contains relationship, or is declared to have none."
+  # ------------------------------------------------------------------ format constraints
+  - id: FMT-SCHEMA
+    class: SBC013
+    level: error
+    kind: format-constraint
+    standard: "cyclonedx, spdx-2.3"
+    clause: "The JSON schema of the declared format version: bom-<specVersion>.schema.json (with the JSF signature schema); SPDX 2.3 schemas/spdx-schema.json"
+    field: any
+    read_from: {cyclonedx: "whole document", spdx: "whole document"}
+    condition: "The document validates against the schema of the version it declares. Each violation is reported with its place: wrong type, missing required property, value outside an enumeration or pattern, malformed signature object. One keyword is left to another rule: `format: date-time` on metadata.timestamp is checked by FMT-TIMESTAMP with RFC 3339's own rules, because the JSON Schema format checker rejects the leap second RFC 3339 allows."
+  - id: FMT-TIMESTAMP
+    class: SBC013
+    level: error
+    kind: format-constraint
+    standard: "cyclonedx, spdx-2.3, rfc3339"
+    clause: "CycloneDX: metadata.timestamp has format date-time (RFC 3339 section 5.6). SPDX 2.3 clause 6.9: created is YYYY-MM-DDThh:mm:ssZ, in UTC"
+    field: timestamp
+    read_from: {cyclonedx: "metadata.timestamp", spdx: "creationInfo.created"}
+    condition: "The value has the required form and names a real date and time: month 1-12, a day that exists in that month, hour 0-23, minute 0-59, second 0-59 (60 only as a leap second), a time zone offset within range."
+  - id: C-DUP-REF
+    class: SBC020
+    level: error
+    kind: format-constraint
+    standard: "cyclonedx, spdx-2.3"
+    clause: "CycloneDX schema, bom-ref: 'Every bom-ref must be unique within the BOM'. SPDX 2.3 clause 7.2: SPDXID is unique within the document"
+    field: reference
+    read_from: {cyclonedx: "every bom-ref the document declares, on whatever object: components (nested ones, metadata.component, those listed under metadata.tools), services (nested ones included), licenses, organizations, vulnerabilities, annotations, compositions and the rest", spdx: "SPDXID of packages, files, snippets and the document"}
+    condition: "No two elements declare the same reference. Every declaration is compared with every other, whatever the objects are; each is reported at its own place. Elements that declare no reference are not compared: a place in the document is not a reference. One case is reported under C-RESTATED-REF instead: the declaring objects are of the same type and identical in every field, and at most one of them is an entry of the inventory (a component under components or metadata.component, a service under services, at any depth)."
+  - id: C-RESTATED-REF
+    class: SBC020
+    level: warning
+    kind: format-constraint
+    standard: cyclonedx
+    clause: "CycloneDX schema, bom-ref: 'Every bom-ref must be unique within the BOM'"
+    field: reference
+    read_from: {cyclonedx: "every bom-ref the document declares", spdx: "not applicable"}
+    mapping_note: "Read literally, the sentence of the schema is violated here as under C-DUP-REF. sbomcheck reports it apart and one level lower because the reference still names one element: the places hold the same object, of the same type, identical in every field, where the format embeds a whole object to say which tool, annotator or license is meant. cdxgen 12.8.6 and 13.8.0 write themselves this way, under metadata.tools.components and again as annotations[].annotator.component. Objects that differ in anything are C-DUP-REF; so are two entries of the inventory (components, metadata.component, services), identical or not. To treat restatements as errors, set this rule's level to error."
+    condition: "One element is written at more than one place with the same reference: the declaring objects have the same type and are identical, and at most one of the places is an entry of the inventory (components, metadata.component, services, at any depth). Each place is reported."
+  - id: C-DANGLING-DEP
+    class: SBC020
+    level: error
+    kind: format-constraint
+    standard: "cyclonedx, spdx-2.3"
+    clause: "CycloneDX schema, dependencies: ref, dependsOn and provides reference 'a component or service by the bom-ref attribute'. SPDX 2.3 clause 11.1: a relationship relates elements of the document"
+    field: reference
+    read_from: {cyclonedx: "dependencies[].ref, dependsOn[], provides[]", spdx: "relationships[].spdxElementId, relatedSpdxElement"}
+    condition: "Every reference in a relationship resolves to an element that relationship may reference. CycloneDX dependencies: a component or a service, wherever it stands (nested in a service, nested in the described component, listed as a tool). A reference that only another kind of object declares (a license, an organization, a vulnerability) does not resolve; the report names that object and its place. SPDX: any element of the document. Not dangling: the SPDX related element NONE or NOASSERTION; a reference into an external document that externalDocumentRefs declares."
+  - id: C-HASH-LENGTH
+    class: SBC020
+    level: error
+    kind: format-constraint
+    standard: "cyclonedx, spdx-2.3"
+    clause: "The digest length of the named algorithm (for example SHA-256: 64 hexadecimal characters)"
+    field: hash_value
+    read_from: {cyclonedx: "components[].hashes[]", spdx: "packages[].checksums[]"}
+    condition: "A hash value has the length of its algorithm's digest. Checked on every component, the described one and the components nested in it included."
+  - id: C-PURL-SYNTAX
+    class: SBC020
+    level: error
+    kind: format-constraint
+    standard: purl
+    clause: "Package URL specification: scheme pkg, a type, a name"
+    field: identifiers
+    read_from: {cyclonedx: "components[].purl", spdx: "packages[].externalRefs (purl)"}
+    condition: "A package URL parses under the specification (checked with packageurl-python). Checked on every component, the described one and the components nested in it included."
+  # ------------------------------------------------------------------ heuristics
+  - id: C-PURL-VERSION
+    class: SBC021
+    level: warning
+    kind: heuristic
+    clause: "none; a component's version and the version in its package URL normally agree"
+    field: version
+    read_from: {cyclonedx: "components[].version, purl", spdx: "packages[].versionInfo, externalRefs (purl)"}
+    condition: "The component version equals the version in its package URL. Checked on every component, the described one and the components nested in it included."
+  - id: Q-HOST-PACKAGE
+    class: SBC021
+    level: warning
+    kind: heuristic
+    clause: "none"
+    field: components
+    read_from: {cyclonedx: "components[].purl, properties, evidence", spdx: "packages[].externalRefs, sourceInfo"}
+    condition: "A source SBOM lists no operating-system packages and no components found under system paths; such entries may describe the scanning machine."
+  - id: Q-DEFAULT-AUTHOR
+    class: SBC021
+    level: warning
+    kind: heuristic
+    clause: "none; follows from the standards' definition of the author as the party that produced the SBOM"
+    field: author
+    read_from: {cyclonedx: "metadata.authors, metadata.manufacturer, metadata.tools", spdx: "creationInfo.creators"}
+    condition: "The author is not the generator vendor's built-in default value."
+  - id: Q-NOT-IN-GRAPH
+    class: SBC022
+    level: note
+    kind: heuristic
+    clause: "none"
+    field: dependency_relationship
+    read_from: {cyclonedx: "dependencies[], nested components", spdx: "relationships[]"}
+    condition: "When the document declares relationships, lists the components that take part in none, the described one included."
+  - id: Q-FILE-LEVEL
+    class: SBC022
+    level: note
+    kind: heuristic
+    clause: "none"
+    field: components
+    read_from: {cyclonedx: "components[].type", spdx: "packages[].primaryPackagePurpose"}
+    condition: "Lists file-level entries recorded as components. The described component is left out: a generator that scans a directory may describe it as type file (Syft does), and that is not an entry of the inventory."
+  - id: Q-ROOT-ONLY
+    class: SBC022
+    level: note
+    kind: heuristic
+    clause: "none; NTIA Framing (2nd edition, 2021) and CISA 2026 count the software an SBOM describes among its components"
+    field: components
+    read_from: {cyclonedx: "metadata.component, components[]", spdx: "relationships[] (DESCRIBES), packages[]"}
+    condition: "States that the document names a described (root) component and lists no other component, the components nested in the described one included. Reported once per document. It does not say that the software has no dependencies, and it does not say that the SBOM is incomplete."
+  - id: Q-UNCHECKED-TYPE
+    class: SBC022
+    level: note
+    kind: heuristic
+    clause: "none; states a limit of sbomcheck"
+    field: components
+    read_from: {cyclonedx: "components[].type", spdx: "-"}
+    condition: "Lists cryptographic-asset, machine-learning-model and data components, the described one included, whose specific properties sbomcheck does not check."

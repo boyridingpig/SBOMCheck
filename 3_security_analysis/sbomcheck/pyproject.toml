@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sbomcheck"
+version = "0.5.12"
+description = "Generate an SBOM with a chosen generator, or take an existing one, and check it against the NTIA 2021 and CISA 2026 minimum elements"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["PyYAML>=6", "cyclonedx-python-lib[json-validation]>=11.5,<12", "jsonschema>=4.21", "packageurl-python>=0.11"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+sbomcheck = "sbomcheck.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+sbomcheck = ["data/*.yaml", "data/schemas/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

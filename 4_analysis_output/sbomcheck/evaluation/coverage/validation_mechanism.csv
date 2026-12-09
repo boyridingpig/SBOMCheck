@@ -1,0 +1,9 @@
+repo,generator,mechanism,declared,labelled_components_present,agree
+fledge,cdxgen 12.8.6,vendored_dir,not-declared,False,True
+fledge,cdxgen 13.8.0,vendored_dir,partial,True,True
+nanomq,cdxgen 12.8.6,git_submodule,not-declared,False,True
+nanomq,cdxgen 13.8.0,git_submodule,yes,True,True
+ocre-runtime,cdxgen 12.8.6,cmake_externalproject,not-declared,False,True
+ocre-runtime,cdxgen 12.8.6,git_submodule,not-declared,False,True
+ocre-runtime,cdxgen 13.8.0,cmake_externalproject,yes,True,True
+ocre-runtime,cdxgen 13.8.0,git_submodule,yes,True,True

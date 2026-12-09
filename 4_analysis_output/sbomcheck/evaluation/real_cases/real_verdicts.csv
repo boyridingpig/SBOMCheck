@@ -1,0 +1,952 @@
+sbom,rule,this_version,earlier_version,changed,detail
+ekuiper/ort-cyclonedx-archive,CISA-AUTHOR,missing (1),missing (1),no,
+ekuiper/ort-cyclonedx-archive,CISA-AUTHOR-SIGNATURE,missing (1),missing (1),no,
+ekuiper/ort-cyclonedx-archive,CISA-COMPONENT-VERSION,partial (19),partial (19),no,6 of 25 components
+ekuiper/ort-cyclonedx-archive,CISA-DEPENDENCY,partial (20),partial (20),no,5 of 25 components
+ekuiper/ort-cyclonedx-archive,CISA-GENERATION-CONTEXT,missing (1),missing (1),no,
+ekuiper/ort-cyclonedx-archive,CISA-HASH-ALGORITHM,partial (21),partial (20),count,4 of 25 components
+ekuiper/ort-cyclonedx-archive,CISA-HASH-VALUE,partial (21),partial (20),count,4 of 25 components
+ekuiper/ort-cyclonedx-archive,CISA-IDENTIFIERS,partial (1),not reported,result,24 of 25 components
+ekuiper/ort-cyclonedx-archive,CISA-LICENSE,partial (19),partial (19),no,6 of 25 components
+ekuiper/ort-cyclonedx-archive,CISA-PRODUCER,missing (25),missing (24),count,0 of 25 components
+ekuiper/ort-cyclonedx-archive,NTIA-AUTHOR,missing (1),missing (1),no,
+ekuiper/ort-cyclonedx-archive,NTIA-COMPONENT-VERSION,partial (19),partial (19),no,6 of 25 components
+ekuiper/ort-cyclonedx-archive,NTIA-DEPENDENCY,partial (20),partial (20),no,5 of 25 components
+ekuiper/ort-cyclonedx-archive,NTIA-SUPPLIER-NAME,missing (25),missing (24),count,0 of 25 components
+ekuiper/ort-cyclonedx-archive,NTIA-UNIQUE-ID,partial (1),not reported,result,24 of 25 components
+ekuiper/ort-cyclonedx-archive,Q-NOT-IN-GRAPH,info (20),info (20),no,components that take no part in the dependency graph
+ekuiper/ort-cyclonedx-checkout,CISA-AUTHOR,missing (1),missing (1),no,
+ekuiper/ort-cyclonedx-checkout,CISA-AUTHOR-SIGNATURE,missing (1),missing (1),no,
+ekuiper/ort-cyclonedx-checkout,CISA-COMPONENT-VERSION,partial (19),partial (19),no,6 of 25 components
+ekuiper/ort-cyclonedx-checkout,CISA-DEPENDENCY,partial (20),partial (20),no,5 of 25 components
+ekuiper/ort-cyclonedx-checkout,CISA-GENERATION-CONTEXT,missing (1),missing (1),no,
+ekuiper/ort-cyclonedx-checkout,CISA-HASH-ALGORITHM,partial (21),partial (20),count,4 of 25 components
+ekuiper/ort-cyclonedx-checkout,CISA-HASH-VALUE,partial (21),partial (20),count,4 of 25 components
+ekuiper/ort-cyclonedx-checkout,CISA-IDENTIFIERS,partial (1),not reported,result,24 of 25 components
+ekuiper/ort-cyclonedx-checkout,CISA-LICENSE,partial (19),partial (19),no,6 of 25 components
+ekuiper/ort-cyclonedx-checkout,CISA-PRODUCER,missing (25),missing (24),count,0 of 25 components
+ekuiper/ort-cyclonedx-checkout,NTIA-AUTHOR,missing (1),missing (1),no,
+ekuiper/ort-cyclonedx-checkout,NTIA-COMPONENT-VERSION,partial (19),partial (19),no,6 of 25 components
+ekuiper/ort-cyclonedx-checkout,NTIA-DEPENDENCY,partial (20),partial (20),no,5 of 25 components
+ekuiper/ort-cyclonedx-checkout,NTIA-SUPPLIER-NAME,missing (25),missing (24),count,0 of 25 components
+ekuiper/ort-cyclonedx-checkout,NTIA-UNIQUE-ID,partial (1),not reported,result,24 of 25 components
+ekuiper/ort-cyclonedx-checkout,Q-NOT-IN-GRAPH,info (20),info (20),no,components that take no part in the dependency graph
+ekuiper/ort-spdx-archive,CISA-AUTHOR,missing (1),missing (1),no,
+ekuiper/ort-spdx-archive,CISA-AUTHOR-SIGNATURE,not expressible (1),not expressible (1),no,
+ekuiper/ort-spdx-archive,CISA-COMPONENT-VERSION,partial (19),partial (18),count,11 of 30 components
+ekuiper/ort-spdx-archive,CISA-DEPENDENCY,partial (25),partial (24),count,5 of 30 components
+ekuiper/ort-spdx-archive,CISA-GENERATION-CONTEXT,not expressible (1),not expressible (1),no,
+ekuiper/ort-spdx-archive,CISA-HASH-ALGORITHM,partial (22),partial (21),count,8 of 30 components
+ekuiper/ort-spdx-archive,CISA-HASH-VALUE,partial (22),partial (21),count,8 of 30 components
+ekuiper/ort-spdx-archive,CISA-IDENTIFIERS,partial (20),partial (19),count,10 of 30 components
+ekuiper/ort-spdx-archive,CISA-LICENSE,partial (19),partial (18),count,11 of 30 components; 19 NOASSERTION
+ekuiper/ort-spdx-archive,CISA-PRODUCER,partial (19),partial (18),count,11 of 30 components
+ekuiper/ort-spdx-archive,CISA-SBOM-VERSION,not expressible (1),not expressible (1),no,
+ekuiper/ort-spdx-archive,NTIA-AUTHOR,missing (1),missing (1),no,
+ekuiper/ort-spdx-archive,NTIA-COMPONENT-VERSION,partial (19),partial (18),count,11 of 30 components
+ekuiper/ort-spdx-archive,NTIA-DEPENDENCY,partial (25),partial (24),count,5 of 30 components
+ekuiper/ort-spdx-archive,NTIA-SUPPLIER-NAME,partial (19),partial (18),count,11 of 30 components
+ekuiper/ort-spdx-archive,NTIA-UNIQUE-ID,partial (20),partial (19),count,10 of 30 components
+ekuiper/ort-spdx-archive,Q-NOT-IN-GRAPH,info (25),info (24),count,components that take no part in the dependency graph
+ekuiper/ort-spdx-checkout,CISA-AUTHOR,missing (1),missing (1),no,
+ekuiper/ort-spdx-checkout,CISA-AUTHOR-SIGNATURE,not expressible (1),not expressible (1),no,
+ekuiper/ort-spdx-checkout,CISA-COMPONENT-VERSION,partial (19),partial (18),count,11 of 30 components
+ekuiper/ort-spdx-checkout,CISA-DEPENDENCY,partial (25),partial (24),count,5 of 30 components
+ekuiper/ort-spdx-checkout,CISA-GENERATION-CONTEXT,not expressible (1),not expressible (1),no,
+ekuiper/ort-spdx-checkout,CISA-HASH-ALGORITHM,partial (22),partial (21),count,8 of 30 components
+ekuiper/ort-spdx-checkout,CISA-HASH-VALUE,partial (22),partial (21),count,8 of 30 components
+ekuiper/ort-spdx-checkout,CISA-IDENTIFIERS,partial (20),partial (19),count,10 of 30 components
+ekuiper/ort-spdx-checkout,CISA-LICENSE,partial (19),partial (18),count,11 of 30 components; 19 NOASSERTION
+ekuiper/ort-spdx-checkout,CISA-PRODUCER,partial (19),partial (18),count,11 of 30 components
+ekuiper/ort-spdx-checkout,CISA-SBOM-VERSION,not expressible (1),not expressible (1),no,
+ekuiper/ort-spdx-checkout,NTIA-AUTHOR,missing (1),missing (1),no,
+ekuiper/ort-spdx-checkout,NTIA-COMPONENT-VERSION,partial (19),partial (18),count,11 of 30 components
+ekuiper/ort-spdx-checkout,NTIA-DEPENDENCY,partial (25),partial (24),count,5 of 30 components
+ekuiper/ort-spdx-checkout,NTIA-SUPPLIER-NAME,partial (19),partial (18),count,11 of 30 components
+ekuiper/ort-spdx-checkout,NTIA-UNIQUE-ID,partial (20),partial (19),count,10 of 30 components
+ekuiper/ort-spdx-checkout,Q-NOT-IN-GRAPH,info (25),info (24),count,components that take no part in the dependency graph
+ekuiper/scancodeio-cyclonedx-archive,CISA-AUTHOR,missing (1),missing (1),no,
+ekuiper/scancodeio-cyclonedx-archive,CISA-AUTHOR-SIGNATURE,missing (1),missing (1),no,
+ekuiper/scancodeio-cyclonedx-archive,CISA-COMPONENT-VERSION,partial (7),partial (6),count,1 of 8 components
+ekuiper/scancodeio-cyclonedx-archive,CISA-GENERATION-CONTEXT,missing (1),missing (1),no,
+ekuiper/scancodeio-cyclonedx-archive,CISA-HASH-ALGORITHM,missing (8),missing (7),count,0 of 8 components
+ekuiper/scancodeio-cyclonedx-archive,CISA-HASH-VALUE,missing (8),missing (7),count,0 of 8 components
+ekuiper/scancodeio-cyclonedx-archive,CISA-IDENTIFIERS,partial (1),not reported,result,7 of 8 components
+ekuiper/scancodeio-cyclonedx-archive,CISA-LICENSE,partial (7),partial (6),count,1 of 8 components
+ekuiper/scancodeio-cyclonedx-archive,CISA-PRODUCER,missing (8),missing (7),count,0 of 8 components
+ekuiper/scancodeio-cyclonedx-archive,NTIA-AUTHOR,missing (1),missing (1),no,
+ekuiper/scancodeio-cyclonedx-archive,NTIA-COMPONENT-VERSION,partial (7),partial (6),count,1 of 8 components
+ekuiper/scancodeio-cyclonedx-archive,NTIA-SUPPLIER-NAME,missing (8),missing (7),count,0 of 8 components
+ekuiper/scancodeio-cyclonedx-archive,NTIA-UNIQUE-ID,partial (1),not reported,result,7 of 8 components
+ekuiper/scancodeio-cyclonedx-archive,Q-HOST-PACKAGE,suspicious (1),suspicious (1),no,operating-system packages or host paths in an SBOM of a source tree; they may describe the scanning machine rather than the project
+ekuiper/scancodeio-spdx-archive,CISA-AUTHOR,missing (1),missing (1),no,
+ekuiper/scancodeio-spdx-archive,CISA-AUTHOR-SIGNATURE,not expressible (1),not expressible (1),no,
+ekuiper/scancodeio-spdx-archive,CISA-COMPONENT-VERSION,partial (18),partial (17),count,2582 of 2600 components
+ekuiper/scancodeio-spdx-archive,CISA-GENERATION-CONTEXT,not expressible (1),not expressible (1),no,
+ekuiper/scancodeio-spdx-archive,CISA-HASH-ALGORITHM,missing (2600),missing (2599),count,0 of 2600 components
+ekuiper/scancodeio-spdx-archive,CISA-HASH-VALUE,missing (2600),missing (2599),count,0 of 2600 components
+ekuiper/scancodeio-spdx-archive,CISA-IDENTIFIERS,partial (1),not reported,result,2599 of 2600 components
+ekuiper/scancodeio-spdx-archive,CISA-LICENSE,partial (2599),partial (2598),count,1 of 2600 components; 2599 NOASSERTION
+ekuiper/scancodeio-spdx-archive,CISA-PRODUCER,missing (2600),missing (2599),count,0 of 2600 components
+ekuiper/scancodeio-spdx-archive,CISA-SBOM-VERSION,not expressible (1),not expressible (1),no,
+ekuiper/scancodeio-spdx-archive,CISA-TIMESTAMP,malformed (1),not reported,result,2026-11-17T18:47:55+00:00
+ekuiper/scancodeio-spdx-archive,FMT-TIMESTAMP,error (1),not reported,result,the timestamp is not a valid date and time in the form the format requires
+ekuiper/scancodeio-spdx-archive,NTIA-AUTHOR,missing (1),missing (1),no,
+ekuiper/scancodeio-spdx-archive,NTIA-COMPONENT-VERSION,partial (18),partial (17),count,2582 of 2600 components
+ekuiper/scancodeio-spdx-archive,NTIA-SUPPLIER-NAME,missing (2600),missing (2599),count,0 of 2600 components
+ekuiper/scancodeio-spdx-archive,NTIA-TIMESTAMP,malformed (1),not reported,result,2026-11-17T18:47:55+00:00
+ekuiper/scancodeio-spdx-archive,NTIA-UNIQUE-ID,partial (1),not reported,result,2599 of 2600 components
+ekuiper/scancodeio-spdx-archive,Q-HOST-PACKAGE,suspicious (1),suspicious (1),no,operating-system packages or host paths in an SBOM of a source tree; they may describe the scanning machine rather than the project
+fledge/ort-cyclonedx-archive,C-DANGLING-DEP,error (2),error (1),count,relationships hold references that resolve to no element they may reference
+fledge/ort-cyclonedx-archive,CISA-AUTHOR,missing (1),missing (1),no,
+fledge/ort-cyclonedx-archive,CISA-AUTHOR-SIGNATURE,missing (1),missing (1),no,
+fledge/ort-cyclonedx-archive,CISA-COMPONENT-VERSION,partial (5),partial (5),no,83 of 88 components
+fledge/ort-cyclonedx-archive,CISA-DEPENDENCY,partial (11),partial (11),no,77 of 88 components
+fledge/ort-cyclonedx-archive,CISA-GENERATION-CONTEXT,missing (1),missing (1),no,
+fledge/ort-cyclonedx-archive,CISA-HASH-ALGORITHM,partial (12),partial (11),count,76 of 88 components
+fledge/ort-cyclonedx-archive,CISA-HASH-VALUE,partial (12),partial (11),count,76 of 88 components
+fledge/ort-cyclonedx-archive,CISA-IDENTIFIERS,partial (1),not reported,result,87 of 88 components
+fledge/ort-cyclonedx-archive,CISA-LICENSE,partial (20),partial (20),no,68 of 88 components
+fledge/ort-cyclonedx-archive,CISA-PRODUCER,missing (88),missing (87),count,0 of 88 components
+fledge/ort-cyclonedx-archive,NTIA-AUTHOR,missing (1),missing (1),no,
+fledge/ort-cyclonedx-archive,NTIA-COMPONENT-VERSION,partial (5),partial (5),no,83 of 88 components
+fledge/ort-cyclonedx-archive,NTIA-DEPENDENCY,partial (11),partial (11),no,77 of 88 components
+fledge/ort-cyclonedx-archive,NTIA-SUPPLIER-NAME,missing (88),missing (87),count,0 of 88 components
+fledge/ort-cyclonedx-archive,NTIA-UNIQUE-ID,partial (1),not reported,result,87 of 88 components
+fledge/ort-cyclonedx-archive,Q-NOT-IN-GRAPH,info (11),info (11),no,components that take no part in the dependency graph
+fledge/ort-cyclonedx-checkout,C-DANGLING-DEP,error (2),error (1),count,relationships hold references that resolve to no element they may reference
+fledge/ort-cyclonedx-checkout,CISA-AUTHOR,missing (1),missing (1),no,
+fledge/ort-cyclonedx-checkout,CISA-AUTHOR-SIGNATURE,missing (1),missing (1),no,
+fledge/ort-cyclonedx-checkout,CISA-COMPONENT-VERSION,partial (5),partial (5),no,83 of 88 components
+fledge/ort-cyclonedx-checkout,CISA-DEPENDENCY,partial (11),partial (11),no,77 of 88 components
+fledge/ort-cyclonedx-checkout,CISA-GENERATION-CONTEXT,missing (1),missing (1),no,
+fledge/ort-cyclonedx-checkout,CISA-HASH-ALGORITHM,partial (12),partial (11),count,76 of 88 components
+fledge/ort-cyclonedx-checkout,CISA-HASH-VALUE,partial (12),partial (11),count,76 of 88 components
+fledge/ort-cyclonedx-checkout,CISA-IDENTIFIERS,partial (1),not reported,result,87 of 88 components
+fledge/ort-cyclonedx-checkout,CISA-LICENSE,partial (20),partial (20),no,68 of 88 components
+fledge/ort-cyclonedx-checkout,CISA-PRODUCER,missing (88),missing (87),count,0 of 88 components
+fledge/ort-cyclonedx-checkout,NTIA-AUTHOR,missing (1),missing (1),no,
+fledge/ort-cyclonedx-checkout,NTIA-COMPONENT-VERSION,partial (5),partial (5),no,83 of 88 components
+fledge/ort-cyclonedx-checkout,NTIA-DEPENDENCY,partial (11),partial (11),no,77 of 88 components
+fledge/ort-cyclonedx-checkout,NTIA-SUPPLIER-NAME,missing (88),missing (87),count,0 of 88 components
+fledge/ort-cyclonedx-checkout,NTIA-UNIQUE-ID,partial (1),not reported,result,87 of 88 components
+fledge/ort-cyclonedx-checkout,Q-NOT-IN-GRAPH,info (11),info (11),no,components that take no part in the dependency graph
+fledge/ort-cyclonedx-directory,C-DANGLING-DEP,error (2),error (1),count,relationships hold references that resolve to no element they may reference
+fledge/ort-cyclonedx-directory,CISA-AUTHOR,missing (1),missing (1),no,
+fledge/ort-cyclonedx-directory,CISA-AUTHOR-SIGNATURE,missing (1),missing (1),no,
+fledge/ort-cyclonedx-directory,CISA-COMPONENT-VERSION,partial (9),partial (8),count,79 of 88 components
+fledge/ort-cyclonedx-directory,CISA-DEPENDENCY,partial (11),partial (11),no,77 of 88 components
+fledge/ort-cyclonedx-directory,CISA-GENERATION-CONTEXT,missing (1),missing (1),no,
+fledge/ort-cyclonedx-directory,CISA-HASH-ALGORITHM,partial (12),partial (11),count,76 of 88 components
+fledge/ort-cyclonedx-directory,CISA-HASH-VALUE,partial (12),partial (11),count,76 of 88 components
+fledge/ort-cyclonedx-directory,CISA-IDENTIFIERS,partial (1),not reported,result,87 of 88 components
+fledge/ort-cyclonedx-directory,CISA-LICENSE,partial (20),partial (20),no,68 of 88 components
+fledge/ort-cyclonedx-directory,CISA-PRODUCER,missing (88),missing (87),count,0 of 88 components
+fledge/ort-cyclonedx-directory,NTIA-AUTHOR,missing (1),missing (1),no,
+fledge/ort-cyclonedx-directory,NTIA-COMPONENT-VERSION,partial (9),partial (8),count,79 of 88 components
+fledge/ort-cyclonedx-directory,NTIA-DEPENDENCY,partial (11),partial (11),no,77 of 88 components
+fledge/ort-cyclonedx-directory,NTIA-SUPPLIER-NAME,missing (88),missing (87),count,0 of 88 components
+fledge/ort-cyclonedx-directory,NTIA-UNIQUE-ID,partial (1),not reported,result,87 of 88 components
+fledge/ort-cyclonedx-directory,Q-NOT-IN-GRAPH,info (11),info (11),no,components that take no part in the dependency graph
+fledge/ort-spdx-archive,C-DANGLING-DEP,error (4),error (1),count,relationships hold references that resolve to no element they may reference
+fledge/ort-spdx-archive,CISA-AUTHOR,missing (1),missing (1),no,
+fledge/ort-spdx-archive,CISA-AUTHOR-SIGNATURE,not expressible (1),not expressible (1),no,
+fledge/ort-spdx-archive,CISA-COMPONENT-VERSION,partial (5),partial (4),count,210 of 215 components
+fledge/ort-spdx-archive,CISA-DEPENDENCY,partial (134),partial (133),count,81 of 215 components
+fledge/ort-spdx-archive,CISA-GENERATION-CONTEXT,not expressible (1),not expressible (1),no,
+fledge/ort-spdx-archive,CISA-HASH-ALGORITHM,partial (64),partial (63),count,151 of 215 components
+fledge/ort-spdx-archive,CISA-HASH-VALUE,partial (64),partial (63),count,151 of 215 components
+fledge/ort-spdx-archive,CISA-IDENTIFIERS,partial (11),partial (10),count,204 of 215 components
+fledge/ort-spdx-archive,CISA-LICENSE,partial (39),partial (38),count,176 of 215 components; 39 NOASSERTION
+fledge/ort-spdx-archive,CISA-PRODUCER,partial (25),partial (24),count,190 of 215 components
+fledge/ort-spdx-archive,CISA-SBOM-VERSION,not expressible (1),not expressible (1),no,
+fledge/ort-spdx-archive,NTIA-AUTHOR,missing (1),missing (1),no,
+fledge/ort-spdx-archive,NTIA-COMPONENT-VERSION,partial (5),partial (4),count,210 of 215 components
+fledge/ort-spdx-archive,NTIA-DEPENDENCY,partial (134),partial (133),count,81 of 215 components
+fledge/ort-spdx-archive,NTIA-SUPPLIER-NAME,partial (25),partial (24),count,190 of 215 components
+fledge/ort-spdx-archive,NTIA-UNIQUE-ID,partial (11),partial (10),count,204 of 215 components
+fledge/ort-spdx-archive,Q-NOT-IN-GRAPH,info (134),info (133),count,components that take no part in the dependency graph
+fledge/ort-spdx-checkout,C-DANGLING-DEP,error (4),error (1),count,relationships hold references that resolve to no element they may reference
+fledge/ort-spdx-checkout,CISA-AUTHOR,missing (1),missing (1),no,
+fledge/ort-spdx-checkout,CISA-AUTHOR-SIGNATURE,not expressible (1),not expressible (1),no,
+fledge/ort-spdx-checkout,CISA-COMPONENT-VERSION,partial (5),partial (4),count,210 of 215 components
+fledge/ort-spdx-checkout,CISA-DEPENDENCY,partial (134),partial (133),count,81 of 215 components
+fledge/ort-spdx-checkout,CISA-GENERATION-CONTEXT,not expressible (1),not expressible (1),no,
+fledge/ort-spdx-checkout,CISA-HASH-ALGORITHM,partial (64),partial (63),count,151 of 215 components
+fledge/ort-spdx-checkout,CISA-HASH-VALUE,partial (64),partial (63),count,151 of 215 components
+fledge/ort-spdx-checkout,CISA-IDENTIFIERS,partial (11),partial (10),count,204 of 215 components
+fledge/ort-spdx-checkout,CISA-LICENSE,partial (39),partial (38),count,176 of 215 components; 39 NOASSERTION
+fledge/ort-spdx-checkout,CISA-PRODUCER,partial (25),partial (24),count,190 of 215 components
+fledge/ort-spdx-checkout,CISA-SBOM-VERSION,not expressible (1),not expressible (1),no,
+fledge/ort-spdx-checkout,NTIA-AUTHOR,missing (1),missing (1),no,
+fledge/ort-spdx-checkout,NTIA-COMPONENT-VERSION,partial (5),partial (4),count,210 of 215 components
+fledge/ort-spdx-checkout,NTIA-DEPENDENCY,partial (134),partial (133),count,81 of 215 components
+fledge/ort-spdx-checkout,NTIA-SUPPLIER-NAME,partial (25),partial (24),count,190 of 215 components
+fledge/ort-spdx-checkout,NTIA-UNIQUE-ID,partial (11),partial (10),count,204 of 215 components
+fledge/ort-spdx-checkout,Q-NOT-IN-GRAPH,info (134),info (133),count,components that take no part in the dependency graph
+fledge/ort-spdx-directory,C-DANGLING-DEP,error (4),error (1),count,relationships hold references that resolve to no element they may reference
+fledge/ort-spdx-directory,CISA-AUTHOR,missing (1),missing (1),no,
+fledge/ort-spdx-directory,CISA-AUTHOR-SIGNATURE,not expressible (1),not expressible (1),no,
+fledge/ort-spdx-directory,CISA-COMPONENT-VERSION,partial (8),partial (7),count,207 of 215 components
+fledge/ort-spdx-directory,CISA-DEPENDENCY,partial (134),partial (133),count,81 of 215 components
+fledge/ort-spdx-directory,CISA-GENERATION-CONTEXT,not expressible (1),not expressible (1),no,
+fledge/ort-spdx-directory,CISA-HASH-ALGORITHM,partial (64),partial (63),count,151 of 215 components
+fledge/ort-spdx-directory,CISA-HASH-VALUE,partial (64),partial (63),count,151 of 215 components
+fledge/ort-spdx-directory,CISA-IDENTIFIERS,partial (11),partial (10),count,204 of 215 components
+fledge/ort-spdx-directory,CISA-LICENSE,partial (39),partial (38),count,176 of 215 components; 39 NOASSERTION
+fledge/ort-spdx-directory,CISA-PRODUCER,partial (25),partial (24),count,190 of 215 components
+fledge/ort-spdx-directory,CISA-SBOM-VERSION,not expressible (1),not expressible (1),no,
+fledge/ort-spdx-directory,NTIA-AUTHOR,missing (1),missing (1),no,
+fledge/ort-spdx-directory,NTIA-COMPONENT-VERSION,partial (8),partial (7),count,207 of 215 components
+fledge/ort-spdx-directory,NTIA-DEPENDENCY,partial (134),partial (133),count,81 of 215 components
+fledge/ort-spdx-directory,NTIA-SUPPLIER-NAME,partial (25),partial (24),count,190 of 215 components
+fledge/ort-spdx-directory,NTIA-UNIQUE-ID,partial (11),partial (10),count,204 of 215 components
+fledge/ort-spdx-directory,Q-NOT-IN-GRAPH,info (134),info (133),count,components that take no part in the dependency graph
+fledge/scancodeio-cyclonedx-archive,CISA-AUTHOR,missing (1),missing (1),no,
+fledge/scancodeio-cyclonedx-archive,CISA-AUTHOR-SIGNATURE,missing (1),missing (1),no,
+fledge/scancodeio-cyclonedx-archive,CISA-COMPONENT-VERSION,partial (1),not reported,result,2 of 3 components
+fledge/scancodeio-cyclonedx-archive,CISA-GENERATION-CONTEXT,missing (1),missing (1),no,
+fledge/scancodeio-cyclonedx-archive,CISA-HASH-ALGORITHM,missing (3),missing (2),count,0 of 3 components
+fledge/scancodeio-cyclonedx-archive,CISA-HASH-VALUE,missing (3),missing (2),count,0 of 3 components
+fledge/scancodeio-cyclonedx-archive,CISA-IDENTIFIERS,partial (1),not reported,result,2 of 3 components
+fledge/scancodeio-cyclonedx-archive,CISA-LICENSE,partial (1),not reported,result,2 of 3 components
+fledge/scancodeio-cyclonedx-archive,CISA-PRODUCER,missing (3),missing (2),count,0 of 3 components
+fledge/scancodeio-cyclonedx-archive,NTIA-AUTHOR,missing (1),missing (1),no,
+fledge/scancodeio-cyclonedx-archive,NTIA-COMPONENT-VERSION,partial (1),not reported,result,2 of 3 components
+fledge/scancodeio-cyclonedx-archive,NTIA-SUPPLIER-NAME,missing (3),missing (2),count,0 of 3 components
+fledge/scancodeio-cyclonedx-archive,NTIA-UNIQUE-ID,partial (1),not reported,result,2 of 3 components
+fledge/scancodeio-spdx-archive,CISA-AUTHOR,missing (1),missing (1),no,
+fledge/scancodeio-spdx-archive,CISA-AUTHOR-SIGNATURE,not expressible (1),not expressible (1),no,
+fledge/scancodeio-spdx-archive,CISA-COMPONENT-VERSION,partial (3),partial (2),count,63 of 66 components
+fledge/scancodeio-spdx-archive,CISA-GENERATION-CONTEXT,not expressible (1),not expressible (1),no,
+fledge/scancodeio-spdx-archive,CISA-HASH-ALGORITHM,missing (66),missing (65),count,0 of 66 components
+fledge/scancodeio-spdx-archive,CISA-HASH-VALUE,missing (66),missing (65),count,0 of 66 components
+fledge/scancodeio-spdx-archive,CISA-IDENTIFIERS,partial (1),not reported,result,65 of 66 components
+fledge/scancodeio-spdx-archive,CISA-LICENSE,partial (64),partial (63),count,2 of 66 components; 64 NOASSERTION
+fledge/scancodeio-spdx-archive,CISA-PRODUCER,missing (66),missing (65),count,0 of 66 components
+fledge/scancodeio-spdx-archive,CISA-SBOM-VERSION,not expressible (1),not expressible (1),no,
+fledge/scancodeio-spdx-archive,CISA-TIMESTAMP,malformed (1),not reported,result,2026-11-17T18:40:31+00:00
+fledge/scancodeio-spdx-archive,FMT-TIMESTAMP,error (1),not reported,result,the timestamp is not a valid date and time in the form the format requires
+fledge/scancodeio-spdx-archive,NTIA-AUTHOR,missing (1),missing (1),no,
+fledge/scancodeio-spdx-archive,NTIA-COMPONENT-VERSION,partial (3),partial (2),count,63 of 66 components
+fledge/scancodeio-spdx-archive,NTIA-SUPPLIER-NAME,missing (66),missing (65),count,0 of 66 components
+fledge/scancodeio-spdx-archive,NTIA-TIMESTAMP,malformed (1),not reported,result,2026-11-17T18:40:31+00:00
+fledge/scancodeio-spdx-archive,NTIA-UNIQUE-ID,partial (1),not reported,result,65 of 66 components
+ocre-runtime/ort-cyclonedx-archive,CISA-AUTHOR,missing (1),missing (1),no,
+ocre-runtime/ort-cyclonedx-archive,CISA-AUTHOR-SIGNATURE,missing (1),missing (1),no,
+ocre-runtime/ort-cyclonedx-archive,CISA-COMPONENT-VERSION,partial (10),partial (10),no,2 of 12 components
+ocre-runtime/ort-cyclonedx-archive,CISA-DEPENDENCY,missing (12),missing (11),count,0 of 12 components
+ocre-runtime/ort-cyclonedx-archive,CISA-GENERATION-CONTEXT,missing (1),missing (1),no,
+ocre-runtime/ort-cyclonedx-archive,CISA-HASH-ALGORITHM,missing (12),missing (11),count,0 of 12 components
+ocre-runtime/ort-cyclonedx-archive,CISA-HASH-VALUE,missing (12),missing (11),count,0 of 12 components
+ocre-runtime/ort-cyclonedx-archive,CISA-IDENTIFIERS,partial (1),not reported,result,11 of 12 components
+ocre-runtime/ort-cyclonedx-archive,CISA-LICENSE,missing (12),missing (11),count,0 of 12 components
+ocre-runtime/ort-cyclonedx-archive,CISA-PRODUCER,missing (12),missing (11),count,0 of 12 components
+ocre-runtime/ort-cyclonedx-archive,NTIA-AUTHOR,missing (1),missing (1),no,
+ocre-runtime/ort-cyclonedx-archive,NTIA-COMPONENT-VERSION,partial (10),partial (10),no,2 of 12 components
+ocre-runtime/ort-cyclonedx-archive,NTIA-DEPENDENCY,missing (12),missing (11),count,0 of 12 components
+ocre-runtime/ort-cyclonedx-archive,NTIA-SUPPLIER-NAME,missing (12),missing (11),count,0 of 12 components
+ocre-runtime/ort-cyclonedx-archive,NTIA-UNIQUE-ID,partial (1),not reported,result,11 of 12 components
+ocre-runtime/ort-cyclonedx-checkout,CISA-AUTHOR,missing (1),missing (1),no,
+ocre-runtime/ort-cyclonedx-checkout,CISA-AUTHOR-SIGNATURE,missing (1),missing (1),no,
+ocre-runtime/ort-cyclonedx-checkout,CISA-COMPONENT-VERSION,partial (10),partial (10),no,2 of 12 components
+ocre-runtime/ort-cyclonedx-checkout,CISA-DEPENDENCY,missing (12),missing (11),count,0 of 12 components
+ocre-runtime/ort-cyclonedx-checkout,CISA-GENERATION-CONTEXT,missing (1),missing (1),no,
+ocre-runtime/ort-cyclonedx-checkout,CISA-HASH-ALGORITHM,missing (12),missing (11),count,0 of 12 components
+ocre-runtime/ort-cyclonedx-checkout,CISA-HASH-VALUE,missing (12),missing (11),count,0 of 12 components
+ocre-runtime/ort-cyclonedx-checkout,CISA-IDENTIFIERS,partial (1),not reported,result,11 of 12 components
+ocre-runtime/ort-cyclonedx-checkout,CISA-LICENSE,missing (12),missing (11),count,0 of 12 components
+ocre-runtime/ort-cyclonedx-checkout,CISA-PRODUCER,missing (12),missing (11),count,0 of 12 components
+ocre-runtime/ort-cyclonedx-checkout,NTIA-AUTHOR,missing (1),missing (1),no,
+ocre-runtime/ort-cyclonedx-checkout,NTIA-COMPONENT-VERSION,partial (10),partial (10),no,2 of 12 components
+ocre-runtime/ort-cyclonedx-checkout,NTIA-DEPENDENCY,missing (12),missing (11),count,0 of 12 components
+ocre-runtime/ort-cyclonedx-checkout,NTIA-SUPPLIER-NAME,missing (12),missing (11),count,0 of 12 components
+ocre-runtime/ort-cyclonedx-checkout,NTIA-UNIQUE-ID,partial (1),not reported,result,11 of 12 components
+ocre-runtime/ort-spdx-archive,CISA-AUTHOR,missing (1),missing (1),no,
+ocre-runtime/ort-spdx-archive,CISA-AUTHOR-SIGNATURE,not expressible (1),not expressible (1),no,
+ocre-runtime/ort-spdx-archive,CISA-COMPONENT-VERSION,partial (10),partial (9),count,1 of 11 components
+ocre-runtime/ort-spdx-archive,CISA-DEPENDENCY,missing (11),missing (10),count,0 of 11 components
+ocre-runtime/ort-spdx-archive,CISA-GENERATION-CONTEXT,not expressible (1),not expressible (1),no,
+ocre-runtime/ort-spdx-archive,CISA-HASH-ALGORITHM,missing (11),missing (10),count,0 of 11 components
+ocre-runtime/ort-spdx-archive,CISA-HASH-VALUE,missing (11),missing (10),count,0 of 11 components
+ocre-runtime/ort-spdx-archive,CISA-IDENTIFIERS,missing (11),missing (10),count,0 of 11 components
+ocre-runtime/ort-spdx-archive,CISA-LICENSE,unspecified (11),unspecified (10),count,0 of 11 components; 11 NOASSERTION
+ocre-runtime/ort-spdx-archive,CISA-PRODUCER,missing (11),missing (10),count,0 of 11 components
+ocre-runtime/ort-spdx-archive,CISA-SBOM-VERSION,not expressible (1),not expressible (1),no,
+ocre-runtime/ort-spdx-archive,NTIA-AUTHOR,missing (1),missing (1),no,
+ocre-runtime/ort-spdx-archive,NTIA-COMPONENT-VERSION,partial (10),partial (9),count,1 of 11 components
+ocre-runtime/ort-spdx-archive,NTIA-DEPENDENCY,missing (11),missing (10),count,0 of 11 components
+ocre-runtime/ort-spdx-archive,NTIA-SUPPLIER-NAME,missing (11),missing (10),count,0 of 11 components
+ocre-runtime/ort-spdx-archive,NTIA-UNIQUE-ID,missing (11),missing (10),count,0 of 11 components
+ocre-runtime/ort-spdx-checkout,CISA-AUTHOR,missing (1),missing (1),no,
+ocre-runtime/ort-spdx-checkout,CISA-AUTHOR-SIGNATURE,not expressible (1),not expressible (1),no,
+ocre-runtime/ort-spdx-checkout,CISA-COMPONENT-VERSION,partial (10),partial (9),count,1 of 11 components
+ocre-runtime/ort-spdx-checkout,CISA-DEPENDENCY,missing (11),missing (10),count,0 of 11 components
+ocre-runtime/ort-spdx-checkout,CISA-GENERATION-CONTEXT,not expressible (1),not expressible (1),no,
+ocre-runtime/ort-spdx-checkout,CISA-HASH-ALGORITHM,missing (11),missing (10),count,0 of 11 components
+ocre-runtime/ort-spdx-checkout,CISA-HASH-VALUE,missing (11),missing (10),count,0 of 11 components
+ocre-runtime/ort-spdx-checkout,CISA-IDENTIFIERS,missing (11),missing (10),count,0 of 11 components
+ocre-runtime/ort-spdx-checkout,CISA-LICENSE,unspecified (11),unspecified (10),count,0 of 11 components; 11 NOASSERTION
+ocre-runtime/ort-spdx-checkout,CISA-PRODUCER,missing (11),missing (10),count,0 of 11 components
+ocre-runtime/ort-spdx-checkout,CISA-SBOM-VERSION,not expressible (1),not expressible (1),no,
+ocre-runtime/ort-spdx-checkout,NTIA-AUTHOR,missing (1),missing (1),no,
+ocre-runtime/ort-spdx-checkout,NTIA-COMPONENT-VERSION,partial (10),partial (9),count,1 of 11 components
+ocre-runtime/ort-spdx-checkout,NTIA-DEPENDENCY,missing (11),missing (10),count,0 of 11 components
+ocre-runtime/ort-spdx-checkout,NTIA-SUPPLIER-NAME,missing (11),missing (10),count,0 of 11 components
+ocre-runtime/ort-spdx-checkout,NTIA-UNIQUE-ID,missing (11),missing (10),count,0 of 11 components
+ocre-runtime/scancodeio-cyclonedx-archive,CISA-AUTHOR,missing (1),missing (1),no,
+ocre-runtime/scancodeio-cyclonedx-archive,CISA-AUTHOR-SIGNATURE,missing (1),missing (1),no,
+ocre-runtime/scancodeio-cyclonedx-archive,CISA-COMPONENT-NAME,no components (0),no components (0),no,1 of 1 components
+ocre-runtime/scancodeio-cyclonedx-archive,CISA-COMPONENT-VERSION,no components (0),no components (0),no,0 of 1 components
+ocre-runtime/scancodeio-cyclonedx-archive,CISA-DEPENDENCY,no components (0),no components (0),no,1 of 1 components
+ocre-runtime/scancodeio-cyclonedx-archive,CISA-GENERATION-CONTEXT,missing (1),missing (1),no,
+ocre-runtime/scancodeio-cyclonedx-archive,CISA-HASH-ALGORITHM,no components (0),no components (0),no,0 of 1 components
+ocre-runtime/scancodeio-cyclonedx-archive,CISA-HASH-VALUE,no components (0),no components (0),no,0 of 1 components
+ocre-runtime/scancodeio-cyclonedx-archive,CISA-IDENTIFIERS,no components (0),no components (0),no,0 of 1 components
+ocre-runtime/scancodeio-cyclonedx-archive,CISA-LICENSE,no components (0),no components (0),no,0 of 1 components
+ocre-runtime/scancodeio-cyclonedx-archive,CISA-PRODUCER,no components (0),no components (0),no,0 of 1 components
+ocre-runtime/scancodeio-cyclonedx-archive,NTIA-AUTHOR,missing (1),missing (1),no,
+ocre-runtime/scancodeio-cyclonedx-archive,NTIA-COMPONENT-NAME,no components (0),no components (0),no,1 of 1 components
+ocre-runtime/scancodeio-cyclonedx-archive,NTIA-COMPONENT-VERSION,no components (0),no components (0),no,0 of 1 components
+ocre-runtime/scancodeio-cyclonedx-archive,NTIA-DEPENDENCY,no components (0),no components (0),no,1 of 1 components
+ocre-runtime/scancodeio-cyclonedx-archive,NTIA-SUPPLIER-NAME,no components (0),no components (0),no,0 of 1 components
+ocre-runtime/scancodeio-cyclonedx-archive,NTIA-UNIQUE-ID,no components (0),no components (0),no,0 of 1 components
+ocre-runtime/scancodeio-spdx-archive,CISA-AUTHOR,missing (1),missing (1),no,
+ocre-runtime/scancodeio-spdx-archive,CISA-AUTHOR-SIGNATURE,not expressible (1),not expressible (1),no,
+ocre-runtime/scancodeio-spdx-archive,CISA-COMPONENT-NAME,no components (0),no components (0),no,1 of 1 components
+ocre-runtime/scancodeio-spdx-archive,CISA-COMPONENT-VERSION,no components (0),no components (0),no,0 of 1 components
+ocre-runtime/scancodeio-spdx-archive,CISA-DEPENDENCY,no components (0),no components (0),no,0 of 1 components
+ocre-runtime/scancodeio-spdx-archive,CISA-GENERATION-CONTEXT,not expressible (1),not expressible (1),no,
+ocre-runtime/scancodeio-spdx-archive,CISA-HASH-ALGORITHM,no components (0),no components (0),no,0 of 1 components
+ocre-runtime/scancodeio-spdx-archive,CISA-HASH-VALUE,no components (0),no components (0),no,0 of 1 components
+ocre-runtime/scancodeio-spdx-archive,CISA-IDENTIFIERS,no components (0),no components (0),no,0 of 1 components
+ocre-runtime/scancodeio-spdx-archive,CISA-LICENSE,no components (0),no components (0),no,0 of 1 components; 1 NOASSERTION
+ocre-runtime/scancodeio-spdx-archive,CISA-PRODUCER,no components (0),no components (0),no,0 of 1 components
+ocre-runtime/scancodeio-spdx-archive,CISA-SBOM-VERSION,not expressible (1),not expressible (1),no,
+ocre-runtime/scancodeio-spdx-archive,CISA-TIMESTAMP,malformed (1),not reported,result,2026-11-17T18:44:23+00:00
+ocre-runtime/scancodeio-spdx-archive,FMT-TIMESTAMP,error (1),not reported,result,the timestamp is not a valid date and time in the form the format requires
+ocre-runtime/scancodeio-spdx-archive,NTIA-AUTHOR,missing (1),missing (1),no,
+ocre-runtime/scancodeio-spdx-archive,NTIA-COMPONENT-NAME,no components (0),no components (0),no,1 of 1 components
+ocre-runtime/scancodeio-spdx-archive,NTIA-COMPONENT-VERSION,no components (0),no components (0),no,0 of 1 components
+ocre-runtime/scancodeio-spdx-archive,NTIA-DEPENDENCY,no components (0),no components (0),no,0 of 1 components
+ocre-runtime/scancodeio-spdx-archive,NTIA-SUPPLIER-NAME,no components (0),no components (0),no,0 of 1 components
+ocre-runtime/scancodeio-spdx-archive,NTIA-TIMESTAMP,malformed (1),not reported,result,2026-11-17T18:44:23+00:00
+ocre-runtime/scancodeio-spdx-archive,NTIA-UNIQUE-ID,no components (0),no components (0),no,0 of 1 components
+openleadr-rs/ort-cyclonedx-archive,C-DANGLING-DEP,error (8),error (3),count,relationships hold references that resolve to no element they may reference
+openleadr-rs/ort-cyclonedx-archive,CISA-AUTHOR,missing (1),missing (1),no,
+openleadr-rs/ort-cyclonedx-archive,CISA-AUTHOR-SIGNATURE,missing (1),missing (1),no,
+openleadr-rs/ort-cyclonedx-archive,CISA-COMPONENT-VERSION,partial (3),partial (3),no,386 of 389 components
+openleadr-rs/ort-cyclonedx-archive,CISA-DEPENDENCY,partial (7),partial (7),no,382 of 389 components
+openleadr-rs/ort-cyclonedx-archive,CISA-GENERATION-CONTEXT,missing (1),missing (1),no,
+openleadr-rs/ort-cyclonedx-archive,CISA-HASH-ALGORITHM,partial (8),partial (7),count,381 of 389 components
+openleadr-rs/ort-cyclonedx-archive,CISA-HASH-VALUE,partial (8),partial (7),count,381 of 389 components
+openleadr-rs/ort-cyclonedx-archive,CISA-IDENTIFIERS,partial (1),not reported,result,388 of 389 components
+openleadr-rs/ort-cyclonedx-archive,CISA-LICENSE,partial (4),partial (4),no,385 of 389 components
+openleadr-rs/ort-cyclonedx-archive,CISA-PRODUCER,missing (389),missing (388),count,0 of 389 components
+openleadr-rs/ort-cyclonedx-archive,NTIA-AUTHOR,missing (1),missing (1),no,
+openleadr-rs/ort-cyclonedx-archive,NTIA-COMPONENT-VERSION,partial (3),partial (3),no,386 of 389 components
+openleadr-rs/ort-cyclonedx-archive,NTIA-DEPENDENCY,partial (7),partial (7),no,382 of 389 components
+openleadr-rs/ort-cyclonedx-archive,NTIA-SUPPLIER-NAME,missing (389),missing (388),count,0 of 389 components
+openleadr-rs/ort-cyclonedx-archive,NTIA-UNIQUE-ID,partial (1),not reported,result,388 of 389 components
+openleadr-rs/ort-cyclonedx-archive,Q-NOT-IN-GRAPH,info (7),info (7),no,components that take no part in the dependency graph
+openleadr-rs/ort-cyclonedx-checkout,C-DANGLING-DEP,error (8),error (3),count,relationships hold references that resolve to no element they may reference
+openleadr-rs/ort-cyclonedx-checkout,CISA-AUTHOR,missing (1),missing (1),no,
+openleadr-rs/ort-cyclonedx-checkout,CISA-AUTHOR-SIGNATURE,missing (1),missing (1),no,
+openleadr-rs/ort-cyclonedx-checkout,CISA-COMPONENT-VERSION,partial (3),partial (3),no,386 of 389 components
+openleadr-rs/ort-cyclonedx-checkout,CISA-DEPENDENCY,partial (7),partial (7),no,382 of 389 components
+openleadr-rs/ort-cyclonedx-checkout,CISA-GENERATION-CONTEXT,missing (1),missing (1),no,
+openleadr-rs/ort-cyclonedx-checkout,CISA-HASH-ALGORITHM,partial (8),partial (7),count,381 of 389 components
+openleadr-rs/ort-cyclonedx-checkout,CISA-HASH-VALUE,partial (8),partial (7),count,381 of 389 components
+openleadr-rs/ort-cyclonedx-checkout,CISA-IDENTIFIERS,partial (1),not reported,result,388 of 389 components
+openleadr-rs/ort-cyclonedx-checkout,CISA-LICENSE,partial (4),partial (4),no,385 of 389 components
+openleadr-rs/ort-cyclonedx-checkout,CISA-PRODUCER,missing (389),missing (388),count,0 of 389 components
+openleadr-rs/ort-cyclonedx-checkout,NTIA-AUTHOR,missing (1),missing (1),no,
+openleadr-rs/ort-cyclonedx-checkout,NTIA-COMPONENT-VERSION,partial (3),partial (3),no,386 of 389 components
+openleadr-rs/ort-cyclonedx-checkout,NTIA-DEPENDENCY,partial (7),partial (7),no,382 of 389 components
+openleadr-rs/ort-cyclonedx-checkout,NTIA-SUPPLIER-NAME,missing (389),missing (388),count,0 of 389 components
+openleadr-rs/ort-cyclonedx-checkout,NTIA-UNIQUE-ID,partial (1),not reported,result,388 of 389 components
+openleadr-rs/ort-cyclonedx-checkout,Q-NOT-IN-GRAPH,info (7),info (7),no,components that take no part in the dependency graph
+openleadr-rs/ort-spdx-archive,C-DANGLING-DEP,error (110),error (3),count,relationships hold references that resolve to no element they may reference
+openleadr-rs/ort-spdx-archive,CISA-AUTHOR,missing (1),missing (1),no,
+openleadr-rs/ort-spdx-archive,CISA-AUTHOR-SIGNATURE,not expressible (1),not expressible (1),no,
+openleadr-rs/ort-spdx-archive,CISA-COMPONENT-VERSION,partial (3),partial (3),no,1147 of 1150 components
+openleadr-rs/ort-spdx-archive,CISA-DEPENDENCY,partial (766),partial (766),no,384 of 1150 components
+openleadr-rs/ort-spdx-archive,CISA-GENERATION-CONTEXT,not expressible (1),not expressible (1),no,
+openleadr-rs/ort-spdx-archive,CISA-HASH-ALGORITHM,partial (769),partial (768),count,381 of 1150 components
+openleadr-rs/ort-spdx-archive,CISA-HASH-VALUE,partial (769),partial (768),count,381 of 1150 components
+openleadr-rs/ort-spdx-archive,CISA-IDENTIFIERS,partial (7),partial (6),count,1143 of 1150 components
+openleadr-rs/ort-spdx-archive,CISA-LICENSE,partial (4),partial (4),no,1146 of 1150 components; 4 NOASSERTION
+openleadr-rs/ort-spdx-archive,CISA-PRODUCER,partial (217),partial (216),count,933 of 1150 components
+openleadr-rs/ort-spdx-archive,CISA-SBOM-VERSION,not expressible (1),not expressible (1),no,
+openleadr-rs/ort-spdx-archive,NTIA-AUTHOR,missing (1),missing (1),no,
+openleadr-rs/ort-spdx-archive,NTIA-COMPONENT-VERSION,partial (3),partial (3),no,1147 of 1150 components
+openleadr-rs/ort-spdx-archive,NTIA-DEPENDENCY,partial (766),partial (766),no,384 of 1150 components
+openleadr-rs/ort-spdx-archive,NTIA-SUPPLIER-NAME,partial (217),partial (216),count,933 of 1150 components
+openleadr-rs/ort-spdx-archive,NTIA-UNIQUE-ID,partial (7),partial (6),count,1143 of 1150 components
+openleadr-rs/ort-spdx-archive,Q-NOT-IN-GRAPH,info (766),info (766),no,components that take no part in the dependency graph
+openleadr-rs/ort-spdx-checkout,C-DANGLING-DEP,error (110),error (3),count,relationships hold references that resolve to no element they may reference
+openleadr-rs/ort-spdx-checkout,CISA-AUTHOR,missing (1),missing (1),no,
+openleadr-rs/ort-spdx-checkout,CISA-AUTHOR-SIGNATURE,not expressible (1),not expressible (1),no,
+openleadr-rs/ort-spdx-checkout,CISA-COMPONENT-VERSION,partial (3),partial (3),no,1147 of 1150 components
+openleadr-rs/ort-spdx-checkout,CISA-DEPENDENCY,partial (766),partial (766),no,384 of 1150 components
+openleadr-rs/ort-spdx-checkout,CISA-GENERATION-CONTEXT,not expressible (1),not expressible (1),no,
+openleadr-rs/ort-spdx-checkout,CISA-HASH-ALGORITHM,partial (769),partial (768),count,381 of 1150 components
+openleadr-rs/ort-spdx-checkout,CISA-HASH-VALUE,partial (769),partial (768),count,381 of 1150 components
+openleadr-rs/ort-spdx-checkout,CISA-IDENTIFIERS,partial (7),partial (6),count,1143 of 1150 components
+openleadr-rs/ort-spdx-checkout,CISA-LICENSE,partial (4),partial (4),no,1146 of 1150 components; 4 NOASSERTION
+openleadr-rs/ort-spdx-checkout,CISA-PRODUCER,partial (217),partial (216),count,933 of 1150 components
+openleadr-rs/ort-spdx-checkout,CISA-SBOM-VERSION,not expressible (1),not expressible (1),no,
+openleadr-rs/ort-spdx-checkout,NTIA-AUTHOR,missing (1),missing (1),no,
+openleadr-rs/ort-spdx-checkout,NTIA-COMPONENT-VERSION,partial (3),partial (3),no,1147 of 1150 components
+openleadr-rs/ort-spdx-checkout,NTIA-DEPENDENCY,partial (766),partial (766),no,384 of 1150 components
+openleadr-rs/ort-spdx-checkout,NTIA-SUPPLIER-NAME,partial (217),partial (216),count,933 of 1150 components
+openleadr-rs/ort-spdx-checkout,NTIA-UNIQUE-ID,partial (7),partial (6),count,1143 of 1150 components
+openleadr-rs/ort-spdx-checkout,Q-NOT-IN-GRAPH,info (766),info (766),no,components that take no part in the dependency graph
+openleadr-rs/scancodeio-cyclonedx-archive,CISA-AUTHOR,missing (1),missing (1),no,
+openleadr-rs/scancodeio-cyclonedx-archive,CISA-AUTHOR-SIGNATURE,missing (1),missing (1),no,
+openleadr-rs/scancodeio-cyclonedx-archive,CISA-COMPONENT-VERSION,missing (4),missing (3),count,0 of 4 components
+openleadr-rs/scancodeio-cyclonedx-archive,CISA-GENERATION-CONTEXT,missing (1),missing (1),no,
+openleadr-rs/scancodeio-cyclonedx-archive,CISA-HASH-ALGORITHM,missing (4),missing (3),count,0 of 4 components
+openleadr-rs/scancodeio-cyclonedx-archive,CISA-HASH-VALUE,missing (4),missing (3),count,0 of 4 components
+openleadr-rs/scancodeio-cyclonedx-archive,CISA-IDENTIFIERS,partial (1),not reported,result,3 of 4 components
+openleadr-rs/scancodeio-cyclonedx-archive,CISA-LICENSE,missing (4),missing (3),count,0 of 4 components
+openleadr-rs/scancodeio-cyclonedx-archive,CISA-PRODUCER,missing (4),missing (3),count,0 of 4 components
+openleadr-rs/scancodeio-cyclonedx-archive,NTIA-AUTHOR,missing (1),missing (1),no,
+openleadr-rs/scancodeio-cyclonedx-archive,NTIA-COMPONENT-VERSION,missing (4),missing (3),count,0 of 4 components
+openleadr-rs/scancodeio-cyclonedx-archive,NTIA-SUPPLIER-NAME,missing (4),missing (3),count,0 of 4 components
+openleadr-rs/scancodeio-cyclonedx-archive,NTIA-UNIQUE-ID,partial (1),not reported,result,3 of 4 components
+openleadr-rs/scancodeio-spdx-archive,CISA-AUTHOR,missing (1),missing (1),no,
+openleadr-rs/scancodeio-spdx-archive,CISA-AUTHOR-SIGNATURE,not expressible (1),not expressible (1),no,
+openleadr-rs/scancodeio-spdx-archive,CISA-COMPONENT-VERSION,partial (123),partial (122),count,417 of 540 components
+openleadr-rs/scancodeio-spdx-archive,CISA-GENERATION-CONTEXT,not expressible (1),not expressible (1),no,
+openleadr-rs/scancodeio-spdx-archive,CISA-HASH-ALGORITHM,missing (540),missing (539),count,0 of 540 components
+openleadr-rs/scancodeio-spdx-archive,CISA-HASH-VALUE,missing (540),missing (539),count,0 of 540 components
+openleadr-rs/scancodeio-spdx-archive,CISA-IDENTIFIERS,partial (1),not reported,result,539 of 540 components
+openleadr-rs/scancodeio-spdx-archive,CISA-LICENSE,unspecified (540),unspecified (539),count,0 of 540 components; 540 NOASSERTION
+openleadr-rs/scancodeio-spdx-archive,CISA-PRODUCER,missing (540),missing (539),count,0 of 540 components
+openleadr-rs/scancodeio-spdx-archive,CISA-SBOM-VERSION,not expressible (1),not expressible (1),no,
+openleadr-rs/scancodeio-spdx-archive,CISA-TIMESTAMP,malformed (1),not reported,result,2026-11-17T18:49:32+00:00
+openleadr-rs/scancodeio-spdx-archive,FMT-TIMESTAMP,error (1),not reported,result,the timestamp is not a valid date and time in the form the format requires
+openleadr-rs/scancodeio-spdx-archive,NTIA-AUTHOR,missing (1),missing (1),no,
+openleadr-rs/scancodeio-spdx-archive,NTIA-COMPONENT-VERSION,partial (123),partial (122),count,417 of 540 components
+openleadr-rs/scancodeio-spdx-archive,NTIA-SUPPLIER-NAME,missing (540),missing (539),count,0 of 540 components
+openleadr-rs/scancodeio-spdx-archive,NTIA-TIMESTAMP,malformed (1),not reported,result,2026-11-17T18:49:32+00:00
+openleadr-rs/scancodeio-spdx-archive,NTIA-UNIQUE-ID,partial (1),not reported,result,539 of 540 components
+client-sdk-fidoiot/cdxgen-12.8.6-cyclonedx,C-RESTATED-REF,suspicious (2),not reported,result,one element is written at several places with the same reference
+client-sdk-fidoiot/cdxgen-12.8.6-cyclonedx,CISA-AUTHOR-SIGNATURE,missing (1),missing (1),no,
+client-sdk-fidoiot/cdxgen-12.8.6-cyclonedx,CISA-DEPENDENCY,missing (3),missing (3),no,0 of 3 components
+client-sdk-fidoiot/cdxgen-12.8.6-cyclonedx,CISA-HASH-ALGORITHM,missing (3),missing (3),no,0 of 3 components
+client-sdk-fidoiot/cdxgen-12.8.6-cyclonedx,CISA-HASH-VALUE,missing (3),missing (3),no,0 of 3 components
+client-sdk-fidoiot/cdxgen-12.8.6-cyclonedx,CISA-LICENSE,missing (3),missing (3),no,0 of 3 components
+client-sdk-fidoiot/cdxgen-12.8.6-cyclonedx,CISA-PRODUCER,missing (3),missing (3),no,0 of 3 components
+client-sdk-fidoiot/cdxgen-12.8.6-cyclonedx,NTIA-DEPENDENCY,missing (3),missing (3),no,0 of 3 components
+client-sdk-fidoiot/cdxgen-12.8.6-cyclonedx,NTIA-SUPPLIER-NAME,missing (3),missing (3),no,0 of 3 components
+client-sdk-fidoiot/cdxgen-12.8.6-cyclonedx,Q-DEFAULT-AUTHOR,suspicious (1),suspicious (1),no,"SBOM author is the generator's default value (OWASP Foundation), not the party that produced this SBOM"
+client-sdk-fidoiot/cdxgen-13.8.0-cyclonedx,C-RESTATED-REF,suspicious (2),not reported,result,one element is written at several places with the same reference
+client-sdk-fidoiot/cdxgen-13.8.0-cyclonedx,CISA-AUTHOR-SIGNATURE,missing (1),missing (1),no,
+client-sdk-fidoiot/cdxgen-13.8.0-cyclonedx,CISA-DEPENDENCY,missing (3),missing (3),no,0 of 3 components
+client-sdk-fidoiot/cdxgen-13.8.0-cyclonedx,CISA-HASH-ALGORITHM,missing (3),missing (3),no,0 of 3 components
+client-sdk-fidoiot/cdxgen-13.8.0-cyclonedx,CISA-HASH-VALUE,missing (3),missing (3),no,0 of 3 components
+client-sdk-fidoiot/cdxgen-13.8.0-cyclonedx,CISA-LICENSE,missing (3),missing (3),no,0 of 3 components
+client-sdk-fidoiot/cdxgen-13.8.0-cyclonedx,CISA-PRODUCER,missing (3),missing (3),no,0 of 3 components
+client-sdk-fidoiot/cdxgen-13.8.0-cyclonedx,CISA-TOOL-VERSION,missing (1),missing (1),no,no version for: pnpm
+client-sdk-fidoiot/cdxgen-13.8.0-cyclonedx,NTIA-DEPENDENCY,missing (3),missing (3),no,0 of 3 components
+client-sdk-fidoiot/cdxgen-13.8.0-cyclonedx,NTIA-SUPPLIER-NAME,missing (3),missing (3),no,0 of 3 components
+client-sdk-fidoiot/cdxgen-13.8.0-cyclonedx,Q-DEFAULT-AUTHOR,suspicious (1),suspicious (1),no,"SBOM author is the generator's default value (OWASP Foundation), not the party that produced this SBOM"
+client-sdk-fidoiot/syft-1.57.1-cyclonedx,CISA-AUTHOR,missing (1),missing (1),no,
+client-sdk-fidoiot/syft-1.57.1-cyclonedx,CISA-AUTHOR-SIGNATURE,missing (1),missing (1),no,
+client-sdk-fidoiot/syft-1.57.1-cyclonedx,CISA-COMPONENT-VERSION,partial (2),partial (1),count,3 of 5 components
+client-sdk-fidoiot/syft-1.57.1-cyclonedx,CISA-DEPENDENCY,missing (5),missing (4),count,0 of 5 components
+client-sdk-fidoiot/syft-1.57.1-cyclonedx,CISA-GENERATION-CONTEXT,missing (1),missing (1),no,
+client-sdk-fidoiot/syft-1.57.1-cyclonedx,CISA-HASH-ALGORITHM,partial (4),partial (3),count,1 of 5 components
+client-sdk-fidoiot/syft-1.57.1-cyclonedx,CISA-HASH-VALUE,partial (4),partial (3),count,1 of 5 components
+client-sdk-fidoiot/syft-1.57.1-cyclonedx,CISA-IDENTIFIERS,partial (2),partial (1),count,3 of 5 components
+client-sdk-fidoiot/syft-1.57.1-cyclonedx,CISA-LICENSE,missing (5),missing (4),count,0 of 5 components
+client-sdk-fidoiot/syft-1.57.1-cyclonedx,CISA-PRODUCER,missing (5),missing (4),count,0 of 5 components
+client-sdk-fidoiot/syft-1.57.1-cyclonedx,NTIA-AUTHOR,missing (1),missing (1),no,
+client-sdk-fidoiot/syft-1.57.1-cyclonedx,NTIA-COMPONENT-VERSION,partial (2),partial (1),count,3 of 5 components
+client-sdk-fidoiot/syft-1.57.1-cyclonedx,NTIA-DEPENDENCY,missing (5),missing (4),count,0 of 5 components
+client-sdk-fidoiot/syft-1.57.1-cyclonedx,NTIA-SUPPLIER-NAME,missing (5),missing (4),count,0 of 5 components
+client-sdk-fidoiot/syft-1.57.1-cyclonedx,NTIA-UNIQUE-ID,partial (2),partial (1),count,3 of 5 components
+client-sdk-fidoiot/syft-1.57.1-cyclonedx,Q-FILE-LEVEL,info (1),info (1),no,file-level entries listed as components
+client-sdk-fidoiot/syft-1.57.1-spdx,CISA-AUTHOR-SIGNATURE,not expressible (1),not expressible (1),no,
+client-sdk-fidoiot/syft-1.57.1-spdx,CISA-COMPONENT-VERSION,partial (1),not reported,result,3 of 4 components
+client-sdk-fidoiot/syft-1.57.1-spdx,CISA-GENERATION-CONTEXT,not expressible (1),not expressible (1),no,
+client-sdk-fidoiot/syft-1.57.1-spdx,CISA-HASH-ALGORITHM,missing (4),missing (3),count,0 of 4 components
+client-sdk-fidoiot/syft-1.57.1-spdx,CISA-HASH-VALUE,missing (4),missing (3),count,0 of 4 components
+client-sdk-fidoiot/syft-1.57.1-spdx,CISA-IDENTIFIERS,partial (1),not reported,result,3 of 4 components
+client-sdk-fidoiot/syft-1.57.1-spdx,CISA-LICENSE,unspecified (4),unspecified (3),count,0 of 4 components; 4 NOASSERTION
+client-sdk-fidoiot/syft-1.57.1-spdx,CISA-PRODUCER,partial (1),not reported,result,3 of 4 components; 1 NOASSERTION
+client-sdk-fidoiot/syft-1.57.1-spdx,CISA-SBOM-VERSION,not expressible (1),not expressible (1),no,
+client-sdk-fidoiot/syft-1.57.1-spdx,NTIA-COMPONENT-VERSION,partial (1),not reported,result,3 of 4 components
+client-sdk-fidoiot/syft-1.57.1-spdx,NTIA-SUPPLIER-NAME,partial (1),not reported,result,3 of 4 components; 1 NOASSERTION
+client-sdk-fidoiot/syft-1.57.1-spdx,NTIA-UNIQUE-ID,partial (1),not reported,result,3 of 4 components
+client-sdk-fidoiot/syft-1.57.1-spdx,Q-DEFAULT-AUTHOR,suspicious (1),suspicious (1),no,"SBOM author is the generator's default value (Anchore, Inc), not the party that produced this SBOM"
+client-sdk-fidoiot/trivy-0.76.2-cyclonedx,CISA-AUTHOR,missing (1),missing (1),no,
+client-sdk-fidoiot/trivy-0.76.2-cyclonedx,CISA-AUTHOR-SIGNATURE,missing (1),missing (1),no,
+client-sdk-fidoiot/trivy-0.76.2-cyclonedx,CISA-COMPONENT-NAME,no components (0),no components (0),no,1 of 1 components
+client-sdk-fidoiot/trivy-0.76.2-cyclonedx,CISA-COMPONENT-VERSION,no components (0),no components (0),no,0 of 1 components
+client-sdk-fidoiot/trivy-0.76.2-cyclonedx,CISA-DEPENDENCY,no components (0),no components (0),no,1 of 1 components
+client-sdk-fidoiot/trivy-0.76.2-cyclonedx,CISA-GENERATION-CONTEXT,missing (1),missing (1),no,
+client-sdk-fidoiot/trivy-0.76.2-cyclonedx,CISA-HASH-ALGORITHM,no components (0),no components (0),no,0 of 1 components
+client-sdk-fidoiot/trivy-0.76.2-cyclonedx,CISA-HASH-VALUE,no components (0),no components (0),no,0 of 1 components
+client-sdk-fidoiot/trivy-0.76.2-cyclonedx,CISA-IDENTIFIERS,no components (0),no components (0),no,0 of 1 components
+client-sdk-fidoiot/trivy-0.76.2-cyclonedx,CISA-LICENSE,no components (0),no components (0),no,0 of 1 components
+client-sdk-fidoiot/trivy-0.76.2-cyclonedx,CISA-PRODUCER,no components (0),no components (0),no,0 of 1 components
+client-sdk-fidoiot/trivy-0.76.2-cyclonedx,NTIA-AUTHOR,missing (1),missing (1),no,
+client-sdk-fidoiot/trivy-0.76.2-cyclonedx,NTIA-COMPONENT-NAME,no components (0),no components (0),no,1 of 1 components
+client-sdk-fidoiot/trivy-0.76.2-cyclonedx,NTIA-COMPONENT-VERSION,no components (0),no components (0),no,0 of 1 components
+client-sdk-fidoiot/trivy-0.76.2-cyclonedx,NTIA-DEPENDENCY,no components (0),no components (0),no,1 of 1 components
+client-sdk-fidoiot/trivy-0.76.2-cyclonedx,NTIA-SUPPLIER-NAME,no components (0),no components (0),no,0 of 1 components
+client-sdk-fidoiot/trivy-0.76.2-cyclonedx,NTIA-UNIQUE-ID,no components (0),no components (0),no,0 of 1 components
+client-sdk-fidoiot/trivy-0.76.2-spdx,CISA-AUTHOR-SIGNATURE,not expressible (1),not expressible (1),no,
+client-sdk-fidoiot/trivy-0.76.2-spdx,CISA-COMPONENT-NAME,no components (0),no components (0),no,1 of 1 components
+client-sdk-fidoiot/trivy-0.76.2-spdx,CISA-COMPONENT-VERSION,no components (0),no components (0),no,0 of 1 components
+client-sdk-fidoiot/trivy-0.76.2-spdx,CISA-DEPENDENCY,no components (0),no components (0),no,0 of 1 components
+client-sdk-fidoiot/trivy-0.76.2-spdx,CISA-GENERATION-CONTEXT,not expressible (1),not expressible (1),no,
+client-sdk-fidoiot/trivy-0.76.2-spdx,CISA-HASH-ALGORITHM,no components (0),no components (0),no,0 of 1 components
+client-sdk-fidoiot/trivy-0.76.2-spdx,CISA-HASH-VALUE,no components (0),no components (0),no,0 of 1 components
+client-sdk-fidoiot/trivy-0.76.2-spdx,CISA-IDENTIFIERS,no components (0),no components (0),no,0 of 1 components
+client-sdk-fidoiot/trivy-0.76.2-spdx,CISA-LICENSE,no components (0),no components (0),no,0 of 1 components; 1 NOASSERTION
+client-sdk-fidoiot/trivy-0.76.2-spdx,CISA-PRODUCER,no components (0),no components (0),no,0 of 1 components
+client-sdk-fidoiot/trivy-0.76.2-spdx,CISA-SBOM-VERSION,not expressible (1),not expressible (1),no,
+client-sdk-fidoiot/trivy-0.76.2-spdx,NTIA-COMPONENT-NAME,no components (0),no components (0),no,1 of 1 components
+client-sdk-fidoiot/trivy-0.76.2-spdx,NTIA-COMPONENT-VERSION,no components (0),no components (0),no,0 of 1 components
+client-sdk-fidoiot/trivy-0.76.2-spdx,NTIA-DEPENDENCY,no components (0),no components (0),no,0 of 1 components
+client-sdk-fidoiot/trivy-0.76.2-spdx,NTIA-SUPPLIER-NAME,no components (0),no components (0),no,0 of 1 components
+client-sdk-fidoiot/trivy-0.76.2-spdx,NTIA-UNIQUE-ID,no components (0),no components (0),no,0 of 1 components
+client-sdk-fidoiot/trivy-0.76.2-spdx,Q-DEFAULT-AUTHOR,suspicious (1),suspicious (1),no,"SBOM author is the generator's default value (aquasecurity), not the party that produced this SBOM"
+device-sdk-c/cdxgen-12.8.6-cyclonedx,C-RESTATED-REF,suspicious (2),not reported,result,one element is written at several places with the same reference
+device-sdk-c/cdxgen-12.8.6-cyclonedx,CISA-AUTHOR-SIGNATURE,missing (1),missing (1),no,
+device-sdk-c/cdxgen-12.8.6-cyclonedx,CISA-COMPONENT-VERSION,partial (1),partial (1),no,2 of 3 components
+device-sdk-c/cdxgen-12.8.6-cyclonedx,CISA-DEPENDENCY,missing (3),missing (3),no,0 of 3 components
+device-sdk-c/cdxgen-12.8.6-cyclonedx,CISA-HASH-ALGORITHM,missing (3),missing (3),no,0 of 3 components
+device-sdk-c/cdxgen-12.8.6-cyclonedx,CISA-HASH-VALUE,missing (3),missing (3),no,0 of 3 components
+device-sdk-c/cdxgen-12.8.6-cyclonedx,CISA-LICENSE,missing (3),missing (3),no,0 of 3 components
+device-sdk-c/cdxgen-12.8.6-cyclonedx,CISA-PRODUCER,missing (3),missing (3),no,0 of 3 components
+device-sdk-c/cdxgen-12.8.6-cyclonedx,NTIA-COMPONENT-VERSION,partial (1),partial (1),no,2 of 3 components
+device-sdk-c/cdxgen-12.8.6-cyclonedx,NTIA-DEPENDENCY,missing (3),missing (3),no,0 of 3 components
+device-sdk-c/cdxgen-12.8.6-cyclonedx,NTIA-SUPPLIER-NAME,missing (3),missing (3),no,0 of 3 components
+device-sdk-c/cdxgen-12.8.6-cyclonedx,Q-DEFAULT-AUTHOR,suspicious (1),suspicious (1),no,"SBOM author is the generator's default value (OWASP Foundation), not the party that produced this SBOM"
+device-sdk-c/cdxgen-13.8.0-cyclonedx,C-RESTATED-REF,suspicious (2),not reported,result,one element is written at several places with the same reference
+device-sdk-c/cdxgen-13.8.0-cyclonedx,CISA-AUTHOR-SIGNATURE,missing (1),missing (1),no,
+device-sdk-c/cdxgen-13.8.0-cyclonedx,CISA-COMPONENT-VERSION,partial (16),partial (16),no,2 of 18 components
+device-sdk-c/cdxgen-13.8.0-cyclonedx,CISA-DEPENDENCY,missing (18),missing (18),no,0 of 18 components
+device-sdk-c/cdxgen-13.8.0-cyclonedx,CISA-HASH-ALGORITHM,missing (18),missing (18),no,0 of 18 components
+device-sdk-c/cdxgen-13.8.0-cyclonedx,CISA-HASH-VALUE,missing (18),missing (18),no,0 of 18 components
+device-sdk-c/cdxgen-13.8.0-cyclonedx,CISA-LICENSE,missing (18),missing (18),no,0 of 18 components
+device-sdk-c/cdxgen-13.8.0-cyclonedx,CISA-PRODUCER,missing (18),missing (18),no,0 of 18 components
+device-sdk-c/cdxgen-13.8.0-cyclonedx,CISA-TOOL-VERSION,missing (1),missing (1),no,no version for: pnpm
+device-sdk-c/cdxgen-13.8.0-cyclonedx,NTIA-COMPONENT-VERSION,partial (16),partial (16),no,2 of 18 components
+device-sdk-c/cdxgen-13.8.0-cyclonedx,NTIA-DEPENDENCY,missing (18),missing (18),no,0 of 18 components
+device-sdk-c/cdxgen-13.8.0-cyclonedx,NTIA-SUPPLIER-NAME,missing (18),missing (18),no,0 of 18 components
+device-sdk-c/cdxgen-13.8.0-cyclonedx,Q-DEFAULT-AUTHOR,suspicious (1),suspicious (1),no,"SBOM author is the generator's default value (OWASP Foundation), not the party that produced this SBOM"
+device-sdk-c/syft-1.57.1-cyclonedx,CISA-AUTHOR,missing (1),missing (1),no,
+device-sdk-c/syft-1.57.1-cyclonedx,CISA-AUTHOR-SIGNATURE,missing (1),missing (1),no,
+device-sdk-c/syft-1.57.1-cyclonedx,CISA-COMPONENT-VERSION,partial (3),partial (2),count,2 of 5 components
+device-sdk-c/syft-1.57.1-cyclonedx,CISA-DEPENDENCY,missing (5),missing (4),count,0 of 5 components
+device-sdk-c/syft-1.57.1-cyclonedx,CISA-GENERATION-CONTEXT,missing (1),missing (1),no,
+device-sdk-c/syft-1.57.1-cyclonedx,CISA-HASH-ALGORITHM,partial (3),partial (2),count,2 of 5 components
+device-sdk-c/syft-1.57.1-cyclonedx,CISA-HASH-VALUE,partial (3),partial (2),count,2 of 5 components
+device-sdk-c/syft-1.57.1-cyclonedx,CISA-IDENTIFIERS,partial (3),partial (2),count,2 of 5 components
+device-sdk-c/syft-1.57.1-cyclonedx,CISA-LICENSE,missing (5),missing (4),count,0 of 5 components
+device-sdk-c/syft-1.57.1-cyclonedx,CISA-PRODUCER,missing (5),missing (4),count,0 of 5 components
+device-sdk-c/syft-1.57.1-cyclonedx,NTIA-AUTHOR,missing (1),missing (1),no,
+device-sdk-c/syft-1.57.1-cyclonedx,NTIA-COMPONENT-VERSION,partial (3),partial (2),count,2 of 5 components
+device-sdk-c/syft-1.57.1-cyclonedx,NTIA-DEPENDENCY,missing (5),missing (4),count,0 of 5 components
+device-sdk-c/syft-1.57.1-cyclonedx,NTIA-SUPPLIER-NAME,missing (5),missing (4),count,0 of 5 components
+device-sdk-c/syft-1.57.1-cyclonedx,NTIA-UNIQUE-ID,partial (3),partial (2),count,2 of 5 components
+device-sdk-c/syft-1.57.1-cyclonedx,Q-FILE-LEVEL,info (2),info (2),no,file-level entries listed as components
+device-sdk-c/syft-1.57.1-spdx,CISA-AUTHOR-SIGNATURE,not expressible (1),not expressible (1),no,
+device-sdk-c/syft-1.57.1-spdx,CISA-COMPONENT-VERSION,partial (1),not reported,result,2 of 3 components
+device-sdk-c/syft-1.57.1-spdx,CISA-GENERATION-CONTEXT,not expressible (1),not expressible (1),no,
+device-sdk-c/syft-1.57.1-spdx,CISA-HASH-ALGORITHM,missing (3),missing (2),count,0 of 3 components
+device-sdk-c/syft-1.57.1-spdx,CISA-HASH-VALUE,missing (3),missing (2),count,0 of 3 components
+device-sdk-c/syft-1.57.1-spdx,CISA-IDENTIFIERS,partial (1),not reported,result,2 of 3 components
+device-sdk-c/syft-1.57.1-spdx,CISA-LICENSE,unspecified (3),unspecified (2),count,0 of 3 components; 3 NOASSERTION
+device-sdk-c/syft-1.57.1-spdx,CISA-PRODUCER,partial (1),not reported,result,2 of 3 components; 1 NOASSERTION
+device-sdk-c/syft-1.57.1-spdx,CISA-SBOM-VERSION,not expressible (1),not expressible (1),no,
+device-sdk-c/syft-1.57.1-spdx,NTIA-COMPONENT-VERSION,partial (1),not reported,result,2 of 3 components
+device-sdk-c/syft-1.57.1-spdx,NTIA-SUPPLIER-NAME,partial (1),not reported,result,2 of 3 components; 1 NOASSERTION
+device-sdk-c/syft-1.57.1-spdx,NTIA-UNIQUE-ID,partial (1),not reported,result,2 of 3 components
+device-sdk-c/syft-1.57.1-spdx,Q-DEFAULT-AUTHOR,suspicious (1),suspicious (1),no,"SBOM author is the generator's default value (Anchore, Inc), not the party that produced this SBOM"
+device-sdk-c/trivy-0.76.2-cyclonedx,CISA-AUTHOR,missing (1),missing (1),no,
+device-sdk-c/trivy-0.76.2-cyclonedx,CISA-AUTHOR-SIGNATURE,missing (1),missing (1),no,
+device-sdk-c/trivy-0.76.2-cyclonedx,CISA-COMPONENT-NAME,no components (0),no components (0),no,1 of 1 components
+device-sdk-c/trivy-0.76.2-cyclonedx,CISA-COMPONENT-VERSION,no components (0),no components (0),no,0 of 1 components
+device-sdk-c/trivy-0.76.2-cyclonedx,CISA-DEPENDENCY,no components (0),no components (0),no,1 of 1 components
+device-sdk-c/trivy-0.76.2-cyclonedx,CISA-GENERATION-CONTEXT,missing (1),missing (1),no,
+device-sdk-c/trivy-0.76.2-cyclonedx,CISA-HASH-ALGORITHM,no components (0),no components (0),no,0 of 1 components
+device-sdk-c/trivy-0.76.2-cyclonedx,CISA-HASH-VALUE,no components (0),no components (0),no,0 of 1 components
+device-sdk-c/trivy-0.76.2-cyclonedx,CISA-IDENTIFIERS,no components (0),no components (0),no,0 of 1 components
+device-sdk-c/trivy-0.76.2-cyclonedx,CISA-LICENSE,no components (0),no components (0),no,0 of 1 components
+device-sdk-c/trivy-0.76.2-cyclonedx,CISA-PRODUCER,no components (0),no components (0),no,0 of 1 components
+device-sdk-c/trivy-0.76.2-cyclonedx,NTIA-AUTHOR,missing (1),missing (1),no,
+device-sdk-c/trivy-0.76.2-cyclonedx,NTIA-COMPONENT-NAME,no components (0),no components (0),no,1 of 1 components
+device-sdk-c/trivy-0.76.2-cyclonedx,NTIA-COMPONENT-VERSION,no components (0),no components (0),no,0 of 1 components
+device-sdk-c/trivy-0.76.2-cyclonedx,NTIA-DEPENDENCY,no components (0),no components (0),no,1 of 1 components
+device-sdk-c/trivy-0.76.2-cyclonedx,NTIA-SUPPLIER-NAME,no components (0),no components (0),no,0 of 1 components
+device-sdk-c/trivy-0.76.2-cyclonedx,NTIA-UNIQUE-ID,no components (0),no components (0),no,0 of 1 components
+device-sdk-c/trivy-0.76.2-spdx,CISA-AUTHOR-SIGNATURE,not expressible (1),not expressible (1),no,
+device-sdk-c/trivy-0.76.2-spdx,CISA-COMPONENT-NAME,no components (0),no components (0),no,1 of 1 components
+device-sdk-c/trivy-0.76.2-spdx,CISA-COMPONENT-VERSION,no components (0),no components (0),no,0 of 1 components
+device-sdk-c/trivy-0.76.2-spdx,CISA-DEPENDENCY,no components (0),no components (0),no,0 of 1 components
+device-sdk-c/trivy-0.76.2-spdx,CISA-GENERATION-CONTEXT,not expressible (1),not expressible (1),no,
+device-sdk-c/trivy-0.76.2-spdx,CISA-HASH-ALGORITHM,no components (0),no components (0),no,0 of 1 components
+device-sdk-c/trivy-0.76.2-spdx,CISA-HASH-VALUE,no components (0),no components (0),no,0 of 1 components
+device-sdk-c/trivy-0.76.2-spdx,CISA-IDENTIFIERS,no components (0),no components (0),no,0 of 1 components
+device-sdk-c/trivy-0.76.2-spdx,CISA-LICENSE,no components (0),no components (0),no,0 of 1 components; 1 NOASSERTION
+device-sdk-c/trivy-0.76.2-spdx,CISA-PRODUCER,no components (0),no components (0),no,0 of 1 components
+device-sdk-c/trivy-0.76.2-spdx,CISA-SBOM-VERSION,not expressible (1),not expressible (1),no,
+device-sdk-c/trivy-0.76.2-spdx,NTIA-COMPONENT-NAME,no components (0),no components (0),no,1 of 1 components
+device-sdk-c/trivy-0.76.2-spdx,NTIA-COMPONENT-VERSION,no components (0),no components (0),no,0 of 1 components
+device-sdk-c/trivy-0.76.2-spdx,NTIA-DEPENDENCY,no components (0),no components (0),no,0 of 1 components
+device-sdk-c/trivy-0.76.2-spdx,NTIA-SUPPLIER-NAME,no components (0),no components (0),no,0 of 1 components
+device-sdk-c/trivy-0.76.2-spdx,NTIA-UNIQUE-ID,no components (0),no components (0),no,0 of 1 components
+device-sdk-c/trivy-0.76.2-spdx,Q-DEFAULT-AUTHOR,suspicious (1),suspicious (1),no,"SBOM author is the generator's default value (aquasecurity), not the party that produced this SBOM"
+ekuiper/cdxgen-12.8.6-cyclonedx,C-RESTATED-REF,suspicious (2),not reported,result,one element is written at several places with the same reference
+ekuiper/cdxgen-12.8.6-cyclonedx,CISA-AUTHOR-SIGNATURE,missing (1),missing (1),no,
+ekuiper/cdxgen-12.8.6-cyclonedx,CISA-COMPONENT-VERSION,partial (1),not reported,result,453 of 454 components
+ekuiper/cdxgen-12.8.6-cyclonedx,CISA-DEPENDENCY,partial (335),partial (335),no,119 of 454 components
+ekuiper/cdxgen-12.8.6-cyclonedx,CISA-HASH-ALGORITHM,partial (33),partial (32),count,421 of 454 components
+ekuiper/cdxgen-12.8.6-cyclonedx,CISA-HASH-VALUE,partial (33),partial (32),count,421 of 454 components
+ekuiper/cdxgen-12.8.6-cyclonedx,CISA-LICENSE,partial (453),partial (452),count,1 of 454 components
+ekuiper/cdxgen-12.8.6-cyclonedx,CISA-PRODUCER,missing (454),missing (453),count,0 of 454 components
+ekuiper/cdxgen-12.8.6-cyclonedx,NTIA-COMPONENT-VERSION,partial (1),not reported,result,453 of 454 components
+ekuiper/cdxgen-12.8.6-cyclonedx,NTIA-DEPENDENCY,partial (335),partial (335),no,119 of 454 components
+ekuiper/cdxgen-12.8.6-cyclonedx,NTIA-SUPPLIER-NAME,missing (454),missing (453),count,0 of 454 components
+ekuiper/cdxgen-12.8.6-cyclonedx,Q-DEFAULT-AUTHOR,suspicious (1),suspicious (1),no,"SBOM author is the generator's default value (OWASP Foundation), not the party that produced this SBOM"
+ekuiper/cdxgen-12.8.6-cyclonedx,Q-NOT-IN-GRAPH,info (335),info (335),no,components that take no part in the dependency graph
+ekuiper/cdxgen-13.8.0-cyclonedx,C-RESTATED-REF,suspicious (2),not reported,result,one element is written at several places with the same reference
+ekuiper/cdxgen-13.8.0-cyclonedx,CISA-AUTHOR-SIGNATURE,missing (1),missing (1),no,
+ekuiper/cdxgen-13.8.0-cyclonedx,CISA-COMPONENT-VERSION,partial (5),not reported,result,453 of 458 components
+ekuiper/cdxgen-13.8.0-cyclonedx,CISA-DEPENDENCY,partial (333),partial (333),no,125 of 458 components
+ekuiper/cdxgen-13.8.0-cyclonedx,CISA-HASH-ALGORITHM,partial (38),partial (33),count,420 of 458 components
+ekuiper/cdxgen-13.8.0-cyclonedx,CISA-HASH-VALUE,partial (38),partial (33),count,420 of 458 components
+ekuiper/cdxgen-13.8.0-cyclonedx,CISA-LICENSE,partial (457),partial (452),count,1 of 458 components
+ekuiper/cdxgen-13.8.0-cyclonedx,CISA-PRODUCER,missing (458),missing (453),count,0 of 458 components
+ekuiper/cdxgen-13.8.0-cyclonedx,CISA-TOOL-VERSION,missing (1),missing (1),no,"no version for: go, pnpm"
+ekuiper/cdxgen-13.8.0-cyclonedx,NTIA-COMPONENT-VERSION,partial (5),not reported,result,453 of 458 components
+ekuiper/cdxgen-13.8.0-cyclonedx,NTIA-DEPENDENCY,partial (333),partial (333),no,125 of 458 components
+ekuiper/cdxgen-13.8.0-cyclonedx,NTIA-SUPPLIER-NAME,missing (458),missing (453),count,0 of 458 components
+ekuiper/cdxgen-13.8.0-cyclonedx,Q-DEFAULT-AUTHOR,suspicious (1),suspicious (1),no,"SBOM author is the generator's default value (OWASP Foundation), not the party that produced this SBOM"
+ekuiper/cdxgen-13.8.0-cyclonedx,Q-NOT-IN-GRAPH,info (333),info (333),no,components that take no part in the dependency graph
+ekuiper/syft-1.57.1-cyclonedx,CISA-AUTHOR,missing (1),missing (1),no,
+ekuiper/syft-1.57.1-cyclonedx,CISA-AUTHOR-SIGNATURE,missing (1),missing (1),no,
+ekuiper/syft-1.57.1-cyclonedx,CISA-COMPONENT-VERSION,partial (20),partial (19),count,491 of 511 components
+ekuiper/syft-1.57.1-cyclonedx,CISA-DEPENDENCY,missing (511),missing (510),count,0 of 511 components
+ekuiper/syft-1.57.1-cyclonedx,CISA-GENERATION-CONTEXT,missing (1),missing (1),no,
+ekuiper/syft-1.57.1-cyclonedx,CISA-HASH-ALGORITHM,partial (492),partial (491),count,19 of 511 components
+ekuiper/syft-1.57.1-cyclonedx,CISA-HASH-VALUE,partial (492),partial (491),count,19 of 511 components
+ekuiper/syft-1.57.1-cyclonedx,CISA-IDENTIFIERS,partial (20),partial (19),count,491 of 511 components
+ekuiper/syft-1.57.1-cyclonedx,CISA-LICENSE,missing (511),missing (510),count,0 of 511 components
+ekuiper/syft-1.57.1-cyclonedx,CISA-PRODUCER,missing (511),missing (510),count,0 of 511 components
+ekuiper/syft-1.57.1-cyclonedx,NTIA-AUTHOR,missing (1),missing (1),no,
+ekuiper/syft-1.57.1-cyclonedx,NTIA-COMPONENT-VERSION,partial (20),partial (19),count,491 of 511 components
+ekuiper/syft-1.57.1-cyclonedx,NTIA-DEPENDENCY,missing (511),missing (510),count,0 of 511 components
+ekuiper/syft-1.57.1-cyclonedx,NTIA-SUPPLIER-NAME,missing (511),missing (510),count,0 of 511 components
+ekuiper/syft-1.57.1-cyclonedx,NTIA-UNIQUE-ID,partial (20),partial (19),count,491 of 511 components
+ekuiper/syft-1.57.1-cyclonedx,Q-FILE-LEVEL,info (19),info (19),no,file-level entries listed as components
+ekuiper/syft-1.57.1-spdx,CISA-AUTHOR-SIGNATURE,not expressible (1),not expressible (1),no,
+ekuiper/syft-1.57.1-spdx,CISA-COMPONENT-VERSION,partial (1),not reported,result,491 of 492 components
+ekuiper/syft-1.57.1-spdx,CISA-GENERATION-CONTEXT,not expressible (1),not expressible (1),no,
+ekuiper/syft-1.57.1-spdx,CISA-HASH-ALGORITHM,missing (492),missing (491),count,0 of 492 components
+ekuiper/syft-1.57.1-spdx,CISA-HASH-VALUE,missing (492),missing (491),count,0 of 492 components
+ekuiper/syft-1.57.1-spdx,CISA-IDENTIFIERS,partial (1),not reported,result,491 of 492 components
+ekuiper/syft-1.57.1-spdx,CISA-LICENSE,unspecified (492),unspecified (491),count,0 of 492 components; 492 NOASSERTION
+ekuiper/syft-1.57.1-spdx,CISA-PRODUCER,partial (441),partial (440),count,51 of 492 components; 441 NOASSERTION
+ekuiper/syft-1.57.1-spdx,CISA-SBOM-VERSION,not expressible (1),not expressible (1),no,
+ekuiper/syft-1.57.1-spdx,NTIA-COMPONENT-VERSION,partial (1),not reported,result,491 of 492 components
+ekuiper/syft-1.57.1-spdx,NTIA-SUPPLIER-NAME,partial (441),partial (440),count,51 of 492 components; 441 NOASSERTION
+ekuiper/syft-1.57.1-spdx,NTIA-UNIQUE-ID,partial (1),not reported,result,491 of 492 components
+ekuiper/syft-1.57.1-spdx,Q-DEFAULT-AUTHOR,suspicious (1),suspicious (1),no,"SBOM author is the generator's default value (Anchore, Inc), not the party that produced this SBOM"
+ekuiper/trivy-0.76.2-cyclonedx,CISA-AUTHOR,missing (1),missing (1),no,
+ekuiper/trivy-0.76.2-cyclonedx,CISA-AUTHOR-SIGNATURE,missing (1),missing (1),no,
+ekuiper/trivy-0.76.2-cyclonedx,CISA-COMPONENT-VERSION,partial (11),partial (10),count,436 of 447 components
+ekuiper/trivy-0.76.2-cyclonedx,CISA-GENERATION-CONTEXT,missing (1),missing (1),no,
+ekuiper/trivy-0.76.2-cyclonedx,CISA-HASH-ALGORITHM,missing (447),missing (446),count,0 of 447 components
+ekuiper/trivy-0.76.2-cyclonedx,CISA-HASH-VALUE,missing (447),missing (446),count,0 of 447 components
+ekuiper/trivy-0.76.2-cyclonedx,CISA-IDENTIFIERS,partial (6),partial (5),count,441 of 447 components
+ekuiper/trivy-0.76.2-cyclonedx,CISA-LICENSE,missing (447),missing (446),count,0 of 447 components
+ekuiper/trivy-0.76.2-cyclonedx,CISA-PRODUCER,missing (447),missing (446),count,0 of 447 components
+ekuiper/trivy-0.76.2-cyclonedx,NTIA-AUTHOR,missing (1),missing (1),no,
+ekuiper/trivy-0.76.2-cyclonedx,NTIA-COMPONENT-VERSION,partial (11),partial (10),count,436 of 447 components
+ekuiper/trivy-0.76.2-cyclonedx,NTIA-SUPPLIER-NAME,missing (447),missing (446),count,0 of 447 components
+ekuiper/trivy-0.76.2-cyclonedx,NTIA-UNIQUE-ID,partial (6),partial (5),count,441 of 447 components
+ekuiper/trivy-0.76.2-spdx,CISA-AUTHOR-SIGNATURE,not expressible (1),not expressible (1),no,
+ekuiper/trivy-0.76.2-spdx,CISA-COMPONENT-VERSION,partial (11),partial (10),count,436 of 447 components
+ekuiper/trivy-0.76.2-spdx,CISA-GENERATION-CONTEXT,not expressible (1),not expressible (1),no,
+ekuiper/trivy-0.76.2-spdx,CISA-HASH-ALGORITHM,missing (447),missing (446),count,0 of 447 components
+ekuiper/trivy-0.76.2-spdx,CISA-HASH-VALUE,missing (447),missing (446),count,0 of 447 components
+ekuiper/trivy-0.76.2-spdx,CISA-IDENTIFIERS,partial (6),partial (5),count,441 of 447 components
+ekuiper/trivy-0.76.2-spdx,CISA-LICENSE,unspecified (447),unspecified (446),count,0 of 447 components; 447 NOASSERTION
+ekuiper/trivy-0.76.2-spdx,CISA-PRODUCER,missing (447),missing (446),count,0 of 447 components; 441 NOASSERTION
+ekuiper/trivy-0.76.2-spdx,CISA-SBOM-VERSION,not expressible (1),not expressible (1),no,
+ekuiper/trivy-0.76.2-spdx,NTIA-COMPONENT-VERSION,partial (11),partial (10),count,436 of 447 components
+ekuiper/trivy-0.76.2-spdx,NTIA-SUPPLIER-NAME,missing (447),missing (446),count,0 of 447 components; 441 NOASSERTION
+ekuiper/trivy-0.76.2-spdx,NTIA-UNIQUE-ID,partial (6),partial (5),count,441 of 447 components
+ekuiper/trivy-0.76.2-spdx,Q-DEFAULT-AUTHOR,suspicious (1),suspicious (1),no,"SBOM author is the generator's default value (aquasecurity), not the party that produced this SBOM"
+fledge/cdxgen-12.8.6-cyclonedx,C-DUP-REF,error (2),not reported,result,elements declare the same reference more than once
+fledge/cdxgen-12.8.6-cyclonedx,C-RESTATED-REF,suspicious (2),not reported,result,one element is written at several places with the same reference
+fledge/cdxgen-12.8.6-cyclonedx,CISA-AUTHOR-SIGNATURE,missing (1),missing (1),no,
+fledge/cdxgen-12.8.6-cyclonedx,CISA-COMPONENT-VERSION,partial (43),partial (42),count,38 of 81 components
+fledge/cdxgen-12.8.6-cyclonedx,CISA-DEPENDENCY,partial (79),missing (79),result,2 of 81 components
+fledge/cdxgen-12.8.6-cyclonedx,CISA-HASH-ALGORITHM,missing (81),missing (79),count,0 of 81 components
+fledge/cdxgen-12.8.6-cyclonedx,CISA-HASH-VALUE,missing (81),missing (79),count,0 of 81 components
+fledge/cdxgen-12.8.6-cyclonedx,CISA-LICENSE,missing (81),missing (79),count,0 of 81 components
+fledge/cdxgen-12.8.6-cyclonedx,CISA-PRODUCER,missing (81),missing (79),count,0 of 81 components
+fledge/cdxgen-12.8.6-cyclonedx,NTIA-COMPONENT-VERSION,partial (43),partial (42),count,38 of 81 components
+fledge/cdxgen-12.8.6-cyclonedx,NTIA-DEPENDENCY,partial (79),missing (79),result,2 of 81 components
+fledge/cdxgen-12.8.6-cyclonedx,NTIA-SUPPLIER-NAME,missing (81),missing (79),count,0 of 81 components
+fledge/cdxgen-12.8.6-cyclonedx,Q-DEFAULT-AUTHOR,suspicious (1),suspicious (1),no,"SBOM author is the generator's default value (OWASP Foundation), not the party that produced this SBOM"
+fledge/cdxgen-12.8.6-cyclonedx,Q-NOT-IN-GRAPH,info (79),info (79),no,components that take no part in the dependency graph
+fledge/cdxgen-13.8.0-cyclonedx,C-DUP-REF,error (2),error (1),count,elements declare the same reference more than once
+fledge/cdxgen-13.8.0-cyclonedx,C-RESTATED-REF,suspicious (2),not reported,result,one element is written at several places with the same reference
+fledge/cdxgen-13.8.0-cyclonedx,CISA-AUTHOR-SIGNATURE,missing (1),missing (1),no,
+fledge/cdxgen-13.8.0-cyclonedx,CISA-COMPONENT-VERSION,partial (48),partial (16),count,36 of 84 components
+fledge/cdxgen-13.8.0-cyclonedx,CISA-DEPENDENCY,partial (50),partial (50),no,34 of 84 components
+fledge/cdxgen-13.8.0-cyclonedx,CISA-HASH-ALGORITHM,missing (84),missing (51),count,0 of 84 components
+fledge/cdxgen-13.8.0-cyclonedx,CISA-HASH-VALUE,missing (84),missing (51),count,0 of 84 components
+fledge/cdxgen-13.8.0-cyclonedx,CISA-LICENSE,partial (82),partial (49),count,2 of 84 components
+fledge/cdxgen-13.8.0-cyclonedx,CISA-PRODUCER,missing (84),missing (51),count,0 of 84 components
+fledge/cdxgen-13.8.0-cyclonedx,CISA-TOOL-VERSION,missing (1),missing (1),no,no version for: pnpm
+fledge/cdxgen-13.8.0-cyclonedx,NTIA-COMPONENT-VERSION,partial (48),partial (16),count,36 of 84 components
+fledge/cdxgen-13.8.0-cyclonedx,NTIA-DEPENDENCY,partial (50),partial (50),no,34 of 84 components
+fledge/cdxgen-13.8.0-cyclonedx,NTIA-SUPPLIER-NAME,missing (84),missing (51),count,0 of 84 components
+fledge/cdxgen-13.8.0-cyclonedx,Q-DEFAULT-AUTHOR,suspicious (1),suspicious (1),no,"SBOM author is the generator's default value (OWASP Foundation), not the party that produced this SBOM"
+fledge/cdxgen-13.8.0-cyclonedx,Q-NOT-IN-GRAPH,info (50),info (50),no,components that take no part in the dependency graph
+fledge/syft-1.57.1-cyclonedx,CISA-AUTHOR,missing (1),missing (1),no,
+fledge/syft-1.57.1-cyclonedx,CISA-AUTHOR-SIGNATURE,missing (1),missing (1),no,
+fledge/syft-1.57.1-cyclonedx,CISA-COMPONENT-VERSION,partial (9),partial (8),count,54 of 63 components
+fledge/syft-1.57.1-cyclonedx,CISA-DEPENDENCY,missing (63),missing (62),count,0 of 63 components
+fledge/syft-1.57.1-cyclonedx,CISA-GENERATION-CONTEXT,missing (1),missing (1),no,
+fledge/syft-1.57.1-cyclonedx,CISA-HASH-ALGORITHM,partial (55),partial (54),count,8 of 63 components
+fledge/syft-1.57.1-cyclonedx,CISA-HASH-VALUE,partial (55),partial (54),count,8 of 63 components
+fledge/syft-1.57.1-cyclonedx,CISA-IDENTIFIERS,partial (9),partial (8),count,54 of 63 components
+fledge/syft-1.57.1-cyclonedx,CISA-LICENSE,missing (63),missing (62),count,0 of 63 components
+fledge/syft-1.57.1-cyclonedx,CISA-PRODUCER,missing (63),missing (62),count,0 of 63 components
+fledge/syft-1.57.1-cyclonedx,NTIA-AUTHOR,missing (1),missing (1),no,
+fledge/syft-1.57.1-cyclonedx,NTIA-COMPONENT-VERSION,partial (9),partial (8),count,54 of 63 components
+fledge/syft-1.57.1-cyclonedx,NTIA-DEPENDENCY,missing (63),missing (62),count,0 of 63 components
+fledge/syft-1.57.1-cyclonedx,NTIA-SUPPLIER-NAME,missing (63),missing (62),count,0 of 63 components
+fledge/syft-1.57.1-cyclonedx,NTIA-UNIQUE-ID,partial (9),partial (8),count,54 of 63 components
+fledge/syft-1.57.1-cyclonedx,Q-FILE-LEVEL,info (8),info (8),no,file-level entries listed as components
+fledge/syft-1.57.1-spdx,CISA-AUTHOR-SIGNATURE,not expressible (1),not expressible (1),no,
+fledge/syft-1.57.1-spdx,CISA-COMPONENT-VERSION,partial (1),not reported,result,54 of 55 components
+fledge/syft-1.57.1-spdx,CISA-GENERATION-CONTEXT,not expressible (1),not expressible (1),no,
+fledge/syft-1.57.1-spdx,CISA-HASH-ALGORITHM,missing (55),missing (54),count,0 of 55 components
+fledge/syft-1.57.1-spdx,CISA-HASH-VALUE,missing (55),missing (54),count,0 of 55 components
+fledge/syft-1.57.1-spdx,CISA-IDENTIFIERS,partial (1),not reported,result,54 of 55 components
+fledge/syft-1.57.1-spdx,CISA-LICENSE,unspecified (55),unspecified (54),count,0 of 55 components; 55 NOASSERTION
+fledge/syft-1.57.1-spdx,CISA-PRODUCER,partial (34),partial (33),count,21 of 55 components; 34 NOASSERTION
+fledge/syft-1.57.1-spdx,CISA-SBOM-VERSION,not expressible (1),not expressible (1),no,
+fledge/syft-1.57.1-spdx,NTIA-COMPONENT-VERSION,partial (1),not reported,result,54 of 55 components
+fledge/syft-1.57.1-spdx,NTIA-SUPPLIER-NAME,partial (34),partial (33),count,21 of 55 components; 34 NOASSERTION
+fledge/syft-1.57.1-spdx,NTIA-UNIQUE-ID,partial (1),not reported,result,54 of 55 components
+fledge/syft-1.57.1-spdx,Q-DEFAULT-AUTHOR,suspicious (1),suspicious (1),no,"SBOM author is the generator's default value (Anchore, Inc), not the party that produced this SBOM"
+fledge/trivy-0.76.2-cyclonedx,CISA-AUTHOR,missing (1),missing (1),no,
+fledge/trivy-0.76.2-cyclonedx,CISA-AUTHOR-SIGNATURE,missing (1),missing (1),no,
+fledge/trivy-0.76.2-cyclonedx,CISA-COMPONENT-VERSION,partial (4),partial (3),count,18 of 22 components
+fledge/trivy-0.76.2-cyclonedx,CISA-GENERATION-CONTEXT,missing (1),missing (1),no,
+fledge/trivy-0.76.2-cyclonedx,CISA-HASH-ALGORITHM,missing (22),missing (21),count,0 of 22 components
+fledge/trivy-0.76.2-cyclonedx,CISA-HASH-VALUE,missing (22),missing (21),count,0 of 22 components
+fledge/trivy-0.76.2-cyclonedx,CISA-IDENTIFIERS,partial (4),partial (3),count,18 of 22 components
+fledge/trivy-0.76.2-cyclonedx,CISA-LICENSE,missing (22),missing (21),count,0 of 22 components
+fledge/trivy-0.76.2-cyclonedx,CISA-PRODUCER,missing (22),missing (21),count,0 of 22 components
+fledge/trivy-0.76.2-cyclonedx,NTIA-AUTHOR,missing (1),missing (1),no,
+fledge/trivy-0.76.2-cyclonedx,NTIA-COMPONENT-VERSION,partial (4),partial (3),count,18 of 22 components
+fledge/trivy-0.76.2-cyclonedx,NTIA-SUPPLIER-NAME,missing (22),missing (21),count,0 of 22 components
+fledge/trivy-0.76.2-cyclonedx,NTIA-UNIQUE-ID,partial (4),partial (3),count,18 of 22 components
+fledge/trivy-0.76.2-spdx,CISA-AUTHOR-SIGNATURE,not expressible (1),not expressible (1),no,
+fledge/trivy-0.76.2-spdx,CISA-COMPONENT-VERSION,partial (4),partial (3),count,18 of 22 components
+fledge/trivy-0.76.2-spdx,CISA-GENERATION-CONTEXT,not expressible (1),not expressible (1),no,
+fledge/trivy-0.76.2-spdx,CISA-HASH-ALGORITHM,missing (22),missing (21),count,0 of 22 components
+fledge/trivy-0.76.2-spdx,CISA-HASH-VALUE,missing (22),missing (21),count,0 of 22 components
+fledge/trivy-0.76.2-spdx,CISA-IDENTIFIERS,partial (4),partial (3),count,18 of 22 components
+fledge/trivy-0.76.2-spdx,CISA-LICENSE,unspecified (22),unspecified (21),count,0 of 22 components; 22 NOASSERTION
+fledge/trivy-0.76.2-spdx,CISA-PRODUCER,missing (22),missing (21),count,0 of 22 components; 18 NOASSERTION
+fledge/trivy-0.76.2-spdx,CISA-SBOM-VERSION,not expressible (1),not expressible (1),no,
+fledge/trivy-0.76.2-spdx,NTIA-COMPONENT-VERSION,partial (4),partial (3),count,18 of 22 components
+fledge/trivy-0.76.2-spdx,NTIA-SUPPLIER-NAME,missing (22),missing (21),count,0 of 22 components; 18 NOASSERTION
+fledge/trivy-0.76.2-spdx,NTIA-UNIQUE-ID,partial (4),partial (3),count,18 of 22 components
+fledge/trivy-0.76.2-spdx,Q-DEFAULT-AUTHOR,suspicious (1),suspicious (1),no,"SBOM author is the generator's default value (aquasecurity), not the party that produced this SBOM"
+nanomq/cdxgen-12.8.6-cyclonedx,C-RESTATED-REF,suspicious (2),not reported,result,one element is written at several places with the same reference
+nanomq/cdxgen-12.8.6-cyclonedx,CISA-AUTHOR-SIGNATURE,missing (1),missing (1),no,
+nanomq/cdxgen-12.8.6-cyclonedx,CISA-COMPONENT-VERSION,partial (11),partial (10),count,26 of 37 components
+nanomq/cdxgen-12.8.6-cyclonedx,CISA-DEPENDENCY,partial (36),missing (36),result,1 of 37 components
+nanomq/cdxgen-12.8.6-cyclonedx,CISA-HASH-ALGORITHM,missing (37),missing (36),count,0 of 37 components
+nanomq/cdxgen-12.8.6-cyclonedx,CISA-HASH-VALUE,missing (37),missing (36),count,0 of 37 components
+nanomq/cdxgen-12.8.6-cyclonedx,CISA-LICENSE,missing (37),missing (36),count,0 of 37 components
+nanomq/cdxgen-12.8.6-cyclonedx,CISA-PRODUCER,missing (37),missing (36),count,0 of 37 components
+nanomq/cdxgen-12.8.6-cyclonedx,NTIA-COMPONENT-VERSION,partial (11),partial (10),count,26 of 37 components
+nanomq/cdxgen-12.8.6-cyclonedx,NTIA-DEPENDENCY,partial (36),missing (36),result,1 of 37 components
+nanomq/cdxgen-12.8.6-cyclonedx,NTIA-SUPPLIER-NAME,missing (37),missing (36),count,0 of 37 components
+nanomq/cdxgen-12.8.6-cyclonedx,Q-DEFAULT-AUTHOR,suspicious (1),suspicious (1),no,"SBOM author is the generator's default value (OWASP Foundation), not the party that produced this SBOM"
+nanomq/cdxgen-12.8.6-cyclonedx,Q-NOT-IN-GRAPH,info (36),info (36),no,components that take no part in the dependency graph
+nanomq/cdxgen-13.8.0-cyclonedx,C-RESTATED-REF,suspicious (2),not reported,result,one element is written at several places with the same reference
+nanomq/cdxgen-13.8.0-cyclonedx,CISA-AUTHOR-SIGNATURE,missing (1),missing (1),no,
+nanomq/cdxgen-13.8.0-cyclonedx,CISA-COMPONENT-VERSION,partial (15),partial (12),count,26 of 41 components
+nanomq/cdxgen-13.8.0-cyclonedx,CISA-DEPENDENCY,partial (38),missing (38),result,3 of 41 components
+nanomq/cdxgen-13.8.0-cyclonedx,CISA-HASH-ALGORITHM,missing (41),missing (38),count,0 of 41 components
+nanomq/cdxgen-13.8.0-cyclonedx,CISA-HASH-VALUE,missing (41),missing (38),count,0 of 41 components
+nanomq/cdxgen-13.8.0-cyclonedx,CISA-LICENSE,missing (41),missing (38),count,0 of 41 components
+nanomq/cdxgen-13.8.0-cyclonedx,CISA-PRODUCER,missing (41),missing (38),count,0 of 41 components
+nanomq/cdxgen-13.8.0-cyclonedx,CISA-TOOL-VERSION,missing (1),missing (1),no,"no version for: git, pnpm"
+nanomq/cdxgen-13.8.0-cyclonedx,NTIA-COMPONENT-VERSION,partial (15),partial (12),count,26 of 41 components
+nanomq/cdxgen-13.8.0-cyclonedx,NTIA-DEPENDENCY,partial (38),missing (38),result,3 of 41 components
+nanomq/cdxgen-13.8.0-cyclonedx,NTIA-SUPPLIER-NAME,missing (41),missing (38),count,0 of 41 components
+nanomq/cdxgen-13.8.0-cyclonedx,Q-DEFAULT-AUTHOR,suspicious (1),suspicious (1),no,"SBOM author is the generator's default value (OWASP Foundation), not the party that produced this SBOM"
+nanomq/cdxgen-13.8.0-cyclonedx,Q-NOT-IN-GRAPH,info (38),info (38),no,components that take no part in the dependency graph
+nanomq/syft-1.57.1-cyclonedx,CISA-AUTHOR,missing (1),missing (1),no,
+nanomq/syft-1.57.1-cyclonedx,CISA-AUTHOR-SIGNATURE,missing (1),missing (1),no,
+nanomq/syft-1.57.1-cyclonedx,CISA-COMPONENT-VERSION,partial (13),partial (12),count,35 of 48 components
+nanomq/syft-1.57.1-cyclonedx,CISA-DEPENDENCY,missing (48),missing (47),count,0 of 48 components
+nanomq/syft-1.57.1-cyclonedx,CISA-GENERATION-CONTEXT,missing (1),missing (1),no,
+nanomq/syft-1.57.1-cyclonedx,CISA-HASH-ALGORITHM,partial (36),partial (35),count,12 of 48 components
+nanomq/syft-1.57.1-cyclonedx,CISA-HASH-VALUE,partial (36),partial (35),count,12 of 48 components
+nanomq/syft-1.57.1-cyclonedx,CISA-IDENTIFIERS,partial (13),partial (12),count,35 of 48 components
+nanomq/syft-1.57.1-cyclonedx,CISA-LICENSE,missing (48),missing (47),count,0 of 48 components
+nanomq/syft-1.57.1-cyclonedx,CISA-PRODUCER,missing (48),missing (47),count,0 of 48 components
+nanomq/syft-1.57.1-cyclonedx,NTIA-AUTHOR,missing (1),missing (1),no,
+nanomq/syft-1.57.1-cyclonedx,NTIA-COMPONENT-VERSION,partial (13),partial (12),count,35 of 48 components
+nanomq/syft-1.57.1-cyclonedx,NTIA-DEPENDENCY,missing (48),missing (47),count,0 of 48 components
+nanomq/syft-1.57.1-cyclonedx,NTIA-SUPPLIER-NAME,missing (48),missing (47),count,0 of 48 components
+nanomq/syft-1.57.1-cyclonedx,NTIA-UNIQUE-ID,partial (13),partial (12),count,35 of 48 components
+nanomq/syft-1.57.1-cyclonedx,Q-FILE-LEVEL,info (12),info (12),no,file-level entries listed as components
+nanomq/syft-1.57.1-spdx,CISA-AUTHOR-SIGNATURE,not expressible (1),not expressible (1),no,
+nanomq/syft-1.57.1-spdx,CISA-COMPONENT-VERSION,partial (1),not reported,result,35 of 36 components
+nanomq/syft-1.57.1-spdx,CISA-GENERATION-CONTEXT,not expressible (1),not expressible (1),no,
+nanomq/syft-1.57.1-spdx,CISA-HASH-ALGORITHM,missing (36),missing (35),count,0 of 36 components
+nanomq/syft-1.57.1-spdx,CISA-HASH-VALUE,missing (36),missing (35),count,0 of 36 components
+nanomq/syft-1.57.1-spdx,CISA-IDENTIFIERS,partial (1),not reported,result,35 of 36 components
+nanomq/syft-1.57.1-spdx,CISA-LICENSE,unspecified (36),unspecified (35),count,0 of 36 components; 36 NOASSERTION
+nanomq/syft-1.57.1-spdx,CISA-PRODUCER,partial (2),partial (1),count,34 of 36 components; 2 NOASSERTION
+nanomq/syft-1.57.1-spdx,CISA-SBOM-VERSION,not expressible (1),not expressible (1),no,
+nanomq/syft-1.57.1-spdx,NTIA-COMPONENT-VERSION,partial (1),not reported,result,35 of 36 components
+nanomq/syft-1.57.1-spdx,NTIA-SUPPLIER-NAME,partial (2),partial (1),count,34 of 36 components; 2 NOASSERTION
+nanomq/syft-1.57.1-spdx,NTIA-UNIQUE-ID,partial (1),not reported,result,35 of 36 components
+nanomq/syft-1.57.1-spdx,Q-DEFAULT-AUTHOR,suspicious (1),suspicious (1),no,"SBOM author is the generator's default value (Anchore, Inc), not the party that produced this SBOM"
+nanomq/trivy-0.76.2-cyclonedx,CISA-AUTHOR,missing (1),missing (1),no,
+nanomq/trivy-0.76.2-cyclonedx,CISA-AUTHOR-SIGNATURE,missing (1),missing (1),no,
+nanomq/trivy-0.76.2-cyclonedx,CISA-COMPONENT-NAME,no components (0),no components (0),no,1 of 1 components
+nanomq/trivy-0.76.2-cyclonedx,CISA-COMPONENT-VERSION,no components (0),no components (0),no,0 of 1 components
+nanomq/trivy-0.76.2-cyclonedx,CISA-DEPENDENCY,no components (0),no components (0),no,1 of 1 components
+nanomq/trivy-0.76.2-cyclonedx,CISA-GENERATION-CONTEXT,missing (1),missing (1),no,
+nanomq/trivy-0.76.2-cyclonedx,CISA-HASH-ALGORITHM,no components (0),no components (0),no,0 of 1 components
+nanomq/trivy-0.76.2-cyclonedx,CISA-HASH-VALUE,no components (0),no components (0),no,0 of 1 components
+nanomq/trivy-0.76.2-cyclonedx,CISA-IDENTIFIERS,no components (0),no components (0),no,0 of 1 components
+nanomq/trivy-0.76.2-cyclonedx,CISA-LICENSE,no components (0),no components (0),no,0 of 1 components
+nanomq/trivy-0.76.2-cyclonedx,CISA-PRODUCER,no components (0),no components (0),no,0 of 1 components
+nanomq/trivy-0.76.2-cyclonedx,NTIA-AUTHOR,missing (1),missing (1),no,
+nanomq/trivy-0.76.2-cyclonedx,NTIA-COMPONENT-NAME,no components (0),no components (0),no,1 of 1 components
+nanomq/trivy-0.76.2-cyclonedx,NTIA-COMPONENT-VERSION,no components (0),no components (0),no,0 of 1 components
+nanomq/trivy-0.76.2-cyclonedx,NTIA-DEPENDENCY,no components (0),no components (0),no,1 of 1 components
+nanomq/trivy-0.76.2-cyclonedx,NTIA-SUPPLIER-NAME,no components (0),no components (0),no,0 of 1 components
+nanomq/trivy-0.76.2-cyclonedx,NTIA-UNIQUE-ID,no components (0),no components (0),no,0 of 1 components
+nanomq/trivy-0.76.2-spdx,CISA-AUTHOR-SIGNATURE,not expressible (1),not expressible (1),no,
+nanomq/trivy-0.76.2-spdx,CISA-COMPONENT-NAME,no components (0),no components (0),no,1 of 1 components
+nanomq/trivy-0.76.2-spdx,CISA-COMPONENT-VERSION,no components (0),no components (0),no,0 of 1 components
+nanomq/trivy-0.76.2-spdx,CISA-DEPENDENCY,no components (0),no components (0),no,0 of 1 components
+nanomq/trivy-0.76.2-spdx,CISA-GENERATION-CONTEXT,not expressible (1),not expressible (1),no,
+nanomq/trivy-0.76.2-spdx,CISA-HASH-ALGORITHM,no components (0),no components (0),no,0 of 1 components
+nanomq/trivy-0.76.2-spdx,CISA-HASH-VALUE,no components (0),no components (0),no,0 of 1 components
+nanomq/trivy-0.76.2-spdx,CISA-IDENTIFIERS,no components (0),no components (0),no,0 of 1 components
+nanomq/trivy-0.76.2-spdx,CISA-LICENSE,no components (0),no components (0),no,0 of 1 components; 1 NOASSERTION
+nanomq/trivy-0.76.2-spdx,CISA-PRODUCER,no components (0),no components (0),no,0 of 1 components
+nanomq/trivy-0.76.2-spdx,CISA-SBOM-VERSION,not expressible (1),not expressible (1),no,
+nanomq/trivy-0.76.2-spdx,NTIA-COMPONENT-NAME,no components (0),no components (0),no,1 of 1 components
+nanomq/trivy-0.76.2-spdx,NTIA-COMPONENT-VERSION,no components (0),no components (0),no,0 of 1 components
+nanomq/trivy-0.76.2-spdx,NTIA-DEPENDENCY,no components (0),no components (0),no,0 of 1 components
+nanomq/trivy-0.76.2-spdx,NTIA-SUPPLIER-NAME,no components (0),no components (0),no,0 of 1 components
+nanomq/trivy-0.76.2-spdx,NTIA-UNIQUE-ID,no components (0),no components (0),no,0 of 1 components
+nanomq/trivy-0.76.2-spdx,Q-DEFAULT-AUTHOR,suspicious (1),suspicious (1),no,"SBOM author is the generator's default value (aquasecurity), not the party that produced this SBOM"
+ocre-runtime/cdxgen-12.8.6-cyclonedx,C-RESTATED-REF,suspicious (2),not reported,result,one element is written at several places with the same reference
+ocre-runtime/cdxgen-12.8.6-cyclonedx,CISA-AUTHOR-SIGNATURE,missing (1),missing (1),no,
+ocre-runtime/cdxgen-12.8.6-cyclonedx,CISA-COMPONENT-VERSION,partial (14),partial (13),count,8 of 22 components
+ocre-runtime/cdxgen-12.8.6-cyclonedx,CISA-DEPENDENCY,partial (21),missing (21),result,1 of 22 components
+ocre-runtime/cdxgen-12.8.6-cyclonedx,CISA-HASH-ALGORITHM,missing (22),missing (21),count,0 of 22 components
+ocre-runtime/cdxgen-12.8.6-cyclonedx,CISA-HASH-VALUE,missing (22),missing (21),count,0 of 22 components
+ocre-runtime/cdxgen-12.8.6-cyclonedx,CISA-LICENSE,missing (22),missing (21),count,0 of 22 components
+ocre-runtime/cdxgen-12.8.6-cyclonedx,CISA-PRODUCER,missing (22),missing (21),count,0 of 22 components
+ocre-runtime/cdxgen-12.8.6-cyclonedx,NTIA-COMPONENT-VERSION,partial (14),partial (13),count,8 of 22 components
+ocre-runtime/cdxgen-12.8.6-cyclonedx,NTIA-DEPENDENCY,partial (21),missing (21),result,1 of 22 components
+ocre-runtime/cdxgen-12.8.6-cyclonedx,NTIA-SUPPLIER-NAME,missing (22),missing (21),count,0 of 22 components
+ocre-runtime/cdxgen-12.8.6-cyclonedx,Q-DEFAULT-AUTHOR,suspicious (1),suspicious (1),no,"SBOM author is the generator's default value (OWASP Foundation), not the party that produced this SBOM"
+ocre-runtime/cdxgen-12.8.6-cyclonedx,Q-NOT-IN-GRAPH,info (21),info (21),no,components that take no part in the dependency graph
+ocre-runtime/cdxgen-13.8.0-cyclonedx,C-RESTATED-REF,suspicious (2),not reported,result,one element is written at several places with the same reference
+ocre-runtime/cdxgen-13.8.0-cyclonedx,CISA-AUTHOR-SIGNATURE,missing (1),missing (1),no,
+ocre-runtime/cdxgen-13.8.0-cyclonedx,CISA-COMPONENT-VERSION,partial (20),partial (8),count,8 of 28 components
+ocre-runtime/cdxgen-13.8.0-cyclonedx,CISA-DEPENDENCY,partial (16),missing (16),result,12 of 28 components
+ocre-runtime/cdxgen-13.8.0-cyclonedx,CISA-HASH-ALGORITHM,missing (28),missing (16),count,0 of 28 components
+ocre-runtime/cdxgen-13.8.0-cyclonedx,CISA-HASH-VALUE,missing (28),missing (16),count,0 of 28 components
+ocre-runtime/cdxgen-13.8.0-cyclonedx,CISA-LICENSE,partial (26),partial (14),count,2 of 28 components
+ocre-runtime/cdxgen-13.8.0-cyclonedx,CISA-PRODUCER,missing (28),missing (16),count,0 of 28 components
+ocre-runtime/cdxgen-13.8.0-cyclonedx,CISA-TOOL-VERSION,missing (1),missing (1),no,"no version for: git, pnpm"
+ocre-runtime/cdxgen-13.8.0-cyclonedx,NTIA-COMPONENT-VERSION,partial (20),partial (8),count,8 of 28 components
+ocre-runtime/cdxgen-13.8.0-cyclonedx,NTIA-DEPENDENCY,partial (16),missing (16),result,12 of 28 components
+ocre-runtime/cdxgen-13.8.0-cyclonedx,NTIA-SUPPLIER-NAME,missing (28),missing (16),count,0 of 28 components
+ocre-runtime/cdxgen-13.8.0-cyclonedx,Q-DEFAULT-AUTHOR,suspicious (1),suspicious (1),no,"SBOM author is the generator's default value (OWASP Foundation), not the party that produced this SBOM"
+ocre-runtime/cdxgen-13.8.0-cyclonedx,Q-NOT-IN-GRAPH,info (16),info (16),no,components that take no part in the dependency graph
+ocre-runtime/syft-1.57.1-cyclonedx,CISA-AUTHOR,missing (1),missing (1),no,
+ocre-runtime/syft-1.57.1-cyclonedx,CISA-AUTHOR-SIGNATURE,missing (1),missing (1),no,
+ocre-runtime/syft-1.57.1-cyclonedx,CISA-COMPONENT-VERSION,partial (9),partial (8),count,26 of 35 components
+ocre-runtime/syft-1.57.1-cyclonedx,CISA-DEPENDENCY,missing (35),missing (34),count,0 of 35 components
+ocre-runtime/syft-1.57.1-cyclonedx,CISA-GENERATION-CONTEXT,missing (1),missing (1),no,
+ocre-runtime/syft-1.57.1-cyclonedx,CISA-HASH-ALGORITHM,partial (27),partial (26),count,8 of 35 components
+ocre-runtime/syft-1.57.1-cyclonedx,CISA-HASH-VALUE,partial (27),partial (26),count,8 of 35 components
+ocre-runtime/syft-1.57.1-cyclonedx,CISA-IDENTIFIERS,partial (9),partial (8),count,26 of 35 components
+ocre-runtime/syft-1.57.1-cyclonedx,CISA-LICENSE,missing (35),missing (34),count,0 of 35 components
+ocre-runtime/syft-1.57.1-cyclonedx,CISA-PRODUCER,missing (35),missing (34),count,0 of 35 components
+ocre-runtime/syft-1.57.1-cyclonedx,NTIA-AUTHOR,missing (1),missing (1),no,
+ocre-runtime/syft-1.57.1-cyclonedx,NTIA-COMPONENT-VERSION,partial (9),partial (8),count,26 of 35 components
+ocre-runtime/syft-1.57.1-cyclonedx,NTIA-DEPENDENCY,missing (35),missing (34),count,0 of 35 components
+ocre-runtime/syft-1.57.1-cyclonedx,NTIA-SUPPLIER-NAME,missing (35),missing (34),count,0 of 35 components
+ocre-runtime/syft-1.57.1-cyclonedx,NTIA-UNIQUE-ID,partial (9),partial (8),count,26 of 35 components
+ocre-runtime/syft-1.57.1-cyclonedx,Q-FILE-LEVEL,info (8),info (8),no,file-level entries listed as components
+ocre-runtime/syft-1.57.1-spdx,CISA-AUTHOR-SIGNATURE,not expressible (1),not expressible (1),no,
+ocre-runtime/syft-1.57.1-spdx,CISA-COMPONENT-VERSION,partial (1),not reported,result,26 of 27 components
+ocre-runtime/syft-1.57.1-spdx,CISA-GENERATION-CONTEXT,not expressible (1),not expressible (1),no,
+ocre-runtime/syft-1.57.1-spdx,CISA-HASH-ALGORITHM,missing (27),missing (26),count,0 of 27 components
+ocre-runtime/syft-1.57.1-spdx,CISA-HASH-VALUE,missing (27),missing (26),count,0 of 27 components
+ocre-runtime/syft-1.57.1-spdx,CISA-IDENTIFIERS,partial (1),not reported,result,26 of 27 components
+ocre-runtime/syft-1.57.1-spdx,CISA-LICENSE,unspecified (27),unspecified (26),count,0 of 27 components; 27 NOASSERTION
+ocre-runtime/syft-1.57.1-spdx,CISA-PRODUCER,partial (1),not reported,result,26 of 27 components; 1 NOASSERTION
+ocre-runtime/syft-1.57.1-spdx,CISA-SBOM-VERSION,not expressible (1),not expressible (1),no,
+ocre-runtime/syft-1.57.1-spdx,NTIA-COMPONENT-VERSION,partial (1),not reported,result,26 of 27 components
+ocre-runtime/syft-1.57.1-spdx,NTIA-SUPPLIER-NAME,partial (1),not reported,result,26 of 27 components; 1 NOASSERTION
+ocre-runtime/syft-1.57.1-spdx,NTIA-UNIQUE-ID,partial (1),not reported,result,26 of 27 components
+ocre-runtime/syft-1.57.1-spdx,Q-DEFAULT-AUTHOR,suspicious (1),suspicious (1),no,"SBOM author is the generator's default value (Anchore, Inc), not the party that produced this SBOM"
+ocre-runtime/trivy-0.76.2-cyclonedx,CISA-AUTHOR,missing (1),missing (1),no,
+ocre-runtime/trivy-0.76.2-cyclonedx,CISA-AUTHOR-SIGNATURE,missing (1),missing (1),no,
+ocre-runtime/trivy-0.76.2-cyclonedx,CISA-COMPONENT-NAME,no components (0),no components (0),no,1 of 1 components
+ocre-runtime/trivy-0.76.2-cyclonedx,CISA-COMPONENT-VERSION,no components (0),no components (0),no,0 of 1 components
+ocre-runtime/trivy-0.76.2-cyclonedx,CISA-DEPENDENCY,no components (0),no components (0),no,1 of 1 components
+ocre-runtime/trivy-0.76.2-cyclonedx,CISA-GENERATION-CONTEXT,missing (1),missing (1),no,
+ocre-runtime/trivy-0.76.2-cyclonedx,CISA-HASH-ALGORITHM,no components (0),no components (0),no,0 of 1 components
+ocre-runtime/trivy-0.76.2-cyclonedx,CISA-HASH-VALUE,no components (0),no components (0),no,0 of 1 components
+ocre-runtime/trivy-0.76.2-cyclonedx,CISA-IDENTIFIERS,no components (0),no components (0),no,0 of 1 components
+ocre-runtime/trivy-0.76.2-cyclonedx,CISA-LICENSE,no components (0),no components (0),no,0 of 1 components
+ocre-runtime/trivy-0.76.2-cyclonedx,CISA-PRODUCER,no components (0),no components (0),no,0 of 1 components
+ocre-runtime/trivy-0.76.2-cyclonedx,NTIA-AUTHOR,missing (1),missing (1),no,
+ocre-runtime/trivy-0.76.2-cyclonedx,NTIA-COMPONENT-NAME,no components (0),no components (0),no,1 of 1 components
+ocre-runtime/trivy-0.76.2-cyclonedx,NTIA-COMPONENT-VERSION,no components (0),no components (0),no,0 of 1 components
+ocre-runtime/trivy-0.76.2-cyclonedx,NTIA-DEPENDENCY,no components (0),no components (0),no,1 of 1 components
+ocre-runtime/trivy-0.76.2-cyclonedx,NTIA-SUPPLIER-NAME,no components (0),no components (0),no,0 of 1 components
+ocre-runtime/trivy-0.76.2-cyclonedx,NTIA-UNIQUE-ID,no components (0),no components (0),no,0 of 1 components
+ocre-runtime/trivy-0.76.2-spdx,CISA-AUTHOR-SIGNATURE,not expressible (1),not expressible (1),no,
+ocre-runtime/trivy-0.76.2-spdx,CISA-COMPONENT-NAME,no components (0),no components (0),no,1 of 1 components
+ocre-runtime/trivy-0.76.2-spdx,CISA-COMPONENT-VERSION,no components (0),no components (0),no,0 of 1 components
+ocre-runtime/trivy-0.76.2-spdx,CISA-DEPENDENCY,no components (0),no components (0),no,0 of 1 components
+ocre-runtime/trivy-0.76.2-spdx,CISA-GENERATION-CONTEXT,not expressible (1),not expressible (1),no,
+ocre-runtime/trivy-0.76.2-spdx,CISA-HASH-ALGORITHM,no components (0),no components (0),no,0 of 1 components
+ocre-runtime/trivy-0.76.2-spdx,CISA-HASH-VALUE,no components (0),no components (0),no,0 of 1 components
+ocre-runtime/trivy-0.76.2-spdx,CISA-IDENTIFIERS,no components (0),no components (0),no,0 of 1 components
+ocre-runtime/trivy-0.76.2-spdx,CISA-LICENSE,no components (0),no components (0),no,0 of 1 components; 1 NOASSERTION
+ocre-runtime/trivy-0.76.2-spdx,CISA-PRODUCER,no components (0),no components (0),no,0 of 1 components
+ocre-runtime/trivy-0.76.2-spdx,CISA-SBOM-VERSION,not expressible (1),not expressible (1),no,
+ocre-runtime/trivy-0.76.2-spdx,NTIA-COMPONENT-NAME,no components (0),no components (0),no,1 of 1 components
+ocre-runtime/trivy-0.76.2-spdx,NTIA-COMPONENT-VERSION,no components (0),no components (0),no,0 of 1 components
+ocre-runtime/trivy-0.76.2-spdx,NTIA-DEPENDENCY,no components (0),no components (0),no,0 of 1 components
+ocre-runtime/trivy-0.76.2-spdx,NTIA-SUPPLIER-NAME,no components (0),no components (0),no,0 of 1 components
+ocre-runtime/trivy-0.76.2-spdx,NTIA-UNIQUE-ID,no components (0),no components (0),no,0 of 1 components
+ocre-runtime/trivy-0.76.2-spdx,Q-DEFAULT-AUTHOR,suspicious (1),suspicious (1),no,"SBOM author is the generator's default value (aquasecurity), not the party that produced this SBOM"

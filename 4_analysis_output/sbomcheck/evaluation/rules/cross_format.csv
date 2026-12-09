@@ -1,0 +1,32 @@
+fact,cyclonedx_sample,spdx_sample,labels_equal,sbomcheck_cyclonedx,sbomcheck_spdx,sbomcheck_equal,sbomcheck_matches_labels
+CPE of tinycbor has the prefix and the wrong structure,single-cpe-wrong-structure.cdx.json,single-cpe-wrong-structure.spdx.json,yes,CISA-IDENTIFIERS=violation; NTIA-UNIQUE-ID=violation,CISA-IDENTIFIERS=violation; NTIA-UNIQUE-ID=violation,yes,yes
+CPE of tinycbor is a CPE 2.2 URI,boundary-cpe-2.2-uri.cdx.json,boundary-cpe-2.2-uri.spdx.json,yes,nothing,nothing,yes,yes
+CPE of tinycbor is not a CPE name,single-cpe-not-a-cpe.cdx.json,single-cpe-not-a-cpe.spdx.json,yes,CISA-IDENTIFIERS=violation; NTIA-UNIQUE-ID=violation,CISA-IDENTIFIERS=violation; NTIA-UNIQUE-ID=violation,yes,yes
+SHA-256 value with 4 characters on the described component,single-described-component-hash-length.cdx.json,single-described-component-hash-length.spdx.json,yes,C-HASH-LENGTH=violation; CISA-HASH-VALUE=violation,C-HASH-LENGTH=violation; CISA-HASH-VALUE=violation,yes,yes
+SHA-256 value with 4 characters on tinycbor,single-hash-wrong-length.cdx.json,single-hash-wrong-length.spdx.json,yes,C-HASH-LENGTH=violation; CISA-HASH-VALUE=violation,C-HASH-LENGTH=violation; CISA-HASH-VALUE=violation,yes,yes
+"creator named, supplier absent on libmqtt",single-creator-without-supplier.cdx.json,single-creator-without-supplier.spdx.json,yes,NTIA-SUPPLIER-NAME=violation,NTIA-SUPPLIER-NAME=violation,yes,yes
+hash value not hexadecimal on tinycbor,single-hash-not-hex.cdx.json,single-hash-not-hex.spdx.json,yes,CISA-HASH-VALUE=violation,CISA-HASH-VALUE=violation,yes,yes
+hash without algorithm on tinycbor,single-hash-algorithm-missing.cdx.json,single-hash-algorithm-missing.spdx.json,yes,CISA-HASH-ALGORITHM=violation,CISA-HASH-ALGORITHM=violation,yes,yes
+identifier missing on libmqtt,single-identifier-missing.cdx.json,single-identifier-missing.spdx.json,yes,CISA-IDENTIFIERS=violation; NTIA-UNIQUE-ID=violation,CISA-IDENTIFIERS=violation; NTIA-UNIQUE-ID=violation,yes,yes
+libmqtt has a valid purl and an invalid CPE,single-malformed-cpe-beside-valid-purl.cdx.json,single-malformed-cpe-beside-valid-purl.spdx.json,yes,nothing,nothing,yes,yes
+malformed purl on libmqtt,single-purl-syntax.cdx.json,single-purl-syntax.spdx.json,yes,C-PURL-SYNTAX=violation; CISA-IDENTIFIERS=violation; NTIA-UNIQUE-ID=violation,C-PURL-SYNTAX=violation; CISA-IDENTIFIERS=violation; NTIA-UNIQUE-ID=violation,yes,yes
+malformed purl on the described component,single-described-component-purl-syntax.cdx.json,single-described-component-purl-syntax.spdx.json,yes,C-PURL-SYNTAX=violation; CISA-IDENTIFIERS=violation; NTIA-UNIQUE-ID=violation,C-PURL-SYNTAX=violation; CISA-IDENTIFIERS=violation; NTIA-UNIQUE-ID=violation,yes,yes
+name empty on tinycbor,single-name-empty.cdx.json,single-name-empty.spdx.json,yes,CISA-COMPONENT-NAME=violation; NTIA-COMPONENT-NAME=violation,CISA-COMPONENT-NAME=violation; NTIA-COMPONENT-NAME=violation,yes,yes
+name missing on tinycbor,single-name-missing.cdx.json,single-name-missing.spdx.json,yes,CISA-COMPONENT-NAME=violation; NTIA-COMPONENT-NAME=violation,CISA-COMPONENT-NAME=violation; NTIA-COMPONENT-NAME=violation,yes,yes
+no author named,single-author-missing.cdx.json,single-author-missing.spdx.json,yes,CISA-AUTHOR=violation; NTIA-AUTHOR=violation,CISA-AUTHOR=violation; NTIA-AUTHOR=violation,yes,no
+no generation phase stated,single-generation-context-missing.cdx.json,single-generation-context-missing.spdx.json,yes,CISA-GENERATION-CONTEXT=violation,CISA-GENERATION-CONTEXT=violation,yes,yes
+no hash on tinycbor,single-hash-missing.cdx.json,single-hash-missing.spdx.json,yes,CISA-HASH-ALGORITHM=violation; CISA-HASH-VALUE=violation,CISA-HASH-ALGORITHM=violation; CISA-HASH-VALUE=violation,yes,yes
+no license on zlib,single-license-missing.cdx.json,single-license-missing.spdx.json,yes,CISA-LICENSE=violation,CISA-LICENSE=violation,yes,yes
+no relationship for zlib,single-dependency-missing.cdx.json,single-dependency-missing.spdx.json,yes,CISA-DEPENDENCY=violation; NTIA-DEPENDENCY=violation,CISA-DEPENDENCY=violation; NTIA-DEPENDENCY=violation,yes,yes
+no supplier and no creating party on libmqtt,single-supplier-missing.cdx.json,single-supplier-missing.spdx.json,yes,CISA-PRODUCER=violation; NTIA-SUPPLIER-NAME=violation,CISA-PRODUCER=violation; NTIA-SUPPLIER-NAME=violation,yes,yes
+no timestamp,single-timestamp-missing.cdx.json,single-timestamp-missing.spdx.json,yes,CISA-TIMESTAMP=violation; NTIA-TIMESTAMP=violation,CISA-TIMESTAMP=violation; NTIA-TIMESTAMP=violation,yes,yes
+no tool named,single-tool-missing.cdx.json,single-tool-missing.spdx.json,yes,CISA-TOOL-NAME=violation; CISA-TOOL-VERSION=violation,CISA-TOOL-NAME=violation; CISA-TOOL-VERSION=violation,yes,yes
+"supplier named, creator absent on libmqtt",single-supplier-without-creator.cdx.json,single-supplier-without-creator.spdx.json,yes,CISA-PRODUCER=violation,CISA-PRODUCER=violation,yes,yes
+timestamp 2026-02-30T10:00:00Z,single-timestamp-feb-30.cdx.json,single-timestamp-feb-30.spdx.json,yes,CISA-TIMESTAMP=violation; FMT-TIMESTAMP=violation; NTIA-TIMESTAMP=violation,CISA-TIMESTAMP=violation; FMT-TIMESTAMP=violation; NTIA-TIMESTAMP=violation,yes,yes
+timestamp 2026-99-99T25:61:61Z,single-timestamp-impossible.cdx.json,single-timestamp-impossible.spdx.json,yes,CISA-TIMESTAMP=violation; FMT-TIMESTAMP=violation; NTIA-TIMESTAMP=violation,CISA-TIMESTAMP=violation; FMT-TIMESTAMP=violation; NTIA-TIMESTAMP=violation,yes,yes
+tinycbor depends on an element that does not exist,single-dangling-reference.cdx.json,single-dangling-reference.spdx.json,yes,C-DANGLING-DEP=violation,C-DANGLING-DEP=violation,yes,yes
+"tinycbor supplied by a distributor, creator absent",single-distributor-without-producer.cdx.json,single-distributor-without-producer.spdx.json,yes,CISA-PRODUCER=violation,CISA-PRODUCER=violation,yes,yes
+"tinycbor supplied by a distributor, creator named",boundary-distributor-and-producer.cdx.json,boundary-distributor-and-producer.spdx.json,yes,nothing,nothing,yes,yes
+tool without version,single-tool-version-missing.cdx.json,single-tool-version-missing.spdx.json,yes,CISA-TOOL-VERSION=violation,CISA-TOOL-VERSION=violation,yes,yes
+two components declare the reference of libmqtt,single-duplicate-reference.cdx.json,single-duplicate-reference.spdx.json,yes,C-DUP-REF=violation,C-DUP-REF=violation,yes,yes
+version missing on zlib,single-version-missing.cdx.json,single-version-missing.spdx.json,yes,CISA-COMPONENT-VERSION=violation; NTIA-COMPONENT-VERSION=violation,CISA-COMPONENT-VERSION=violation; NTIA-COMPONENT-VERSION=violation,yes,yes

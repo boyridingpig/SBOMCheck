@@ -1,0 +1,431 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.7",
+  "serialNumber": "urn:uuid:c606d84b-7800-4483-825f-d64bb7940fa6",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-11-17T09:15:41+00:00",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "manufacturer": {
+            "name": "Aqua Security Software Ltd."
+          },
+          "group": "aquasecurity",
+          "name": "trivy",
+          "version": "0.76.2"
+        }
+      ]
+    },
+    "component": {
+      "bom-ref": "7627a323-5a88-4a8a-8d4a-73c7ed419b71",
+      "type": "application",
+      "name": "1_analysis_object/sbomcheck/downloads/repos/fledge",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "51596eb9-2d13-497b-801f-456b248344e8",
+      "type": "application",
+      "name": "docs/requirements.txt",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "7c09f86a-f101-42ef-838c-f4fb7fba598a",
+      "type": "application",
+      "name": "python/requirements.txt",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "e4706cf9-b12a-4d96-a22d-5f70999aeca5",
+      "type": "application",
+      "name": ".ci/apt/requirements.txt",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/aiohttp-cors@0.7.0",
+      "type": "library",
+      "name": "aiohttp_cors",
+      "version": "0.7.0",
+      "purl": "pkg:pypi/aiohttp-cors@0.7.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/aiohttp@3.10.11",
+      "type": "library",
+      "name": "aiohttp",
+      "version": "3.10.11",
+      "purl": "pkg:pypi/aiohttp@3.10.11",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/aiohttp@3.8.6",
+      "type": "library",
+      "name": "aiohttp",
+      "version": "3.8.6",
+      "purl": "pkg:pypi/aiohttp@3.8.6",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/async-timeout@5.0.1",
+      "type": "library",
+      "name": "async-timeout",
+      "version": "5.0.1",
+      "purl": "pkg:pypi/async-timeout@5.0.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/azure-identity@1.25.3",
+      "type": "library",
+      "name": "azure-identity",
+      "version": "1.25.3",
+      "purl": "pkg:pypi/azure-identity@1.25.3",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/azure-keyvault-keys@4.11.1",
+      "type": "library",
+      "name": "azure-keyvault-keys",
+      "version": "4.11.1",
+      "purl": "pkg:pypi/azure-keyvault-keys@4.11.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/cchardet@2.1.4",
+      "type": "library",
+      "name": "cchardet",
+      "version": "2.1.4",
+      "purl": "pkg:pypi/cchardet@2.1.4",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/cchardet@2.1.7",
+      "type": "library",
+      "name": "cchardet",
+      "version": "2.1.7",
+      "purl": "pkg:pypi/cchardet@2.1.7",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/cchardet@2.2.0a2",
+      "type": "library",
+      "name": "cchardet",
+      "version": "2.2.0a2",
+      "purl": "pkg:pypi/cchardet@2.2.0a2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/pyjwt@2.4.0",
+      "type": "library",
+      "name": "pyjwt",
+      "version": "2.4.0",
+      "purl": "pkg:pypi/pyjwt@2.4.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/requests-toolbelt@1.0.0",
+      "type": "library",
+      "name": "requests-toolbelt",
+      "version": "1.0.0",
+      "purl": "pkg:pypi/requests-toolbelt@1.0.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/sphinx-rtd-theme@1.3.0",
+      "type": "library",
+      "name": "sphinx-rtd-theme",
+      "version": "1.3.0",
+      "purl": "pkg:pypi/sphinx-rtd-theme@1.3.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/sphinx@3.5.4",
+      "type": "library",
+      "name": "Sphinx",
+      "version": "3.5.4",
+      "purl": "pkg:pypi/sphinx@3.5.4",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/urllib3@1.26.15",
+      "type": "library",
+      "name": "urllib3",
+      "version": "1.26.15",
+      "purl": "pkg:pypi/urllib3@1.26.15",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/yarl@1.18.3",
+      "type": "library",
+      "name": "yarl",
+      "version": "1.18.3",
+      "purl": "pkg:pypi/yarl@1.18.3",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/yarl@1.7.2",
+      "type": "library",
+      "name": "yarl",
+      "version": "1.7.2",
+      "purl": "pkg:pypi/yarl@1.7.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/yarl@1.9.4",
+      "type": "library",
+      "name": "yarl",
+      "version": "1.9.4",
+      "purl": "pkg:pypi/yarl@1.9.4",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/zeroconf@0.27.0",
+      "type": "library",
+      "name": "zeroconf",
+      "version": "0.27.0",
+      "purl": "pkg:pypi/zeroconf@0.27.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pip"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "51596eb9-2d13-497b-801f-456b248344e8",
+      "dependsOn": [
+        "pkg:pypi/sphinx-rtd-theme@1.3.0",
+        "pkg:pypi/sphinx@3.5.4",
+        "pkg:pypi/urllib3@1.26.15"
+      ]
+    },
+    {
+      "ref": "7627a323-5a88-4a8a-8d4a-73c7ed419b71",
+      "dependsOn": [
+        "51596eb9-2d13-497b-801f-456b248344e8",
+        "7c09f86a-f101-42ef-838c-f4fb7fba598a",
+        "e4706cf9-b12a-4d96-a22d-5f70999aeca5"
+      ]
+    },
+    {
+      "ref": "7c09f86a-f101-42ef-838c-f4fb7fba598a",
+      "dependsOn": [
+        "pkg:pypi/aiohttp-cors@0.7.0",
+        "pkg:pypi/aiohttp@3.10.11",
+        "pkg:pypi/aiohttp@3.8.6",
+        "pkg:pypi/async-timeout@5.0.1",
+        "pkg:pypi/cchardet@2.1.4",
+        "pkg:pypi/cchardet@2.1.7",
+        "pkg:pypi/cchardet@2.2.0a2",
+        "pkg:pypi/pyjwt@2.4.0",
+        "pkg:pypi/requests-toolbelt@1.0.0",
+        "pkg:pypi/yarl@1.18.3",
+        "pkg:pypi/yarl@1.7.2",
+        "pkg:pypi/yarl@1.9.4",
+        "pkg:pypi/zeroconf@0.27.0"
+      ]
+    },
+    {
+      "ref": "e4706cf9-b12a-4d96-a22d-5f70999aeca5",
+      "dependsOn": [
+        "pkg:pypi/azure-identity@1.25.3",
+        "pkg:pypi/azure-keyvault-keys@4.11.1"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/aiohttp-cors@0.7.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/aiohttp@3.10.11",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/aiohttp@3.8.6",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/async-timeout@5.0.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/azure-identity@1.25.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/azure-keyvault-keys@4.11.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/cchardet@2.1.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/cchardet@2.1.7",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/cchardet@2.2.0a2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pyjwt@2.4.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/requests-toolbelt@1.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/sphinx-rtd-theme@1.3.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/sphinx@3.5.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/urllib3@1.26.15",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/yarl@1.18.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/yarl@1.7.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/yarl@1.9.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/zeroconf@0.27.0",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": []
+}

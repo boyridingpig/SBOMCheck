@@ -1,0 +1,8 @@
+# name	github	commit	note
+fledge	fledge-iot/fledge	a20fc6dce1bfa47657e50760458383f815944ba2	LF Edge, industrial IoT platform (C++/Python)
+nanomq	nanomq/nanomq	9c9a313b4038640824365f5be68fbfa9a0310889	LF Edge, MQTT broker for IoT edge (C)
+client-sdk-fidoiot	fido-device-onboard/client-sdk-fidoiot	27b066efd913309bbf345e32fa1c48ebe4df346f	LF Edge, FIDO Device Onboard client SDK (C)
+ocre-runtime	project-ocre/ocre-runtime	c21cc29faf2e4cc71a18ef08cf47bb9e263bda02	LF Edge, Zephyr-based container runtime (C)
+device-sdk-c	edgexfoundry/device-sdk-c	c66ad399284d106d83b0c2b27b05f9c4c608122b	LF Edge, EdgeX Foundry device SDK (C)
+ekuiper	lf-edge/ekuiper	8cdc96454c7f68c701ee262dfc25142b5f61d48d	LF Edge, stream processing for edge devices (Go)
+openleadr-rs	OpenLEADR/openleadr-rs	9502d51cc2445898a6e86633df4fdc04a7972d57	LF Energy, OpenADR 3 for demand-response devices (Rust); added for the ORT and ScanCode.io runs

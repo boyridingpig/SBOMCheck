@@ -1,0 +1,21 @@
+repo,generator,predicted,observed,agree
+client-sdk-fidoiot,cdxgen 12.8.6,False,True,False
+client-sdk-fidoiot,cdxgen 13.8.0,False,False,True
+client-sdk-fidoiot,syft 1.57.1,False,False,True
+client-sdk-fidoiot,trivy 0.76.2,False,False,True
+device-sdk-c,cdxgen 12.8.6,True,True,True
+device-sdk-c,cdxgen 13.8.0,True,True,True
+device-sdk-c,syft 1.57.1,False,False,True
+device-sdk-c,trivy 0.76.2,False,False,True
+fledge,cdxgen 12.8.6,True,True,True
+fledge,cdxgen 13.8.0,True,True,True
+fledge,syft 1.57.1,False,False,True
+fledge,trivy 0.76.2,False,False,True
+nanomq,cdxgen 12.8.6,True,True,True
+nanomq,cdxgen 13.8.0,True,True,True
+nanomq,syft 1.57.1,False,False,True
+nanomq,trivy 0.76.2,False,False,True
+ocre-runtime,cdxgen 12.8.6,True,True,True
+ocre-runtime,cdxgen 13.8.0,True,True,True
+ocre-runtime,syft 1.57.1,False,False,True
+ocre-runtime,trivy 0.76.2,False,False,True

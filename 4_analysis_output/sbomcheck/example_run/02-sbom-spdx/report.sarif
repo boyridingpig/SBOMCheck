@@ -1,0 +1,1044 @@
+{
+  "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "sbomcheck",
+          "version": "0.5.4",
+          "informationUri": "https://github.com/",
+          "rules": [
+            {
+              "id": "CISA-AUTHOR-SIGNATURE",
+              "shortDescription": {
+                "text": "A signature is present and has the structure the format's schema requires; this is judged from the complete schema result of the document, however many other violations it has. sbomcheck does not verify the signature cryptographically and does not check who signed; a passing result says the field is present and well-formed, nothing more."
+              },
+              "properties": {
+                "category": "SBC010",
+                "kind": "standard-requirement",
+                "standard": "cisa-2026",
+                "clause": "Data Fields, SBOM Metadata; Appendix A, Table 1: SBOM Author Signature"
+              }
+            },
+            {
+              "id": "CISA-COMPONENT-VERSION",
+              "shortDescription": {
+                "text": "Every component has a non-empty version. See NTIA-COMPONENT-VERSION for NOASSERTION."
+              },
+              "properties": {
+                "category": "SBC011",
+                "kind": "standard-requirement",
+                "standard": "cisa-2026",
+                "clause": "Data Fields, Component Data; Appendix A, Table 1: Component Version"
+              }
+            },
+            {
+              "id": "CISA-GENERATION-CONTEXT",
+              "shortDescription": {
+                "text": "The document states the lifecycle phase in which it was generated."
+              },
+              "properties": {
+                "category": "SBC010",
+                "kind": "standard-requirement",
+                "standard": "cisa-2026",
+                "clause": "Data Fields, SBOM Metadata; Appendix A, Table 1: SBOM Generation Context"
+              }
+            },
+            {
+              "id": "CISA-HASH-ALGORITHM",
+              "shortDescription": {
+                "text": "Every hash of every component names its algorithm, and every component has at least one hash. Whether the algorithm is approved by an authority is not checked."
+              },
+              "properties": {
+                "category": "SBC011",
+                "kind": "standard-requirement",
+                "standard": "cisa-2026",
+                "clause": "Data Fields, Component Data; Appendix A, Table 1: Component Hash Algorithm"
+              }
+            },
+            {
+              "id": "CISA-HASH-VALUE",
+              "shortDescription": {
+                "text": "Every component has at least one hash whose value is hexadecimal. The standard defines the hash over the executable artifact; which artifact a hash was computed over is not checked. A value whose length does not fit its algorithm is malformed."
+              },
+              "properties": {
+                "category": "SBC011",
+                "kind": "standard-requirement",
+                "standard": "cisa-2026",
+                "clause": "Data Fields, Component Data; Appendix A, Table 1: Component Hash Value"
+              }
+            },
+            {
+              "id": "CISA-IDENTIFIERS",
+              "shortDescription": {
+                "text": "Every component carries at least one software identifier with a non-empty value. A package URL that does not parse is reported as malformed when the component has no other identifier."
+              },
+              "properties": {
+                "category": "SBC011",
+                "kind": "standard-requirement",
+                "standard": "cisa-2026",
+                "clause": "Data Fields, Component Data; Appendix A, Table 1: Component Identifiers"
+              }
+            },
+            {
+              "id": "CISA-LICENSE",
+              "shortDescription": {
+                "text": "Every component states a license. NOASSERTION, and a declared NONE without a conclusion, are reported as unspecified: they do not say whether the license is unknown or withheld, which the standard asks authors to distinguish."
+              },
+              "properties": {
+                "category": "SBC011",
+                "kind": "standard-requirement",
+                "standard": "cisa-2026",
+                "clause": "Data Fields, Component Data; Appendix A, Table 1: Component License"
+              }
+            },
+            {
+              "id": "CISA-PRODUCER",
+              "shortDescription": {
+                "text": "Every component names its producer in the listed field. SPDX NOASSERTION is reported as unspecified. A CycloneDX 1.4 or 1.5 document is reported as not expressible."
+              },
+              "properties": {
+                "category": "SBC011",
+                "kind": "standard-requirement",
+                "standard": "cisa-2026",
+                "clause": "Data Fields, Component Data; Appendix A, Table 1: Component Producer"
+              }
+            },
+            {
+              "id": "CISA-SBOM-VERSION",
+              "shortDescription": {
+                "text": "The document carries the author's version of this SBOM."
+              },
+              "properties": {
+                "category": "SBC010",
+                "kind": "standard-requirement",
+                "standard": "cisa-2026",
+                "clause": "Data Fields, SBOM Metadata; Appendix A, Table 1: SBOM Version"
+              }
+            },
+            {
+              "id": "NTIA-COMPONENT-VERSION",
+              "shortDescription": {
+                "text": "Every component has a non-empty version. In SPDX, the literal values NOASSERTION and NONE are not defined for versionInfo; they are reported as unspecified."
+              },
+              "properties": {
+                "category": "SBC011",
+                "kind": "standard-requirement",
+                "standard": "ntia-2021",
+                "clause": "Section IV, Data Fields table (pp. 8-9): Version of the Component"
+              }
+            },
+            {
+              "id": "NTIA-SUPPLIER-NAME",
+              "shortDescription": {
+                "text": "Every component names its supplier: a non-empty supplier name. SPDX NOASSERTION is reported as unspecified."
+              },
+              "properties": {
+                "category": "SBC011",
+                "kind": "standard-requirement",
+                "standard": "ntia-2021",
+                "clause": "Section IV, Data Fields table (pp. 8-9): Supplier Name"
+              }
+            },
+            {
+              "id": "NTIA-UNIQUE-ID",
+              "shortDescription": {
+                "text": "Every component carries at least one such identifier with a non-empty value. A package URL that does not parse is reported as malformed when the component has no other identifier."
+              },
+              "properties": {
+                "category": "SBC011",
+                "kind": "standard-requirement",
+                "standard": "ntia-2021",
+                "clause": "Section IV, Data Fields table (pp. 8-9): Other Unique Identifiers"
+              }
+            },
+            {
+              "id": "Q-DEFAULT-AUTHOR",
+              "shortDescription": {
+                "text": "The author is not the generator vendor's built-in default value."
+              },
+              "properties": {
+                "category": "SBC021",
+                "kind": "heuristic",
+                "standard": null,
+                "clause": "none; follows from the standards' definition of the author as the party that produced the SBOM"
+              }
+            }
+          ]
+        }
+      },
+      "invocations": [
+        {
+          "executionSuccessful": true,
+          "endTimeUtc": "2026-11-22T05:29:09Z"
+        }
+      ],
+      "properties": {
+        "input": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json",
+        "inputIdentity": {
+          "sha256": "1faaf908d9b7ca025f1306fd7297c5f796c38bfebc13512c6b72c7a29ed50c18",
+          "bytes": 83181
+        },
+        "pipeline": "check-only",
+        "generator": null
+      },
+      "results": [
+        {
+          "ruleId": "NTIA-SUPPLIER-NAME",
+          "level": "note",
+          "message": {
+            "text": "[ntia-2021] Supplier Name: marked NOASSERTION on 2 of 36 components. For example /packages/32/supplier (libatomic-1): 'NOASSERTION'; /packages/35/supplier (1_analysis_object/sbomcheck/downloads/repos/nanomq): 'NOASSERTION'."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/packages/32/supplier",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/packages/35/supplier",
+                  "kind": "member"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "category": "SBC011",
+            "profile": "ntia-2021",
+            "instanceCount": 2
+          }
+        },
+        {
+          "ruleId": "NTIA-COMPONENT-VERSION",
+          "level": "warning",
+          "message": {
+            "text": "[ntia-2021] Version of the Component: missing on 1 of 36 components. For example /packages/35 (1_analysis_object/sbomcheck/downloads/repos/nanomq): no versionInfo."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/packages/35",
+                  "kind": "member"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "category": "SBC011",
+            "profile": "ntia-2021",
+            "instanceCount": 1
+          }
+        },
+        {
+          "ruleId": "NTIA-UNIQUE-ID",
+          "level": "warning",
+          "message": {
+            "text": "[ntia-2021] Other Unique Identifiers: missing on 1 of 36 components. For example /packages/35 (1_analysis_object/sbomcheck/downloads/repos/nanomq): no externalRefs (purl, cpe, swh, gitoid)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/packages/35",
+                  "kind": "member"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "category": "SBC011",
+            "profile": "ntia-2021",
+            "instanceCount": 1
+          }
+        },
+        {
+          "ruleId": "CISA-AUTHOR-SIGNATURE",
+          "level": "note",
+          "message": {
+            "text": "[cisa-2026] SBOM Author Signature cannot be expressed in this SBOM format version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/",
+                  "kind": "member"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "category": "SBC012",
+            "profile": "cisa-2026",
+            "instanceCount": 1
+          }
+        },
+        {
+          "ruleId": "CISA-GENERATION-CONTEXT",
+          "level": "warning",
+          "message": {
+            "text": "[cisa-2026] SBOM Generation Context is missing: there is no creator comment, so no generation phase is stated; the generator is expected to write it."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/creationInfo",
+                  "kind": "member"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "category": "SBC010",
+            "profile": "cisa-2026",
+            "instanceCount": 1
+          }
+        },
+        {
+          "ruleId": "CISA-SBOM-VERSION",
+          "level": "note",
+          "message": {
+            "text": "[cisa-2026] SBOM Version cannot be expressed in this SBOM format version."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/",
+                  "kind": "member"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "category": "SBC012",
+            "profile": "cisa-2026",
+            "instanceCount": 1
+          }
+        },
+        {
+          "ruleId": "CISA-COMPONENT-VERSION",
+          "level": "warning",
+          "message": {
+            "text": "[cisa-2026] Component Version: missing on 1 of 36 components. For example /packages/35 (1_analysis_object/sbomcheck/downloads/repos/nanomq): no versionInfo."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/packages/35",
+                  "kind": "member"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "category": "SBC011",
+            "profile": "cisa-2026",
+            "instanceCount": 1
+          }
+        },
+        {
+          "ruleId": "CISA-PRODUCER",
+          "level": "warning",
+          "message": {
+            "text": "[cisa-2026] Component Producer: missing on 2 of 36 components. For example /packages/32 (libatomic-1): no originator; /packages/35 (1_analysis_object/sbomcheck/downloads/repos/nanomq): no originator."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/packages/32",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/packages/35",
+                  "kind": "member"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "category": "SBC011",
+            "profile": "cisa-2026",
+            "instanceCount": 2
+          }
+        },
+        {
+          "ruleId": "CISA-IDENTIFIERS",
+          "level": "warning",
+          "message": {
+            "text": "[cisa-2026] Component Identifiers: missing on 1 of 36 components. For example /packages/35 (1_analysis_object/sbomcheck/downloads/repos/nanomq): no externalRefs (purl, cpe, swh, gitoid)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/packages/35",
+                  "kind": "member"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "category": "SBC011",
+            "profile": "cisa-2026",
+            "instanceCount": 1
+          }
+        },
+        {
+          "ruleId": "CISA-HASH-VALUE",
+          "level": "warning",
+          "message": {
+            "text": "[cisa-2026] Component Hash Value: missing on 36 of 36 components. For example /packages/0 (POSIX WinThreads for Windows): no checksums; /packages/1 (Rory-Z/upload-release-asset): no checksums."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/packages/0",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/packages/1",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/packages/2",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/packages/3",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/packages/4",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/packages/5",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/packages/6",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/packages/7",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/packages/8",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/packages/9",
+                  "kind": "member"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "category": "SBC011",
+            "profile": "cisa-2026",
+            "instanceCount": 36
+          }
+        },
+        {
+          "ruleId": "CISA-HASH-ALGORITHM",
+          "level": "warning",
+          "message": {
+            "text": "[cisa-2026] Component Hash Algorithm: missing on 36 of 36 components. For example /packages/0 (POSIX WinThreads for Windows): no checksums; /packages/1 (Rory-Z/upload-release-asset): no checksums."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/packages/0",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/packages/1",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/packages/2",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/packages/3",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/packages/4",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/packages/5",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/packages/6",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/packages/7",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/packages/8",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/packages/9",
+                  "kind": "member"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "category": "SBC011",
+            "profile": "cisa-2026",
+            "instanceCount": 36
+          }
+        },
+        {
+          "ruleId": "CISA-LICENSE",
+          "level": "note",
+          "message": {
+            "text": "[cisa-2026] Component License: marked NOASSERTION on 36 of 36 components. For example /packages/0/licenseConcluded (POSIX WinThreads for Windows): 'NOASSERTION'; /packages/1/licenseConcluded (Rory-Z/upload-release-asset): 'NOASSERTION'."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/packages/0/licenseConcluded",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/packages/1/licenseConcluded",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/packages/2/licenseConcluded",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/packages/3/licenseConcluded",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/packages/4/licenseConcluded",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/packages/5/licenseConcluded",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/packages/6/licenseConcluded",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/packages/7/licenseConcluded",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/packages/8/licenseConcluded",
+                  "kind": "member"
+                }
+              ]
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/packages/9/licenseConcluded",
+                  "kind": "member"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "category": "SBC011",
+            "profile": "cisa-2026",
+            "instanceCount": 36
+          }
+        },
+        {
+          "ruleId": "Q-DEFAULT-AUTHOR",
+          "level": "warning",
+          "message": {
+            "text": "SBOM author is the generator's default value (Anchore, Inc), not the party that produced this SBOM (1). For example /creationInfo/creators/0: 'Anchore, Inc'."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/home/claude/safeiot-supply-chain-pipeline/1_analysis_object/sbomcheck/samples/sboms/nanomq.syft.spdx.json"
+                },
+                "region": {
+                  "startLine": 1
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "/creationInfo/creators/0",
+                  "kind": "member"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "category": "SBC021",
+            "profile": null,
+            "instanceCount": 1
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,760 @@
+sample,rule,expected,reported,agrees
+valid-base.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+valid-base.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+valid-cdx-1.4.cdx.json,CISA-GENERATION-CONTEXT,not_expressible,not_expressible,yes
+boundary-depends-on-none.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+boundary-depends-on-none.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+boundary-leaf-declared-none.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+boundary-leaf-declared-none.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+boundary-dev-dependency-of.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+boundary-dev-dependency-of.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+boundary-external-document-ref.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+boundary-external-document-ref.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+boundary-license-none.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+boundary-license-none.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+boundary-supplier-person.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+boundary-supplier-person.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-supplier-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-supplier-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-creator-without-supplier.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-creator-without-supplier.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-supplier-without-creator.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-supplier-without-creator.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+boundary-distributor-and-producer.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+boundary-distributor-and-producer.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-distributor-without-producer.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-distributor-without-producer.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-supplier-noassertion.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-supplier-noassertion.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-name-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-name-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-name-empty.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-name-empty.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-version-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-version-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-version-noassertion.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-version-noassertion.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-identifier-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-identifier-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-purl-syntax.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-purl-syntax.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-cpe-not-a-cpe.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-cpe-not-a-cpe.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-cpe-wrong-structure.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-cpe-wrong-structure.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-cpe-uri-under-cpe23type.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-cpe-uri-under-cpe23type.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+boundary-cpe-2.2-uri.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+boundary-cpe-2.2-uri.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-malformed-cpe-beside-valid-purl.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-malformed-cpe-beside-valid-purl.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-dependency-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-dependency-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-relationship-noassertion.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-relationship-noassertion.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-build-tool-is-not-a-dependency.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-build-tool-is-not-a-dependency.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-author-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-author-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-timestamp-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-timestamp-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-timestamp-impossible.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-timestamp-impossible.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-timestamp-feb-30.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-timestamp-feb-30.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-timestamp-not-utc.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-timestamp-not-utc.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-generation-context-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-generation-context-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+boundary-generation-context-in-a-sentence.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+boundary-generation-context-in-a-sentence.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-generation-context-unrelated-comment.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-generation-context-unrelated-comment.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-tool-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-tool-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-tool-version-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-tool-version-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-hash-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-hash-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-hash-not-hex.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-hash-not-hex.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-hash-wrong-length.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-hash-wrong-length.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-hash-algorithm-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-hash-algorithm-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-license-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-license-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-license-noassertion.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-license-noassertion.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-duplicate-reference.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-duplicate-reference.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-dangling-reference.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-dangling-reference.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-none-as-subject.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-none-as-subject.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-undeclared-external-document.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-undeclared-external-document.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-download-location-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-download-location-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-relationship-type-unknown.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-relationship-type-unknown.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-type-checksums-string.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-type-checksums-string.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-described-component-purl-syntax.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-described-component-purl-syntax.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+single-described-component-hash-length.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+single-described-component-hash-length.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+multi-spdx-1.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+multi-spdx-1.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+multi-spdx-2.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,not_expressible,yes
+multi-spdx-2.spdx.json,CISA-SBOM-VERSION,not_expressible,not_expressible,yes
+valid-base.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+valid-base.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+valid-cdx-1.4.cdx.json,CISA-GENERATION-CONTEXT,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+boundary-depends-on-none.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+boundary-depends-on-none.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+boundary-leaf-declared-none.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+boundary-leaf-declared-none.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+boundary-dev-dependency-of.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+boundary-dev-dependency-of.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+boundary-external-document-ref.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+boundary-external-document-ref.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+boundary-license-none.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+boundary-license-none.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+boundary-supplier-person.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+boundary-supplier-person.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-supplier-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-supplier-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-creator-without-supplier.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-creator-without-supplier.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-supplier-without-creator.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-supplier-without-creator.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+boundary-distributor-and-producer.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+boundary-distributor-and-producer.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-distributor-without-producer.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-distributor-without-producer.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-supplier-noassertion.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-supplier-noassertion.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-name-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-name-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-name-empty.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-name-empty.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-version-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-version-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-version-noassertion.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-version-noassertion.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-identifier-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-identifier-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-purl-syntax.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-purl-syntax.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-cpe-not-a-cpe.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-cpe-not-a-cpe.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-cpe-wrong-structure.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-cpe-wrong-structure.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-cpe-uri-under-cpe23type.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-cpe-uri-under-cpe23type.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+boundary-cpe-2.2-uri.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+boundary-cpe-2.2-uri.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-malformed-cpe-beside-valid-purl.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-malformed-cpe-beside-valid-purl.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-dependency-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-dependency-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-relationship-noassertion.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-relationship-noassertion.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-build-tool-is-not-a-dependency.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-build-tool-is-not-a-dependency.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-author-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-author-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-timestamp-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-timestamp-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-timestamp-impossible.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-timestamp-impossible.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-timestamp-feb-30.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-timestamp-feb-30.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-timestamp-not-utc.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-timestamp-not-utc.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-generation-context-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-generation-context-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+boundary-generation-context-in-a-sentence.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+boundary-generation-context-in-a-sentence.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-generation-context-unrelated-comment.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-generation-context-unrelated-comment.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-tool-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-tool-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-tool-version-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-tool-version-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-hash-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-hash-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-hash-not-hex.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-hash-not-hex.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-hash-wrong-length.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-hash-wrong-length.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-hash-algorithm-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-hash-algorithm-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-license-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-license-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-license-noassertion.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-license-noassertion.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-duplicate-reference.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-duplicate-reference.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-dangling-reference.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-dangling-reference.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-none-as-subject.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-none-as-subject.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-undeclared-external-document.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-undeclared-external-document.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-download-location-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-download-location-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-relationship-type-unknown.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-relationship-type-unknown.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-type-checksums-string.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-type-checksums-string.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-described-component-purl-syntax.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-described-component-purl-syntax.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-described-component-hash-length.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+single-described-component-hash-length.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+multi-spdx-1.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+multi-spdx-1.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+multi-spdx-2.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+multi-spdx-2.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.4: not_expressible,n/a
+valid-base.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+valid-base.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+valid-cdx-1.4.cdx.json,CISA-GENERATION-CONTEXT,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+boundary-depends-on-none.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+boundary-depends-on-none.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+boundary-leaf-declared-none.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+boundary-leaf-declared-none.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+boundary-dev-dependency-of.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+boundary-dev-dependency-of.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+boundary-external-document-ref.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+boundary-external-document-ref.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+boundary-license-none.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+boundary-license-none.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+boundary-supplier-person.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+boundary-supplier-person.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-supplier-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-supplier-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-creator-without-supplier.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-creator-without-supplier.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-supplier-without-creator.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-supplier-without-creator.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+boundary-distributor-and-producer.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+boundary-distributor-and-producer.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-distributor-without-producer.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-distributor-without-producer.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-supplier-noassertion.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-supplier-noassertion.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-name-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-name-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-name-empty.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-name-empty.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-version-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-version-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-version-noassertion.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-version-noassertion.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-identifier-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-identifier-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-purl-syntax.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-purl-syntax.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-cpe-not-a-cpe.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-cpe-not-a-cpe.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-cpe-wrong-structure.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-cpe-wrong-structure.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-cpe-uri-under-cpe23type.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-cpe-uri-under-cpe23type.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+boundary-cpe-2.2-uri.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+boundary-cpe-2.2-uri.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-malformed-cpe-beside-valid-purl.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-malformed-cpe-beside-valid-purl.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-dependency-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-dependency-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-relationship-noassertion.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-relationship-noassertion.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-build-tool-is-not-a-dependency.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-build-tool-is-not-a-dependency.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-author-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-author-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-timestamp-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-timestamp-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-timestamp-impossible.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-timestamp-impossible.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-timestamp-feb-30.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-timestamp-feb-30.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-timestamp-not-utc.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-timestamp-not-utc.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-generation-context-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-generation-context-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+boundary-generation-context-in-a-sentence.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+boundary-generation-context-in-a-sentence.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-generation-context-unrelated-comment.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-generation-context-unrelated-comment.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-tool-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-tool-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-tool-version-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-tool-version-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-hash-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-hash-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-hash-not-hex.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-hash-not-hex.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-hash-wrong-length.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-hash-wrong-length.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-hash-algorithm-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-hash-algorithm-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-license-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-license-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-license-noassertion.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-license-noassertion.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-duplicate-reference.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-duplicate-reference.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-dangling-reference.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-dangling-reference.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-none-as-subject.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-none-as-subject.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-undeclared-external-document.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-undeclared-external-document.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-download-location-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-download-location-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-relationship-type-unknown.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-relationship-type-unknown.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-type-checksums-string.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-type-checksums-string.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-described-component-purl-syntax.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-described-component-purl-syntax.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-described-component-hash-length.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+single-described-component-hash-length.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+multi-spdx-1.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+multi-spdx-1.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+multi-spdx-2.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+multi-spdx-2.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.5.2: not_expressible,n/a
+valid-base.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+valid-base.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+valid-cdx-1.4.cdx.json,CISA-GENERATION-CONTEXT,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+boundary-depends-on-none.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+boundary-depends-on-none.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+boundary-leaf-declared-none.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+boundary-leaf-declared-none.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+boundary-dev-dependency-of.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+boundary-dev-dependency-of.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+boundary-external-document-ref.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+boundary-external-document-ref.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+boundary-license-none.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+boundary-license-none.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+boundary-supplier-person.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+boundary-supplier-person.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-supplier-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-supplier-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-creator-without-supplier.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-creator-without-supplier.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-supplier-without-creator.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-supplier-without-creator.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+boundary-distributor-and-producer.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+boundary-distributor-and-producer.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-distributor-without-producer.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-distributor-without-producer.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-supplier-noassertion.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-supplier-noassertion.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-name-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-name-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-name-empty.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-name-empty.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-version-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-version-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-version-noassertion.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-version-noassertion.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-identifier-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-identifier-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-purl-syntax.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-purl-syntax.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-cpe-not-a-cpe.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-cpe-not-a-cpe.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-cpe-wrong-structure.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-cpe-wrong-structure.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-cpe-uri-under-cpe23type.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-cpe-uri-under-cpe23type.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+boundary-cpe-2.2-uri.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+boundary-cpe-2.2-uri.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-malformed-cpe-beside-valid-purl.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-malformed-cpe-beside-valid-purl.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-dependency-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-dependency-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-relationship-noassertion.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-relationship-noassertion.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-build-tool-is-not-a-dependency.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-build-tool-is-not-a-dependency.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-author-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-author-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-timestamp-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-timestamp-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-timestamp-impossible.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-timestamp-impossible.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-timestamp-feb-30.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-timestamp-feb-30.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-timestamp-not-utc.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-timestamp-not-utc.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-generation-context-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-generation-context-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+boundary-generation-context-in-a-sentence.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+boundary-generation-context-in-a-sentence.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-generation-context-unrelated-comment.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-generation-context-unrelated-comment.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-tool-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-tool-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-tool-version-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-tool-version-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-hash-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-hash-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-hash-not-hex.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-hash-not-hex.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-hash-wrong-length.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-hash-wrong-length.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-hash-algorithm-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-hash-algorithm-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-license-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-license-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-license-noassertion.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-license-noassertion.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-duplicate-reference.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-duplicate-reference.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-dangling-reference.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-dangling-reference.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-none-as-subject.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-none-as-subject.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-undeclared-external-document.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-undeclared-external-document.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-download-location-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-download-location-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-relationship-type-unknown.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-relationship-type-unknown.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-type-checksums-string.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-type-checksums-string.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-described-component-purl-syntax.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-described-component-purl-syntax.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-described-component-hash-length.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+single-described-component-hash-length.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+multi-spdx-1.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+multi-spdx-1.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+multi-spdx-2.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+multi-spdx-2.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.1: not_expressible,n/a
+valid-base.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+valid-base.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+valid-cdx-1.4.cdx.json,CISA-GENERATION-CONTEXT,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+boundary-depends-on-none.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+boundary-depends-on-none.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+boundary-leaf-declared-none.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+boundary-leaf-declared-none.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+boundary-dev-dependency-of.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+boundary-dev-dependency-of.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+boundary-external-document-ref.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+boundary-external-document-ref.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+boundary-license-none.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+boundary-license-none.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+boundary-supplier-person.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+boundary-supplier-person.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-supplier-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-supplier-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-creator-without-supplier.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-creator-without-supplier.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-supplier-without-creator.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-supplier-without-creator.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+boundary-distributor-and-producer.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+boundary-distributor-and-producer.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-distributor-without-producer.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-distributor-without-producer.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-supplier-noassertion.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-supplier-noassertion.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-name-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-name-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-name-empty.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-name-empty.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-version-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-version-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-version-noassertion.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-version-noassertion.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-identifier-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-identifier-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-purl-syntax.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-purl-syntax.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-cpe-not-a-cpe.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-cpe-not-a-cpe.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-cpe-wrong-structure.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-cpe-wrong-structure.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-cpe-uri-under-cpe23type.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-cpe-uri-under-cpe23type.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+boundary-cpe-2.2-uri.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+boundary-cpe-2.2-uri.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-malformed-cpe-beside-valid-purl.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-malformed-cpe-beside-valid-purl.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-dependency-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-dependency-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-relationship-noassertion.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-relationship-noassertion.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-build-tool-is-not-a-dependency.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-build-tool-is-not-a-dependency.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-author-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-author-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-timestamp-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-timestamp-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-timestamp-impossible.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-timestamp-impossible.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-timestamp-feb-30.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-timestamp-feb-30.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-timestamp-not-utc.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-timestamp-not-utc.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-generation-context-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-generation-context-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+boundary-generation-context-in-a-sentence.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+boundary-generation-context-in-a-sentence.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-generation-context-unrelated-comment.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-generation-context-unrelated-comment.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-tool-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-tool-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-tool-version-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-tool-version-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-hash-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-hash-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-hash-not-hex.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-hash-not-hex.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-hash-wrong-length.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-hash-wrong-length.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-hash-algorithm-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-hash-algorithm-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-license-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-license-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-license-noassertion.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-license-noassertion.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-duplicate-reference.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-duplicate-reference.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-dangling-reference.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-dangling-reference.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-none-as-subject.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-none-as-subject.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-undeclared-external-document.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-undeclared-external-document.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-download-location-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-download-location-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-relationship-type-unknown.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-relationship-type-unknown.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-type-checksums-string.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-type-checksums-string.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-described-component-purl-syntax.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-described-component-purl-syntax.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-described-component-hash-length.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+single-described-component-hash-length.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+multi-spdx-1.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+multi-spdx-1.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+multi-spdx-2.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+multi-spdx-2.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.4.0: not_expressible,n/a
+valid-base.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+valid-base.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+valid-cdx-1.4.cdx.json,CISA-GENERATION-CONTEXT,not_expressible,sbomcheck-0.3.0+local.2: violation,n/a
+boundary-depends-on-none.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+boundary-depends-on-none.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+boundary-leaf-declared-none.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+boundary-leaf-declared-none.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+boundary-dev-dependency-of.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+boundary-dev-dependency-of.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+boundary-external-document-ref.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+boundary-external-document-ref.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+boundary-license-none.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+boundary-license-none.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+boundary-supplier-person.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+boundary-supplier-person.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-supplier-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-supplier-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-creator-without-supplier.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-creator-without-supplier.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-supplier-without-creator.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-supplier-without-creator.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+boundary-distributor-and-producer.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+boundary-distributor-and-producer.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-distributor-without-producer.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-distributor-without-producer.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-supplier-noassertion.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-supplier-noassertion.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-name-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-name-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-name-empty.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-name-empty.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-version-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-version-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-version-noassertion.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-version-noassertion.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-identifier-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-identifier-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-purl-syntax.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-purl-syntax.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-cpe-not-a-cpe.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-cpe-not-a-cpe.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-cpe-wrong-structure.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-cpe-wrong-structure.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-cpe-uri-under-cpe23type.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-cpe-uri-under-cpe23type.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+boundary-cpe-2.2-uri.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+boundary-cpe-2.2-uri.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-malformed-cpe-beside-valid-purl.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-malformed-cpe-beside-valid-purl.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-dependency-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-dependency-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-relationship-noassertion.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-relationship-noassertion.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-build-tool-is-not-a-dependency.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-build-tool-is-not-a-dependency.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-author-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-author-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-timestamp-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-timestamp-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-timestamp-impossible.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-timestamp-impossible.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-timestamp-feb-30.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-timestamp-feb-30.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-timestamp-not-utc.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-timestamp-not-utc.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-generation-context-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-generation-context-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+boundary-generation-context-in-a-sentence.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+boundary-generation-context-in-a-sentence.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-generation-context-unrelated-comment.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-generation-context-unrelated-comment.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-tool-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-tool-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-tool-version-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-tool-version-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-hash-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-hash-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-hash-not-hex.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-hash-not-hex.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-hash-wrong-length.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-hash-wrong-length.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-hash-algorithm-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-hash-algorithm-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-license-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-license-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-license-noassertion.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-license-noassertion.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-duplicate-reference.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-duplicate-reference.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-dangling-reference.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-dangling-reference.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-none-as-subject.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-none-as-subject.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-undeclared-external-document.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-undeclared-external-document.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-download-location-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-download-location-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-relationship-type-unknown.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-relationship-type-unknown.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-described-component-purl-syntax.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-described-component-purl-syntax.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-described-component-hash-length.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+single-described-component-hash-length.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+multi-spdx-1.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+multi-spdx-1.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+multi-spdx-2.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+multi-spdx-2.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomcheck-0.3.0+local.2: not_expressible,n/a
+valid-base.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+valid-base.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+valid-cdx-1.4.cdx.json,CISA-GENERATION-CONTEXT,not_expressible,sbomqs: violation,n/a
+boundary-depends-on-none.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+boundary-depends-on-none.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+boundary-leaf-declared-none.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+boundary-leaf-declared-none.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+boundary-dev-dependency-of.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+boundary-dev-dependency-of.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+boundary-external-document-ref.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+boundary-external-document-ref.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+boundary-license-none.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+boundary-license-none.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+boundary-supplier-person.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+boundary-supplier-person.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-supplier-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-supplier-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-creator-without-supplier.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-creator-without-supplier.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-supplier-without-creator.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-supplier-without-creator.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+boundary-distributor-and-producer.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+boundary-distributor-and-producer.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-distributor-without-producer.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-distributor-without-producer.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-supplier-noassertion.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-supplier-noassertion.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-name-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-name-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-name-empty.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-name-empty.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-version-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-version-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-version-noassertion.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-version-noassertion.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-identifier-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-identifier-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-purl-syntax.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-purl-syntax.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-cpe-not-a-cpe.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-cpe-not-a-cpe.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-cpe-wrong-structure.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-cpe-wrong-structure.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-cpe-uri-under-cpe23type.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-cpe-uri-under-cpe23type.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+boundary-cpe-2.2-uri.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+boundary-cpe-2.2-uri.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-malformed-cpe-beside-valid-purl.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-malformed-cpe-beside-valid-purl.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-dependency-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-dependency-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-relationship-noassertion.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-relationship-noassertion.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-build-tool-is-not-a-dependency.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-build-tool-is-not-a-dependency.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-author-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-author-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-timestamp-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-timestamp-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-timestamp-impossible.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-timestamp-impossible.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-timestamp-feb-30.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-timestamp-feb-30.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-timestamp-not-utc.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-timestamp-not-utc.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-generation-context-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-generation-context-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+boundary-generation-context-in-a-sentence.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+boundary-generation-context-in-a-sentence.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-generation-context-unrelated-comment.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-generation-context-unrelated-comment.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-tool-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-tool-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-tool-version-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-tool-version-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-hash-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-hash-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-hash-not-hex.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-hash-not-hex.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-hash-wrong-length.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-hash-wrong-length.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-hash-algorithm-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-hash-algorithm-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-license-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-license-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-license-noassertion.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-license-noassertion.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-duplicate-reference.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-duplicate-reference.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-dangling-reference.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-dangling-reference.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-none-as-subject.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-none-as-subject.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-undeclared-external-document.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-undeclared-external-document.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-download-location-missing.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-download-location-missing.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-relationship-type-unknown.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-relationship-type-unknown.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-described-component-purl-syntax.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-described-component-purl-syntax.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+single-described-component-hash-length.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+single-described-component-hash-length.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+multi-spdx-1.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+multi-spdx-1.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
+multi-spdx-2.spdx.json,CISA-AUTHOR-SIGNATURE,not_expressible,sbomqs: violation,n/a
+multi-spdx-2.spdx.json,CISA-SBOM-VERSION,not_expressible,sbomqs: violation,n/a
