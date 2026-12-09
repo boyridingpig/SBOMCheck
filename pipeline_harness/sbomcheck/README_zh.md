@@ -213,23 +213,21 @@ sbomcheck check /path/to/sbom.json --out-dir results
 Anaconda/Miniconda 的 Python）；输出路径会覆盖输入文件时在写入前拒绝；缓存里的生成器必须报告出指定版本。
 
 0.4.0 已由使用者在 WSL Ubuntu 20.04 上验收：`run.sh setup` 一次装齐五个生成器并复用缓存，带标签样例和外部基线的结果复现，
-ORT 和 ScanCode.io 对 Python、JavaScript 源码生成两种格式。0.4.1 修正了那次验收指出的四个问题（见
-[CHANGES_0.4.1_zh.md](CHANGES_0.4.1_zh.md)），也已在同一环境验收：补丁与压缩包一致、五个生成器统一安装、489 个测试、
-三个反例、ORT 对 Fledge 源码包和普通目录、规则评测数字都已复现。那次验收又指出两个引用判定问题，0.4.2 修正了它们（见
-[CHANGES_0.4.2_zh.md](CHANGES_0.4.2_zh.md)）。0.5.0 新增两个 SBOM 的比较（`sbomcheck compare`、
-`run.sh evaluate compare`，见 [CHANGES_0.5.0_zh.md](CHANGES_0.5.0_zh.md)），检查部分不变；0.5.0 已在 WSL 上验收，
-验收找出的比较功能的五个问题由 0.5.1 修正（见 [CHANGES_0.5.1_zh.md](CHANGES_0.5.1_zh.md)）。0.5.1 已在 WSL 上验收，四项通过；
-剩下的一项（批量评估漏记生成器启动前失败的运行）由 0.5.2 修正（见 [CHANGES_0.5.2_zh.md](CHANGES_0.5.2_zh.md)）。0.5.2 与 sbomqs 2.1.3 的 CISA 2026 模式对比后，
-发现两处规则解读不成立、评估脚本有一处排除的前提不成立，由 0.5.3 修正（见 [CHANGES_0.5.3_zh.md](CHANGES_0.5.3_zh.md)）：
+ORT 和 ScanCode.io 对 Python、JavaScript 源码生成两种格式。0.4.1 修正了那次验收指出的四个问题，也已在同一环境验收：补丁与压缩包一致、五个生成器统一安装、489 个测试、
+三个反例、ORT 对 Fledge 源码包和普通目录、规则评测数字都已复现。那次验收又指出两个引用判定问题，0.4.2 修正了它们。0.5.0 新增两个 SBOM 的比较（`sbomcheck compare`、
+`run.sh evaluate compare`），检查部分不变；0.5.0 已在 WSL 上验收，
+验收找出的比较功能的五个问题由 0.5.1 修正。0.5.1 已在 WSL 上验收，四项通过；
+剩下的一项（批量评估漏记生成器启动前失败的运行）由 0.5.2 修正。0.5.2 与 sbomqs 2.1.3 的 CISA 2026 模式对比后，
+发现两处规则解读不成立、评估脚本有一处排除的前提不成立，由 0.5.3 修正：
 CISA 的 Component Producer 只认创建方（CycloneDX `manufacturer`、SPDX `originator`），不再用 supplier 代替；
 SPDX 2.3 的 SBOM Generation Context 从 `creationInfo.comment` 读取。0.5.4 把依赖引入方式与生成器文档的对照改为默认开启
-（见 [CHANGES_0.5.4_zh.md](CHANGES_0.5.4_zh.md)），识别规则、支持表和检查规则都没有改。0.5.5 校验 CPE 的格式：
-此前组件唯一的标识符即使是格式错误的 CPE（比如字符串 `foo`）也算"有标识符"（见 [CHANGES_0.5.5_zh.md](CHANGES_0.5.5_zh.md)）。
-0.5.6 让 `check` 直接接受公开 GitHub 仓库的地址（见 [CHANGES_0.5.6_zh.md](CHANGES_0.5.6_zh.md)），检查规则没有改。
-0.5.7 只改 `report.md` 的展示文字（见 [CHANGES_0.5.7_zh.md](CHANGES_0.5.7_zh.md)），检查规则、触发条件、评分和命令行参数都没有改。
-0.5.8 在 `run.sh tools` 里列出每个生成器可选的多个版本（见 [CHANGES_0.5.8_zh.md](CHANGES_0.5.8_zh.md)），`check` 的行为没有改。
-0.5.9 改了命令行：`--version`、默认版本、`tools` 的两张表、`help`、默认退出阈值（见 [CHANGES_0.5.9_zh.md](CHANGES_0.5.9_zh.md)），检查规则没有改。
-0.5.3 至 0.5.12 没有在 WSL 上运行过。0.5.12 改了只有根项目的 SBOM 的判断：组件级元素按根项目自己的字段给结果，不再一律显示 `NO COMPONENTS`；另加一条提示 `Q-ROOT-ONLY`，组件数写成“总数（root，additional）”，见 [CHANGES_0.5.12_zh.md](CHANGES_0.5.12_zh.md)。0.5.11 修正了 Cargo 工作区锁文件的判断和 ORT 99.0.0 对 `pyproject.toml` 的条件支持，见 [CHANGES_0.5.11_zh.md](CHANGES_0.5.11_zh.md)。0.5.10 把 ORT 99.0.0 和 ScanCode.io 38.2.0 补进了依赖引入方式的文档支持表，命令行不变，见 [CHANGES_0.5.10_zh.md](CHANGES_0.5.10_zh.md)。
+，识别规则、支持表和检查规则都没有改。0.5.5 校验 CPE 的格式：
+此前组件唯一的标识符即使是格式错误的 CPE（比如字符串 `foo`）也算"有标识符"。
+0.5.6 让 `check` 直接接受公开 GitHub 仓库的地址，检查规则没有改。
+0.5.7 只改 `report.md` 的展示文字，检查规则、触发条件、评分和命令行参数都没有改。
+0.5.8 在 `run.sh tools` 里列出每个生成器可选的多个版本，`check` 的行为没有改。
+0.5.9 改了命令行：`--version`、默认版本、`tools` 的两张表、`help`、默认退出阈值，检查规则没有改。
+0.5.3 至 0.5.12 没有在 WSL 上运行过。0.5.12 改了只有根项目的 SBOM 的判断：组件级元素按根项目自己的字段给结果，不再一律显示 `NO COMPONENTS`；另加一条提示 `Q-ROOT-ONLY`，组件数写成“总数（root，additional）”。0.5.11 修正了 Cargo 工作区锁文件的判断和 ORT 99.0.0 对 `pyproject.toml` 的条件支持。0.5.10 把 ORT 99.0.0 和 ScanCode.io 38.2.0 补进了依赖引入方式的文档支持表，命令行不变。
 
 仍然**未验证**：ORT 解析 Go 和带锁文件的 npm 项目；本机没有 Python 3.12–3.14 时由 `uv` 下载解释器；
 ORT 对 Mercurial、Subversion 管理的目录；Docker、CI。详见 [README.md](README.md) 的 "What was verified"。

@@ -336,16 +336,14 @@ For release 0.5.12, on Ubuntu 24.04.5 LTS, x86_64, Python 3.13.18, on 2026-11-17
 `Q-ROOT-ONLY`, says once per document that nothing but the root is listed, and the component count is
 written with its two parts (`1 (root: 1, additional: 0)`). Nothing else changed: the command line,
 the exit codes, the other rules, the support table and the comparison of two SBOMs are as in 0.5.11.
-See [CHANGES_0.5.12_zh.md](CHANGES_0.5.12_zh.md).
 0.5.11 corrects two things in the comparison of dependency mechanisms with generator documentation: a
 `Cargo.toml` is reported as "without lock" only when no `Cargo.lock` applies to it (its own, or the one
 in the root of its workspace), and the table entry of ORT 99.0.0 for `pyproject.toml` is `partial`
-(read only beside a `poetry.lock`). See [CHANGES_0.5.11_zh.md](CHANGES_0.5.11_zh.md).
+(read only beside a `poetry.lock`).
 0.5.10 adds ORT 99.0.0 and ScanCode.io 38.2.0 to the documentation support table and a batch script
 that compares every evaluation project with the documentation of all five generators. The command
 line, the generator runs, the NTIA / CISA checks, the comparison of two SBOMs and the exit codes are
-as in 0.5.9; see [CHANGES_0.5.10_zh.md](CHANGES_0.5.10_zh.md) for what an SBOM of ORT or ScanCode.io
-checked with `--source` now reports.
+as in 0.5.9.
 0.5.9 changes the command line: `--version`, the default generator version, the two version tables
 of `tools`, the help text and the default of `--fail-on`. No rule, level or field result changed.
 0.5.7 changes text in `report.md` (the Result column in capitals, the title "Format Issues", the
