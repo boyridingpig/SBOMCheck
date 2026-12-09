@@ -11,8 +11,6 @@ It is a checker, not a generator. It does not verify that the listed components 
 dependency list is complete, and it looks at source only; see
 [What it does not do](#what-it-does-not-do).
 
-中文使用说明：[README_zh.md](README_zh.md)
-
 ## Flow
 
 | Stage | What happens |
