@@ -322,8 +322,7 @@ do and do not show are in
   note when such components are present.
 - **Other format versions are refused**: CycloneDX before 1.4 or after 1.7, SPDX 2.2, SPDX 3.x.
   XML and tag-value files are not read.
-- Automatic generator download covers Linux on x86_64 and arm64 (Syft and Trivy also macOS); only
-  Linux x86_64 was tested.
+- Automatic generator download covers Linux on x86_64 and arm64 (Syft and Trivy also macOS).
 
 ## What was verified
 
