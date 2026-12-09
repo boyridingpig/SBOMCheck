@@ -1,6 +1,6 @@
 # ORT and ScanCode.io on real projects
 
-Run of 2026-11-17 through `sbomcheck check`, sbomcheck 0.4.1, Ubuntu 24.04.5, x86_64. ORT 99.0.0 on
+Run of 2026-11-17 through `sbomcheck check` on Ubuntu 24.04.5, x86_64. ORT 99.0.0 on
 Temurin JRE 25.0.5 with python-inspector 0.15.2; ScanCode.io 38.2.0 on Python 3.13.18, pipeline
 `inspect_packages:StaticResolver`. Tools on the machine that ORT's Analyzer calls: pip, cargo 1.97.0,
 go 1.24.7, npm 10.9.9.
@@ -10,11 +10,9 @@ go 1.24.7, npm 10.9.9.
 ./pipeline_harness/sbomcheck/run.sh evaluate generators openleadr-rs # one
 ```
 
-**These runs were made with sbomcheck 0.4.1 and were not repeated for 0.4.2**, which changes two
-reference judgements of the checker and nothing in how generators are run. The reports in this
-directory are those of 0.4.1. The 26 SBOMs of these runs were checked again with 0.4.2
-([`../real_cases/`](../real_cases/README.md)): every verdict is the same; the new warning
-`C-RESTATED-REF` does not occur in ORT's or ScanCode.io's output.
+The reports in this directory are from the run dated above. The 26 generated SBOMs were also
+checked in the [real-case evaluation](../real_cases/README.md).
+None of the ORT or ScanCode.io outputs triggered `C-RESTATED-REF`.
 
 **This shows that the two generators are integrated and that their output is read and checked. It
 does not rate the checker**, and component counts are facts about the generated SBOMs, not about
@@ -68,17 +66,16 @@ and the minimum elements present per run. The report of each run is in `reports/
 
 ## ORT on a source without version control
 
-In 0.4.0 this failed, and the failure had been recorded as a limit: ORT 99.0.0 stops on a source
-without version control when a project's own metadata names a repository (fledge's Python project
-does). 0.4.1 gives ORT a copy of such a source with a placeholder Git context; the harness README
-describes it. What these runs show:
+ORT 99.0.0 stops on a source without version control when a project's own metadata names a
+repository (fledge's Python project does). sbomcheck gives ORT a copy of such a source with a
+placeholder Git context; the harness README describes it. What these runs show:
 
 | Check | Result |
 |---|---|
 | fledge at `a20fc6dce1bf`, ORT, source archive, CycloneDX and SPDX | both completed |
 | the same archive as GitHub serves it (`codeload.github.com/fledge-iot/fledge/tar.gz/a20fc6dc…`, SHA-256 `e4a1b804…edea6cf`, the file of the review), ORT, CycloneDX and SPDX | both completed (below) |
 | fledge unpacked into a plain directory, ORT, CycloneDX and SPDX | both completed |
-| fledge git checkout, ORT, CycloneDX and SPDX | both completed, as before; the checkout is analysed in place |
+| fledge git checkout, ORT, CycloneDX and SPDX | both completed; the checkout is analysed in place |
 | Components (name, version, package URL) from the archive against those from the checkout, all four projects, both formats | identical in all eight comparisons: 87, 11, 24 and 388 components in CycloneDX; 215, 11, 30 and 1150 packages in SPDX |
 | What differs between archive and checkout | the repository URL: the placeholder `https://sbomcheck.invalid/source-without-version-control/<name>` where the checkout has the real one. In CycloneDX it stands in the described component's `bom-ref`, the document's `externalReferences` and the root entry of `dependencies` |
 | Revision | the archive's own record of its commit (`git archive` writes it) is read and given to ORT; it equals the checkout's commit in all four projects |

@@ -1,6 +1,6 @@
 # Dependency mechanisms against the documentation of five generators
 
-Run of 2026-11-28 (UTC), sbomcheck 0.5.11, Ubuntu 24.04.5, x86_64, Python 3.13.18.
+Run of 2026-11-28 (UTC), Ubuntu 24.04.5, x86_64, Python 3.13.18.
 
 Each project of `1_analysis_object/sbomcheck/manifest.tsv` is scanned once at its pinned commit for
 the dependency mechanisms it uses. Each mechanism is then looked up in the documentation support
@@ -84,15 +84,12 @@ is a Cargo workspace of three members with one `Cargo.lock` in its root: `rust_c
 by all six generator versions, and there is no `rust_cargo_toml` row ("Cargo.toml without lock"),
 because the root lockfile applies to the root manifest and to the three members.
 
-Compared with the run of 0.5.10: 132 rows instead of 138. The six rows that are gone are the
-`rust_cargo_toml` rows of openleadr-rs, one per generator version, which 0.5.10 reported for every
-`Cargo.toml` whether a lockfile applied to it or not; `mechanism_locations.csv` lost the four
-manifests of that project, and its lines of `summary.csv` went from three mechanisms to two. The 120
-rows of the six LF Edge projects, their 63 source locations and their 36 summary lines are identical.
+The recorded comparison has 132 rows. The six LF Edge projects account for 120 rows,
+63 source locations in `mechanism_locations.csv` and 36 rows in `summary.csv`. The remaining 12
+comparison rows cover two mechanisms in openleadr-rs across the six generator versions.
 
-The rows of Syft, Trivy and cdxgen do not depend on the two entries added in 0.5.10: run with the
-table of 0.5.9 (`--support-file`), their 88 rows are identical, and for the six LF Edge projects they
-equal the 80 rows that `check` reports on the stored SBOMs.
+Syft, Trivy and cdxgen account for 88 comparison rows. For the six LF Edge projects, their 80 rows
+match what `check` reports on the stored SBOMs.
 
 ## How to read it
 
@@ -110,7 +107,7 @@ equal the 80 rows that `check` reports on the stored SBOMs.
 - One generation record is worth knowing when ORT's `yes` for `go.mod` is read: in the ORT runs on
   ekuiper the Go package manager failed (`go: download go1.26.11 ...: toolchain not available`, in
   the `status.json` of those runs), and the SBOMs of those runs hold no Go dependency. `check` on
-  those SBOMs with `--source` now reports this as `SBC004`.
+  those SBOMs with `--source` reports this as `SBC004`.
 
 ## Files
 

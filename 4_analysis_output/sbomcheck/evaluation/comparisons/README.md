@@ -1,6 +1,6 @@
 # SBOM comparison across generators, versions, formats and inputs
 
-Run of 2026-11-18 (UTC), sbomcheck 0.5.1 (recomputed from the runs 0.5.0 used), on the 62 SBOMs of [`../real_cases/`](../real_cases/README.md):
+On 2026-11-18 (UTC), sbomcheck compared the 62 stored SBOMs of [`../real_cases/`](../real_cases/README.md):
 syft 1.57.1, trivy 0.76.2, cdxgen 12.8.6 and 13.8.0 on six projects; ORT 99.0.0 and ScanCode.io 38.2.0
 on four. Every input is the commit pinned in
 [`1_analysis_object/sbomcheck/manifest.tsv`](../../../../1_analysis_object/sbomcheck/manifest.tsv).
@@ -78,7 +78,7 @@ Repeated runs of one project with the same generator, version, format, kind of i
 snapshot (input SHA-256 or tree digest) count as one: the latest that completed with an SBOM, or the
 latest run when none did. Two runs of the same kind of input with different snapshots are not
 compared. Runs of different kinds of input record identities that differ by their form and are
-compared as before. A project counts once per pair.
+compared. A project counts once per pair.
 
 Each pair is summarized two ways:
 
@@ -131,8 +131,7 @@ Git checkout against source archive: S = 1.000 on all four projects, in both for
 The plain directory (fledge only) scores 0.983 in CycloneDX and 0.983 in SPDX. All 87 packages are
 shared; three differ in version. With a commit to read (checkout, or an archive that records one),
 ORT versions the project's own subprojects by commit id. In the plain directory there is no commit,
-so the version is empty. This is the behaviour the source version control context of release 0.4.1
-records in the report.
+so the version is empty. The report records the source's version control context.
 
 ### Different generators, CycloneDX, source archive (mean S, number of projects)
 
